@@ -1,6 +1,6 @@
-# Paper & Experiment Brief: Millisecond Interactive Topic Refinement in Calibrated System-1 Space
+# Paper Brief
 
-**Date:** November 19, 2026  
+**Last Update:** December 1, 2026  
 **Working Title:** *Listen Without Breaking Neighboring Topics: Millisecond Interactive Codebook Refinement in Calibrated System-1 Question Space*
 
 ---
