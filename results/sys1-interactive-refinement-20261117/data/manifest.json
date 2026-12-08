@@ -1,0 +1,239 @@
+{
+  "num_topics_total": 36,
+  "pools": {
+    "bills_20": {
+      "splits": {
+        "dev": {
+          "counts": {
+            "Other": 60,
+            "bills_comm_bank": 12,
+            "bills_comm_fin": 12,
+            "bills_comm_sec": 12,
+            "bills_comm_smb": 12,
+            "bills_energy_cons": 12,
+            "bills_energy_elec": 12,
+            "bills_energy_oil": 12,
+            "bills_energy_ren": 12,
+            "bills_env_air": 12,
+            "bills_env_spec": 12,
+            "bills_env_waste": 12,
+            "bills_env_water": 12,
+            "bills_health_drug": 12,
+            "bills_health_fac": 12,
+            "bills_health_ins": 12,
+            "bills_health_reform": 12,
+            "bills_law_code": 12,
+            "bills_law_court": 12,
+            "bills_law_drugs": 12,
+            "bills_law_fam": 12
+          },
+          "docs_sha256": "5a8f128053b33196cbbf02e474da2fd9f23fa3f35e9ad18865aca151a75cb68d",
+          "labels_sha256": "76734f306ef3a4bad733e79cdcc0536162a34d17508421c0d126632ddc38cfd3",
+          "num_docs": 300
+        },
+        "fit": {
+          "counts": {
+            "Other": 100,
+            "bills_comm_bank": 21,
+            "bills_comm_fin": 21,
+            "bills_comm_sec": 21,
+            "bills_comm_smb": 21,
+            "bills_energy_cons": 21,
+            "bills_energy_elec": 21,
+            "bills_energy_oil": 21,
+            "bills_energy_ren": 21,
+            "bills_env_air": 21,
+            "bills_env_spec": 21,
+            "bills_env_waste": 21,
+            "bills_env_water": 21,
+            "bills_health_drug": 21,
+            "bills_health_fac": 21,
+            "bills_health_ins": 21,
+            "bills_health_reform": 21,
+            "bills_law_code": 21,
+            "bills_law_court": 21,
+            "bills_law_drugs": 21,
+            "bills_law_fam": 21
+          },
+          "docs_sha256": "3f18d880491ee2ff0dedd844c8028017cb288c38feb7931add8ff920478521b5",
+          "labels_sha256": "6cbe299d63ab2b2c08c835b4b48412673563f571c98b7216320216674d96037f",
+          "num_docs": 520
+        },
+        "test": {
+          "counts": {
+            "Other": 100,
+            "bills_comm_bank": 21,
+            "bills_comm_fin": 21,
+            "bills_comm_sec": 21,
+            "bills_comm_smb": 21,
+            "bills_energy_cons": 21,
+            "bills_energy_elec": 21,
+            "bills_energy_oil": 21,
+            "bills_energy_ren": 21,
+            "bills_env_air": 21,
+            "bills_env_spec": 21,
+            "bills_env_waste": 21,
+            "bills_env_water": 21,
+            "bills_health_drug": 21,
+            "bills_health_fac": 21,
+            "bills_health_ins": 21,
+            "bills_health_reform": 21,
+            "bills_law_code": 21,
+            "bills_law_court": 21,
+            "bills_law_drugs": 21,
+            "bills_law_fam": 21
+          },
+          "docs_sha256": "b273613a24fdeb889cd16bc403372e2a554862c68f9bf34e42250116c9147e1d",
+          "labels_sha256": "b06e6f00f6bb1c8d71d1866ca6061b4f85d25ed78ceda69dbea22da195aaa275",
+          "num_docs": 520
+        }
+      },
+      "topic_ids": [
+        "bills_health_ins",
+        "bills_health_reform",
+        "bills_health_drug",
+        "bills_health_fac",
+        "bills_comm_fin",
+        "bills_comm_bank",
+        "bills_comm_smb",
+        "bills_comm_sec",
+        "bills_energy_oil",
+        "bills_energy_ren",
+        "bills_energy_cons",
+        "bills_energy_elec",
+        "bills_law_fam",
+        "bills_law_drugs",
+        "bills_law_court",
+        "bills_law_code",
+        "bills_env_spec",
+        "bills_env_air",
+        "bills_env_water",
+        "bills_env_waste"
+      ]
+    },
+    "ng20_10": {
+      "splits": {
+        "dev": {
+          "counts": {
+            "Other": 50,
+            "ng_atheism": 15,
+            "ng_christ": 15,
+            "ng_elec": 15,
+            "ng_guns": 15,
+            "ng_ibm_hw": 15,
+            "ng_mac_hw": 15,
+            "ng_med": 15,
+            "ng_mswin": 15,
+            "ng_space": 15,
+            "ng_winx": 15
+          },
+          "docs_sha256": "d1ac5684ec482f9f62b449f7a947b0a131cd078dad9fd241c956344225fec7e9",
+          "labels_sha256": "8e91b96ea98bade797df4fedc44982b5778c38b648da69242178d9fb3bfc4f04",
+          "num_docs": 200
+        },
+        "fit": {
+          "counts": {
+            "Other": 70,
+            "ng_atheism": 25,
+            "ng_christ": 25,
+            "ng_elec": 25,
+            "ng_guns": 25,
+            "ng_ibm_hw": 25,
+            "ng_mac_hw": 25,
+            "ng_med": 25,
+            "ng_mswin": 25,
+            "ng_space": 25,
+            "ng_winx": 25
+          },
+          "docs_sha256": "90f5cbdd2f5edacadd1359cc606ceb0fe9c47dddfe643d0f7ad5ce3aed4c6fff",
+          "labels_sha256": "444b910e5502522c15aa0825a5daff2a5bb41093c4a0adc54997349fd92161e4",
+          "num_docs": 320
+        },
+        "test": {
+          "counts": {
+            "Other": 80,
+            "ng_atheism": 26,
+            "ng_christ": 26,
+            "ng_elec": 26,
+            "ng_guns": 26,
+            "ng_ibm_hw": 26,
+            "ng_mac_hw": 26,
+            "ng_med": 26,
+            "ng_mswin": 26,
+            "ng_space": 26,
+            "ng_winx": 26
+          },
+          "docs_sha256": "dc7a3a0978b6de49f4a7c5c9748a8dfdff4ea0f2054f94b1f05e8d0ea5946df5",
+          "labels_sha256": "4bf8ce12765d352f0eb94167a1e4fd87fc11d30ac7f995d2d980f4e4f17d6ac0",
+          "num_docs": 340
+        }
+      },
+      "topic_ids": [
+        "ng_ibm_hw",
+        "ng_mac_hw",
+        "ng_mswin",
+        "ng_winx",
+        "ng_elec",
+        "ng_med",
+        "ng_space",
+        "ng_christ",
+        "ng_atheism",
+        "ng_guns"
+      ]
+    },
+    "ohsumed_6": {
+      "splits": {
+        "dev": {
+          "counts": {
+            "Other": 36,
+            "ohs_angina": 19,
+            "ohs_breast_ca": 19,
+            "ohs_lung_ca": 19,
+            "ohs_mi": 19,
+            "ohs_t1d": 19,
+            "ohs_t2d": 19
+          },
+          "docs_sha256": "75b4b08e28a7890b89728b57040f030d44b342e2efb635d9593e947243081ba3",
+          "labels_sha256": "da6b593d67cb2858cf72f8b76d47b2742da71aa0e79ae6f5495b1839e61664f2",
+          "num_docs": 150
+        },
+        "fit": {
+          "counts": {
+            "Other": 52,
+            "ohs_angina": 28,
+            "ohs_breast_ca": 28,
+            "ohs_lung_ca": 28,
+            "ohs_mi": 28,
+            "ohs_t1d": 28,
+            "ohs_t2d": 28
+          },
+          "docs_sha256": "de726119fa3b6bcbf6294a1e8628bfc198a3345730fa0f0dda34fa680aa0307f",
+          "labels_sha256": "fb4b2ee38bc8a3451183b77a3074a19bb3ca5b249e3f4cd9750799a05f35c636",
+          "num_docs": 220
+        },
+        "test": {
+          "counts": {
+            "Other": 60,
+            "ohs_angina": 30,
+            "ohs_breast_ca": 30,
+            "ohs_lung_ca": 30,
+            "ohs_mi": 30,
+            "ohs_t1d": 30,
+            "ohs_t2d": 30
+          },
+          "docs_sha256": "9ade6166d729b0791561f929fb8fefd7063458f8fda6d9761f01a72d88c85482",
+          "labels_sha256": "36a9e5759622b4ac74342aafd7f665a2dd642e580064bd750bb62d4b06bcc015",
+          "num_docs": 240
+        }
+      },
+      "topic_ids": [
+        "ohs_mi",
+        "ohs_angina",
+        "ohs_breast_ca",
+        "ohs_lung_ca",
+        "ohs_t1d",
+        "ohs_t2d"
+      ]
+    }
+  }
+}

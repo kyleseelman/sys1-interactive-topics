@@ -1,0 +1,49 @@
+{
+  "bootstrap_B": 10000,
+  "clicks_per_round": 5,
+  "dense_hp": {
+    "bias_reg": 0.25,
+    "ht_likelihood_eta": 0.75,
+    "hyb_dense_weight": 0.65,
+    "l2_reg": 0.25,
+    "lex_scale": 1.0,
+    "prior_pseudo_count": 6.0,
+    "query_feat_scale": 0.6,
+    "rocchio_neg": 0.25,
+    "rocchio_pos": 0.6
+  },
+  "kill_criteria": {
+    "K1_alpha": 0.05,
+    "K1_min_ap_gain_vs_dense_bm25_l2logreg": 0.02,
+    "K2_improve_ap_or_ece_vs_naive_rocchio_marg_mi": true,
+    "K3_max_ap_loss_vs_lloom_without_5x_speed_and_lower_churn": -0.02
+  },
+  "primary_round": 3,
+  "ranksteer_hp": {
+    "prior_pseudo_count": 6.0,
+    "steer_alpha": 8.0
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "sys1_hp": {
+    "bias_reg": 0.25,
+    "birth_reg_mult": 2.0,
+    "churn_budget": 0.025,
+    "cmi_min_gain": 0.01,
+    "cov_ridge": 0.05,
+    "cov_shrinkage": 0.15,
+    "ht_likelihood_eta": 0.75,
+    "max_active_predicates": 8,
+    "max_births_per_round": 1,
+    "min_residual_errors": 2,
+    "other_prob_threshold": 0.15,
+    "prior_pseudo_count": 6.0,
+    "reg_lambda": 3.0,
+    "residual_trigger_max_err": 0.3,
+    "rocchio_beta": 0.35,
+    "wilks_scale": 0.35
+  }
+}

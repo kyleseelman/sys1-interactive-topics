@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+*.egg-info/
+.venv/
+results/sys1-interactive-refinement-20261117/cache/ranksteer/*.npz

@@ -1,0 +1,2959 @@
+{
+  "split": "test",
+  "num_topics": 36,
+  "num_seeds": 3,
+  "learning_curves": {
+    "proposed_sys1_cov_cmi": {
+      "macro_ap_by_round": [
+        0.7682104177902839,
+        0.7694193602592447,
+        0.7694295629157698,
+        0.7700384402269498,
+        0.7718174875528783,
+        0.7702895848606808
+      ],
+      "ece_by_round": [
+        0.02971928245786197,
+        0.030042305036557766,
+        0.030742659567300375,
+        0.028571168336119074,
+        0.029132416952727145,
+        0.03051792596458676
+      ],
+      "brier_by_round": [
+        0.027603832811384475,
+        0.02691072674626144,
+        0.02693907865643601,
+        0.02631209339521466,
+        0.026871755173521007,
+        0.027693579672100687
+      ],
+      "mean_update_ms_by_round": [
+        1.030768785211775,
+        2.2653984940714307,
+        10.234082807545308,
+        18.02659531434377,
+        24.75544092831788,
+        28.453650263448555
+      ],
+      "partition_f1_mean_by_round": [
+        0.7724223301843757,
+        0.7607658040267737,
+        0.7485461816239134,
+        0.7546595257938872,
+        0.7491412606207483,
+        0.7349807769518523
+      ],
+      "intra_macro_f1_mean_by_round": [
+        0.7462467628164369,
+        0.7406215503750113,
+        0.7316655455966651,
+        0.7400014276819302,
+        0.7349623885463621,
+        0.7230461460210306
+      ],
+      "round3_ap_ci": {
+        "mean": 0.7700384402269498,
+        "ci95": [
+          0.7127033571018344,
+          0.821291508257358
+        ],
+        "se": 0.027592732743986836
+      },
+      "round3_ece_ci": {
+        "mean": 0.028571168336119074,
+        "ci95": [
+          0.02465074865695079,
+          0.03327765003819649
+        ],
+        "se": 0.00219937580383998
+      }
+    },
+    "dense_bm25_l2logreg": {
+      "macro_ap_by_round": [
+        0.5995034475038701,
+        0.6056139654703316,
+        0.6148745936678457,
+        0.6205426003371243,
+        0.62415462249242,
+        0.6272995986180251
+      ],
+      "ece_by_round": [
+        0.04955854449417467,
+        0.044111852158870146,
+        0.038423332550673824,
+        0.03600994288396091,
+        0.035430827785073525,
+        0.03557988437405754
+      ],
+      "brier_by_round": [
+        0.039525655174152075,
+        0.04043852911633524,
+        0.038222778420403565,
+        0.03679518766423257,
+        0.03642040170556131,
+        0.036248309398924455
+      ],
+      "mean_update_ms_by_round": [
+        30.587884942414583,
+        35.837984367929124,
+        34.22631875232414,
+        33.41633253903301,
+        34.446577576023564,
+        37.21251542231551
+      ],
+      "partition_f1_mean_by_round": [
+        0.6356900212634934,
+        0.5650939480923638,
+        0.5863091158523037,
+        0.6199143991510253,
+        0.6339775876004808,
+        0.6317199062312491
+      ],
+      "intra_macro_f1_mean_by_round": [
+        0.6222328306602192,
+        0.5556521637712598,
+        0.5781431655301504,
+        0.6069893548109208,
+        0.6249857007217757,
+        0.6179894253043631
+      ],
+      "round3_ap_ci": {
+        "mean": 0.6205426003371243,
+        "ci95": [
+          0.5558334921018881,
+          0.6853573866803675
+        ],
+        "se": 0.03290059593607739
+      },
+      "round3_ece_ci": {
+        "mean": 0.03600994288396091,
+        "ci95": [
+          0.03051377433304523,
+          0.04208626376274722
+        ],
+        "se": 0.0029506940036270243
+      }
+    },
+    "dense_bm25_rocchio": {
+      "macro_ap_by_round": [
+        0.5995034475038701,
+        0.6031236094614281,
+        0.6007610441435395,
+        0.6014354261426531,
+        0.6020034545506234,
+        0.601673095797152
+      ],
+      "ece_by_round": [
+        0.04955854449417467,
+        0.03950449447642258,
+        0.036692834023580166,
+        0.035715409955554445,
+        0.03501560752134931,
+        0.03650069645475217
+      ],
+      "brier_by_round": [
+        0.039525655174152075,
+        0.039925442401300554,
+        0.0386596417925179,
+        0.0379873157371462,
+        0.0381621327739983,
+        0.038566502486959385
+      ],
+      "mean_update_ms_by_round": [
+        32.95315984912492,
+        33.78123141549252,
+        33.42791025837263,
+        34.14752286065508,
+        34.488999250310435,
+        34.989302943426146
+      ],
+      "partition_f1_mean_by_round": [
+        0.6356900212634934,
+        0.5851337913464598,
+        0.6052984993787208,
+        0.6125688028088173,
+        0.6225154906828084,
+        0.6129494755511069
+      ],
+      "intra_macro_f1_mean_by_round": [
+        0.6222328306602192,
+        0.5753512784456577,
+        0.5942484311068111,
+        0.6008073601675606,
+        0.6128000994306942,
+        0.5999921821118368
+      ],
+      "round3_ap_ci": {
+        "mean": 0.6014354261426531,
+        "ci95": [
+          0.5362136345057158,
+          0.6673325827235587
+        ],
+        "se": 0.033360029541582924
+      },
+      "round3_ece_ci": {
+        "mean": 0.035715409955554445,
+        "ci95": [
+          0.02967101155990815,
+          0.042173701524409364
+        ],
+        "se": 0.0032263398551397224
+      }
+    },
+    "sys1_naive_rocchio_marg_mi": {
+      "macro_ap_by_round": [
+        0.7682104177902839,
+        0.549190584695492,
+        0.6347446266905922,
+        0.693505730732747,
+        0.7145111798741038,
+        0.7161617864041704
+      ],
+      "ece_by_round": [
+        0.02971928245786197,
+        0.2852654078348981,
+        0.25465684123325477,
+        0.246160284821377,
+        0.2510124655855212,
+        0.2514918256800542
+      ],
+      "brier_by_round": [
+        0.027603832811384475,
+        0.2679703271457402,
+        0.2451082839798482,
+        0.2390843294107098,
+        0.24491472656863256,
+        0.24569923323401727
+      ],
+      "mean_update_ms_by_round": [
+        1.0200188046804182,
+        8.18608083796722,
+        10.589680013557276,
+        11.048585107481038,
+        10.705606873940539,
+        5.293409374577028
+      ],
+      "partition_f1_mean_by_round": [
+        0.7724223301843757,
+        0.42911360674324756,
+        0.5880621571569159,
+        0.6549539276758144,
+        0.6671090412066808,
+        0.6761319311067737
+      ],
+      "intra_macro_f1_mean_by_round": [
+        0.7462467628164369,
+        0.37133771255011433,
+        0.5128161605209393,
+        0.5592837652587511,
+        0.5739913081497949,
+        0.5794088928966171
+      ],
+      "round3_ap_ci": {
+        "mean": 0.693505730732747,
+        "ci95": [
+          0.6258906696300524,
+          0.7569700499756824
+        ],
+        "se": 0.033884976288169576
+      },
+      "round3_ece_ci": {
+        "mean": 0.246160284821377,
+        "ci95": [
+          0.22710046293045885,
+          0.26453180049020913
+        ],
+        "se": 0.009619356684582272
+      }
+    },
+    "sys1_weight_only_nobirth": {
+      "macro_ap_by_round": [
+        0.7682104177902839,
+        0.7694193602592447,
+        0.768149400158939,
+        0.7680388957493794,
+        0.7691183476566006,
+        0.7693030827567724
+      ],
+      "ece_by_round": [
+        0.02971928245786197,
+        0.030042305036557766,
+        0.0307835839402674,
+        0.028302171498391076,
+        0.029200811643072734,
+        0.030524953202005413
+      ],
+      "brier_by_round": [
+        0.027603832811384475,
+        0.02691072674626144,
+        0.026962643610333594,
+        0.02632744478711516,
+        0.026908096904541073,
+        0.027684908345927406
+      ],
+      "mean_update_ms_by_round": [
+        1.2709045851672138,
+        2.129028068372497,
+        2.4510100138960063,
+        2.657490885919995,
+        2.235375275766408,
+        2.656716232498487
+      ],
+      "partition_f1_mean_by_round": [
+        0.7724223301843757,
+        0.7607658040267737,
+        0.7476576772006472,
+        0.7542529367970818,
+        0.7495970699609967,
+        0.7382020835343747
+      ],
+      "intra_macro_f1_mean_by_round": [
+        0.7462467628164369,
+        0.7406215503750113,
+        0.7308990187249039,
+        0.73952468052867,
+        0.7350854524885727,
+        0.7244710041601401
+      ],
+      "round3_ap_ci": {
+        "mean": 0.7680388957493794,
+        "ci95": [
+          0.7100213706025161,
+          0.819956341509611
+        ],
+        "se": 0.028051100209393595
+      },
+      "round3_ece_ci": {
+        "mean": 0.028302171498391076,
+        "ci95": [
+          0.02434555324479959,
+          0.03309220002536202
+        ],
+        "se": 0.002214756289136986
+      }
+    },
+    "ranksteer_llm": {
+      "macro_ap_by_round": [
+        0.725684118221392,
+        0.7273138707685631,
+        0.7273093356309083,
+        0.7270863366122415,
+        0.7271741095296151,
+        0.7270825563502954
+      ],
+      "ece_by_round": [
+        0.03842746195593832,
+        0.038118624625194567,
+        0.03751497214662861,
+        0.037420289470522665,
+        0.037936069347648295,
+        0.03773326401082454
+      ],
+      "brier_by_round": [
+        0.037211114159640214,
+        0.036880741305652005,
+        0.03639663669389524,
+        0.03637308864900189,
+        0.03686222076525119,
+        0.03669103688781582
+      ],
+      "mean_update_ms_by_round": [
+        0.8904646599182376,
+        28.55597860697243,
+        28.81774740914504,
+        29.323823129137356,
+        29.83109863405978,
+        30.603526367081535
+      ],
+      "partition_f1_mean_by_round": [
+        0.7137594971942859,
+        0.6887325602170723,
+        0.691974265568883,
+        0.6995952752867876,
+        0.6988560099359612,
+        0.7003887216886557
+      ],
+      "intra_macro_f1_mean_by_round": [
+        0.7074460937027457,
+        0.6887367151207454,
+        0.691767686781552,
+        0.6962485763285345,
+        0.6941661815786495,
+        0.6955940068672938
+      ],
+      "round3_ap_ci": {
+        "mean": 0.7270863366122415,
+        "ci95": [
+          0.6653270321081554,
+          0.7846702336957072
+        ],
+        "se": 0.03020209071582578
+      },
+      "round3_ece_ci": {
+        "mean": 0.037420289470522665,
+        "ci95": [
+          0.03171046562748997,
+          0.04365967292924369
+        ],
+        "se": 0.003060864787733274
+      }
+    },
+    "lloom_rewrite": {
+      "macro_ap_by_round": [
+        0.725684118221392,
+        0.6799925509356912,
+        0.68502954071001,
+        0.6783996030357611,
+        0.681320974879712,
+        0.6772920393318442
+      ],
+      "ece_by_round": [
+        0.03842746191621221,
+        0.04627502993409999,
+        0.04543927943490464,
+        0.04587411319290124,
+        0.04672334974320013,
+        0.047921140679815934
+      ],
+      "brier_by_round": [
+        0.03721111412177814,
+        0.04501040767767269,
+        0.04416667068055916,
+        0.04449689996362327,
+        0.045381633275159435,
+        0.04665146953879954
+      ],
+      "mean_update_ms_by_round": [
+        0.0,
+        32144.694997342653,
+        32144.694997342653,
+        32144.694997342653,
+        32144.694997342653,
+        32144.694997342653
+      ],
+      "partition_f1_mean_by_round": [
+        0.7137594971942859,
+        0.6386342021455794,
+        0.6488477360810069,
+        0.64976408780479,
+        0.6483526197675634,
+        0.6502252578467913
+      ],
+      "intra_macro_f1_mean_by_round": [
+        0.7074460937027457,
+        0.6366878386551355,
+        0.6445372972051367,
+        0.6460469471884955,
+        0.6441719120481841,
+        0.6471113223266425
+      ],
+      "round3_ap_ci": {
+        "mean": 0.6783996030357611,
+        "ci95": [
+          0.6153911838750941,
+          0.7357755003036031
+        ],
+        "se": 0.030585616389853285
+      },
+      "round3_ece_ci": {
+        "mean": 0.04587411319290124,
+        "ci95": [
+          0.038900668548784594,
+          0.05344237745059926
+        ],
+        "se": 0.0037192661171848132
+      }
+    }
+  },
+  "by_corpus_round3": {
+    "bills_20": {
+      "proposed_sys1_cov_cmi": {
+        "macro_ap": 0.7435951274062143,
+        "ece": 0.020753189042373485,
+        "partition_macro_f1": 0.7119259865473163,
+        "intra_macro_f1": 0.691304579599617
+      },
+      "dense_bm25_l2logreg": {
+        "macro_ap": 0.5973709634123087,
+        "ece": 0.0247058147254444,
+        "partition_macro_f1": 0.5362785622917592,
+        "intra_macro_f1": 0.5222530921876617
+      },
+      "dense_bm25_rocchio": {
+        "macro_ap": 0.5835712372533893,
+        "ece": 0.02214762018162755,
+        "partition_macro_f1": 0.5500766166295809,
+        "intra_macro_f1": 0.535400929180476
+      },
+      "sys1_naive_rocchio_marg_mi": {
+        "macro_ap": 0.636753208065315,
+        "ece": 0.24642343103310482,
+        "partition_macro_f1": 0.5215660999858406,
+        "intra_macro_f1": 0.3756592100289926
+      },
+      "sys1_weight_only_nobirth": {
+        "macro_ap": 0.740497534939895,
+        "ece": 0.020359848880909304,
+        "partition_macro_f1": 0.7096001320586907,
+        "intra_macro_f1": 0.688826095813074
+      },
+      "ranksteer_llm": {
+        "macro_ap": 0.6844134353369138,
+        "ece": 0.03156746064735903,
+        "partition_macro_f1": 0.6287821668390722,
+        "intra_macro_f1": 0.6326128703001938
+      },
+      "lloom_rewrite": {
+        "macro_ap": 0.6392751326933723,
+        "ece": 0.036792281838973796,
+        "partition_macro_f1": 0.5779708712125674,
+        "intra_macro_f1": 0.5815753585039628
+      }
+    },
+    "ng20_10": {
+      "proposed_sys1_cov_cmi": {
+        "macro_ap": 0.7465970954410117,
+        "ece": 0.03846626875263467,
+        "partition_macro_f1": 0.7113131269399419,
+        "intra_macro_f1": 0.688453908667206
+      },
+      "dense_bm25_l2logreg": {
+        "macro_ap": 0.5351924555773632,
+        "ece": 0.046945969358990515,
+        "partition_macro_f1": 0.5080619640256642,
+        "intra_macro_f1": 0.48848419840533225
+      },
+      "dense_bm25_rocchio": {
+        "macro_ap": 0.500965861981363,
+        "ece": 0.04932475144217617,
+        "partition_macro_f1": 0.4843377104226317,
+        "intra_macro_f1": 0.47149233109020444
+      },
+      "sys1_naive_rocchio_marg_mi": {
+        "macro_ap": 0.6972393090008763,
+        "ece": 0.2805259537137231,
+        "partition_macro_f1": 0.6266602703608709,
+        "intra_macro_f1": 0.5097717021156721
+      },
+      "sys1_weight_only_nobirth": {
+        "macro_ap": 0.7454814904710949,
+        "ece": 0.03827229147319575,
+        "partition_macro_f1": 0.7115453823483486,
+        "intra_macro_f1": 0.6886283189041652
+      },
+      "ranksteer_llm": {
+        "macro_ap": 0.7014997846555256,
+        "ece": 0.04829727678044546,
+        "partition_macro_f1": 0.6448999335452793,
+        "intra_macro_f1": 0.6310291332093988
+      },
+      "lloom_rewrite": {
+        "macro_ap": 0.65678104643146,
+        "ece": 0.05757471865916915,
+        "partition_macro_f1": 0.5891667329806219,
+        "intra_macro_f1": 0.5744108238403433
+      }
+    },
+    "ohsumed_6": {
+      "proposed_sys1_cov_cmi": {
+        "macro_ap": 0.8972517242726317,
+        "ece": 0.038139265287745056,
+        "partition_macro_f1": 0.840739463894403,
+        "intra_macro_f1": 0.8402457947789678
+      },
+      "dense_bm25_l2logreg": {
+        "macro_ap": 0.8400316313527786,
+        "ece": 0.055463659287299925,
+        "partition_macro_f1": 0.8154026711356527,
+        "intra_macro_f1": 0.8102307738397686
+      },
+      "dense_bm25_rocchio": {
+        "macro_ap": 0.8284319960423494,
+        "ece": 0.05825914005760784,
+        "partition_macro_f1": 0.8032920813742394,
+        "intra_macro_f1": 0.7955288202320013
+      },
+      "sys1_naive_rocchio_marg_mi": {
+        "macro_ap": 0.8764581758439731,
+        "ece": 0.18800701596170752,
+        "partition_macro_f1": 0.8166354126807316,
+        "intra_macro_f1": 0.7924203836315886
+      },
+      "sys1_weight_only_nobirth": {
+        "macro_ap": 0.8974391072448012,
+        "ece": 0.03815971359865586,
+        "partition_macro_f1": 0.8416132959842062,
+        "intra_macro_f1": 0.8411196268687707
+      },
+      "ranksteer_llm": {
+        "macro_ap": 0.9119735941245283,
+        "ece": 0.038801406697863444,
+        "partition_macro_f1": 0.8251037254760113,
+        "intra_macro_f1": 0.8251037254760113
+      },
+      "lloom_rewrite": {
+        "macro_ap": 0.8448454318508917,
+        "ece": 0.05664587526221291,
+        "partition_macro_f1": 0.7821546592211805,
+        "intra_macro_f1": 0.7821546592211805
+      }
+    }
+  },
+  "per_topic_round3": {
+    "bills_health_ins": {
+      "pool": "bills_20",
+      "macro_group": "Health",
+      "title": "Health Insurance",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.5484776475910093,
+        "dense_bm25_l2logreg": 0.4848092868899354,
+        "dense_bm25_rocchio": 0.4564611539379553,
+        "sys1_naive_rocchio_marg_mi": 0.48429655425798285,
+        "sys1_weight_only_nobirth": 0.5484776475910093,
+        "ranksteer_llm": 0.48932163964378916,
+        "lloom_rewrite": 0.4555732794364751
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.018829739124782627,
+        "dense_bm25_l2logreg": 0.01475956719279146,
+        "dense_bm25_rocchio": 0.02629733821891839,
+        "sys1_naive_rocchio_marg_mi": 0.22404392536508647,
+        "sys1_weight_only_nobirth": 0.018829739124782627,
+        "ranksteer_llm": 0.05369942779883847,
+        "lloom_rewrite": 0.06913075989917508
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_health_reform": {
+      "pool": "bills_20",
+      "macro_group": "Health",
+      "title": "Health Care Reform",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.3132727945211664,
+        "dense_bm25_l2logreg": 0.2721105695933077,
+        "dense_bm25_rocchio": 0.2593109646684683,
+        "sys1_naive_rocchio_marg_mi": 0.21357708949703147,
+        "sys1_weight_only_nobirth": 0.2928890415564955,
+        "ranksteer_llm": 0.2514894908847624,
+        "lloom_rewrite": 0.1674849785022634
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.019924653487766054,
+        "dense_bm25_l2logreg": 0.02051272208754642,
+        "dense_bm25_rocchio": 0.02071960509796881,
+        "sys1_naive_rocchio_marg_mi": 0.2564317129587009,
+        "sys1_weight_only_nobirth": 0.018283340924859334,
+        "ranksteer_llm": 0.0666100102531378,
+        "lloom_rewrite": 0.10816196203130497
+      },
+      "active_preds_r3": 5.333333333333333
+    },
+    "bills_health_drug": {
+      "pool": "bills_20",
+      "macro_group": "Health",
+      "title": "Pharmaceutical & Drug Industry",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7120612733813504,
+        "dense_bm25_l2logreg": 0.5356411381905768,
+        "dense_bm25_rocchio": 0.5302261345716398,
+        "sys1_naive_rocchio_marg_mi": 0.6735556494876042,
+        "sys1_weight_only_nobirth": 0.7121690087832034,
+        "ranksteer_llm": 0.6296265740364487,
+        "lloom_rewrite": 0.6098437333853083
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.022148415381357506,
+        "dense_bm25_l2logreg": 0.024000204490491738,
+        "dense_bm25_rocchio": 0.016381025757828654,
+        "sys1_naive_rocchio_marg_mi": 0.25339564249945695,
+        "sys1_weight_only_nobirth": 0.022303330324314464,
+        "ranksteer_llm": 0.037790907749608325,
+        "lloom_rewrite": 0.03593089856578883
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "bills_health_fac": {
+      "pool": "bills_20",
+      "macro_group": "Health",
+      "title": "Medical Facilities",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.8756936939505625,
+        "dense_bm25_l2logreg": 0.37448717776234863,
+        "dense_bm25_rocchio": 0.34147416700151184,
+        "sys1_naive_rocchio_marg_mi": 0.7986439913071329,
+        "sys1_weight_only_nobirth": 0.8756936939505625,
+        "ranksteer_llm": 0.665250743447527,
+        "lloom_rewrite": 0.6447208753203183
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.020354455544754905,
+        "dense_bm25_l2logreg": 0.023575074605357186,
+        "dense_bm25_rocchio": 0.024200670406217123,
+        "sys1_naive_rocchio_marg_mi": 0.24570185987880644,
+        "sys1_weight_only_nobirth": 0.020354455544754905,
+        "ranksteer_llm": 0.027029872612362896,
+        "lloom_rewrite": 0.04092964967445451
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_comm_fin": {
+      "pool": "bills_20",
+      "macro_group": "Domestic Commerce",
+      "title": "Consumer Finance",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7284783612526488,
+        "dense_bm25_l2logreg": 0.5135901280429683,
+        "dense_bm25_rocchio": 0.4728072281236983,
+        "sys1_naive_rocchio_marg_mi": 0.7071520824989016,
+        "sys1_weight_only_nobirth": 0.7291623671998128,
+        "ranksteer_llm": 0.7632040364127937,
+        "lloom_rewrite": 0.8879178667171557
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.019708641159358636,
+        "dense_bm25_l2logreg": 0.03471324272500052,
+        "dense_bm25_rocchio": 0.031180022674174652,
+        "sys1_naive_rocchio_marg_mi": 0.30415566356849183,
+        "sys1_weight_only_nobirth": 0.018954311383081054,
+        "ranksteer_llm": 0.02075772620204688,
+        "lloom_rewrite": 0.015289561932404208
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "bills_comm_bank": {
+      "pool": "bills_20",
+      "macro_group": "Domestic Commerce",
+      "title": "Banking Institutions",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.858848693888899,
+        "dense_bm25_l2logreg": 0.7056769645397015,
+        "dense_bm25_rocchio": 0.6556357123640382,
+        "sys1_naive_rocchio_marg_mi": 0.5699924722813474,
+        "sys1_weight_only_nobirth": 0.858848693888899,
+        "ranksteer_llm": 0.8503354862279697,
+        "lloom_rewrite": 0.7115645379823604
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.025588283993186994,
+        "dense_bm25_l2logreg": 0.026213884883178162,
+        "dense_bm25_rocchio": 0.024222587016918578,
+        "sys1_naive_rocchio_marg_mi": 0.21235681278031526,
+        "sys1_weight_only_nobirth": 0.025588283993186994,
+        "ranksteer_llm": 0.0297613844885618,
+        "lloom_rewrite": 0.03941156405375335
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_comm_smb": {
+      "pool": "bills_20",
+      "macro_group": "Domestic Commerce",
+      "title": "Small Businesses",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9544214350543899,
+        "dense_bm25_l2logreg": 0.9044064404159154,
+        "dense_bm25_rocchio": 0.900498726416281,
+        "sys1_naive_rocchio_marg_mi": 0.9208262179443821,
+        "sys1_weight_only_nobirth": 0.9544214350543899,
+        "ranksteer_llm": 0.7811827673615267,
+        "lloom_rewrite": 0.7927830093903602
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.02144270542286018,
+        "dense_bm25_l2logreg": 0.02924468838266479,
+        "dense_bm25_rocchio": 0.0194513825173521,
+        "sys1_naive_rocchio_marg_mi": 0.29170214232744524,
+        "sys1_weight_only_nobirth": 0.02144270542286018,
+        "ranksteer_llm": 0.027536485959488505,
+        "lloom_rewrite": 0.024601927764099706
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_comm_sec": {
+      "pool": "bills_20",
+      "macro_group": "Domestic Commerce",
+      "title": "Securities & Commodities",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.8623116344430111,
+        "dense_bm25_l2logreg": 0.7428369249173024,
+        "dense_bm25_rocchio": 0.7418688590576542,
+        "sys1_naive_rocchio_marg_mi": 0.6333980455963747,
+        "sys1_weight_only_nobirth": 0.8623116344430111,
+        "ranksteer_llm": 0.839042282577803,
+        "lloom_rewrite": 0.7799249830306811
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.019452930769970272,
+        "dense_bm25_l2logreg": 0.02890333124072267,
+        "dense_bm25_rocchio": 0.01474986766495418,
+        "sys1_naive_rocchio_marg_mi": 0.2106332191673145,
+        "sys1_weight_only_nobirth": 0.019452930769970272,
+        "ranksteer_llm": 0.017858618915353158,
+        "lloom_rewrite": 0.016263313299335454
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_energy_oil": {
+      "pool": "bills_20",
+      "macro_group": "Energy",
+      "title": "Natural Gas & Oil",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9105922987528002,
+        "dense_bm25_l2logreg": 0.7132638346234943,
+        "dense_bm25_rocchio": 0.7057749484883457,
+        "sys1_naive_rocchio_marg_mi": 0.5437110956466563,
+        "sys1_weight_only_nobirth": 0.9115071364445012,
+        "ranksteer_llm": 0.7929656391225451,
+        "lloom_rewrite": 0.7206571466152779
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.02541848425835036,
+        "dense_bm25_l2logreg": 0.035375790803645474,
+        "dense_bm25_rocchio": 0.017755013501846408,
+        "sys1_naive_rocchio_marg_mi": 0.22372847989003372,
+        "sys1_weight_only_nobirth": 0.025614365062831032,
+        "ranksteer_llm": 0.022161093319655194,
+        "lloom_rewrite": 0.02884712615201127
+      },
+      "active_preds_r3": 5.0
+    },
+    "bills_energy_ren": {
+      "pool": "bills_20",
+      "macro_group": "Energy",
+      "title": "Alternative & Renewable Energy",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.6583488335678075,
+        "dense_bm25_l2logreg": 0.4281253118783019,
+        "dense_bm25_rocchio": 0.41895153762820475,
+        "sys1_naive_rocchio_marg_mi": 0.5710466370514516,
+        "sys1_weight_only_nobirth": 0.6590810175993146,
+        "ranksteer_llm": 0.6482494495527656,
+        "lloom_rewrite": 0.538431536757631
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.01891052164651519,
+        "dense_bm25_l2logreg": 0.02181176147886361,
+        "dense_bm25_rocchio": 0.024673128097828553,
+        "sys1_naive_rocchio_marg_mi": 0.2203115264577302,
+        "sys1_weight_only_nobirth": 0.018550681005606355,
+        "ranksteer_llm": 0.03474069608039842,
+        "lloom_rewrite": 0.03715752988741283
+      },
+      "active_preds_r3": 5.0
+    },
+    "bills_energy_cons": {
+      "pool": "bills_20",
+      "macro_group": "Energy",
+      "title": "Energy Conservation",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7919377366671316,
+        "dense_bm25_l2logreg": 0.7700776417390683,
+        "dense_bm25_rocchio": 0.7636047682752803,
+        "sys1_naive_rocchio_marg_mi": 0.790841897985686,
+        "sys1_weight_only_nobirth": 0.7962249115301624,
+        "ranksteer_llm": 0.8458302974744559,
+        "lloom_rewrite": 0.7442288469400958
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.019791527758337535,
+        "dense_bm25_l2logreg": 0.02609766056415631,
+        "dense_bm25_rocchio": 0.020067919946193752,
+        "sys1_naive_rocchio_marg_mi": 0.21799833029079754,
+        "sys1_weight_only_nobirth": 0.016510683941443206,
+        "ranksteer_llm": 0.022509530381217797,
+        "lloom_rewrite": 0.025593034742120612
+      },
+      "active_preds_r3": 4.666666666666667
+    },
+    "bills_energy_elec": {
+      "pool": "bills_20",
+      "macro_group": "Energy",
+      "title": "Electric Power & Grid",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.6507073736627218,
+        "dense_bm25_l2logreg": 0.577273795518595,
+        "dense_bm25_rocchio": 0.5576252691404376,
+        "sys1_naive_rocchio_marg_mi": 0.5669766617284279,
+        "sys1_weight_only_nobirth": 0.6023809520809821,
+        "ranksteer_llm": 0.6395762801395269,
+        "lloom_rewrite": 0.5402183537747228
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.021434442095197972,
+        "dense_bm25_l2logreg": 0.021244482009802973,
+        "dense_bm25_rocchio": 0.03001166920933965,
+        "sys1_naive_rocchio_marg_mi": 0.21696848202199603,
+        "sys1_weight_only_nobirth": 0.02007984084693584,
+        "ranksteer_llm": 0.05383538429203851,
+        "lloom_rewrite": 0.04662323402083218
+      },
+      "active_preds_r3": 4.666666666666667
+    },
+    "bills_law_fam": {
+      "pool": "bills_20",
+      "macro_group": "Law and Crime",
+      "title": "Domestic & Family Law",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7473953890244207,
+        "dense_bm25_l2logreg": 0.33059018658896977,
+        "dense_bm25_rocchio": 0.3221543980020877,
+        "sys1_naive_rocchio_marg_mi": 0.5340900874032316,
+        "sys1_weight_only_nobirth": 0.7473953890244207,
+        "ranksteer_llm": 0.5121010820669936,
+        "lloom_rewrite": 0.543021226759913
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.024604186467322275,
+        "dense_bm25_l2logreg": 0.02534061879701674,
+        "dense_bm25_rocchio": 0.024058962013376192,
+        "sys1_naive_rocchio_marg_mi": 0.1477247000329674,
+        "sys1_weight_only_nobirth": 0.024604186467322275,
+        "ranksteer_llm": 0.033381582804574116,
+        "lloom_rewrite": 0.032416765586283265
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_law_drugs": {
+      "pool": "bills_20",
+      "macro_group": "Law and Crime",
+      "title": "Controlled Substances & Illegal Drugs",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.8894208294279764,
+        "dense_bm25_l2logreg": 0.7657211867647634,
+        "dense_bm25_rocchio": 0.7512561093561959,
+        "sys1_naive_rocchio_marg_mi": 0.9089740625820276,
+        "sys1_weight_only_nobirth": 0.8894208294279764,
+        "ranksteer_llm": 0.8615060302621597,
+        "lloom_rewrite": 0.8441646227323657
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.013360492327308002,
+        "dense_bm25_l2logreg": 0.025205946970545946,
+        "dense_bm25_rocchio": 0.016723942011330085,
+        "sys1_naive_rocchio_marg_mi": 0.18743678251474116,
+        "sys1_weight_only_nobirth": 0.013360492327308002,
+        "ranksteer_llm": 0.010565725123272167,
+        "lloom_rewrite": 0.014529074120062954
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_law_court": {
+      "pool": "bills_20",
+      "macro_group": "Law and Crime",
+      "title": "Courts & Judicial Administration",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.6492455307718297,
+        "dense_bm25_l2logreg": 0.44916415223262174,
+        "dense_bm25_rocchio": 0.41990590974258585,
+        "sys1_naive_rocchio_marg_mi": 0.5718724407443956,
+        "sys1_weight_only_nobirth": 0.6510164559003715,
+        "ranksteer_llm": 0.5550902383512913,
+        "lloom_rewrite": 0.47422317536260344
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.018884367483667282,
+        "dense_bm25_l2logreg": 0.01704129682068761,
+        "dense_bm25_rocchio": 0.015138182576685304,
+        "sys1_naive_rocchio_marg_mi": 0.22232476462872394,
+        "sys1_weight_only_nobirth": 0.018948709555059815,
+        "ranksteer_llm": 0.03984217292463583,
+        "lloom_rewrite": 0.04256693180212296
+      },
+      "active_preds_r3": 4.666666666666667
+    },
+    "bills_law_code": {
+      "pool": "bills_20",
+      "macro_group": "Law and Crime",
+      "title": "Criminal & Civil Code",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.45163839514131476,
+        "dense_bm25_l2logreg": 0.38256830332672315,
+        "dense_bm25_rocchio": 0.4018933927613568,
+        "sys1_naive_rocchio_marg_mi": 0.25337781695689826,
+        "sys1_weight_only_nobirth": 0.45156102814902527,
+        "ranksteer_llm": 0.4798490726825788,
+        "lloom_rewrite": 0.48136999453923246
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.026166132910871876,
+        "dense_bm25_l2logreg": 0.02620035859589011,
+        "dense_bm25_rocchio": 0.023744016444778453,
+        "sys1_naive_rocchio_marg_mi": 0.2618940231150569,
+        "sys1_weight_only_nobirth": 0.02410183579320288,
+        "ranksteer_llm": 0.03718115443616123,
+        "lloom_rewrite": 0.06454712777320178
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "bills_env_spec": {
+      "pool": "bills_20",
+      "macro_group": "Environment",
+      "title": "Species & Forest Protection",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.852383774679577,
+        "dense_bm25_l2logreg": 0.8294148360999035,
+        "dense_bm25_rocchio": 0.8286742971459718,
+        "sys1_naive_rocchio_marg_mi": 0.7929578549556848,
+        "sys1_weight_only_nobirth": 0.852383774679577,
+        "ranksteer_llm": 0.7915720843297995,
+        "lloom_rewrite": 0.8184991602832619
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.015696743444706767,
+        "dense_bm25_l2logreg": 0.02376548337409846,
+        "dense_bm25_rocchio": 0.01708593751632529,
+        "sys1_naive_rocchio_marg_mi": 0.29650272002211825,
+        "sys1_weight_only_nobirth": 0.015696743444706767,
+        "ranksteer_llm": 0.022509117402649565,
+        "lloom_rewrite": 0.017209622165221216
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_env_air": {
+      "pool": "bills_20",
+      "macro_group": "Environment",
+      "title": "Air Quality & Emissions",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.8634310420134786,
+        "dense_bm25_l2logreg": 0.7445875186207737,
+        "dense_bm25_rocchio": 0.7367288475466527,
+        "sys1_naive_rocchio_marg_mi": 0.8370035342720987,
+        "sys1_weight_only_nobirth": 0.8634310420134786,
+        "ranksteer_llm": 0.8196249646243423,
+        "lloom_rewrite": 0.5935317027417629
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.018840882139970865,
+        "dense_bm25_l2logreg": 0.023156079652462486,
+        "dense_bm25_rocchio": 0.021320284331453037,
+        "sys1_naive_rocchio_marg_mi": 0.3060491627277609,
+        "sys1_weight_only_nobirth": 0.018840882139970865,
+        "ranksteer_llm": 0.02004880038411407,
+        "lloom_rewrite": 0.026803716372046513
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_env_water": {
+      "pool": "bills_20",
+      "macro_group": "Environment",
+      "title": "Safe Drinking Water",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9065121458807921,
+        "dense_bm25_l2logreg": 0.8974696807235683,
+        "dense_bm25_rocchio": 0.8991567087985999,
+        "sys1_naive_rocchio_marg_mi": 0.6818391769993221,
+        "sys1_weight_only_nobirth": 0.9065121458807921,
+        "ranksteer_llm": 0.9048290983246657,
+        "lloom_rewrite": 0.8920439231778582
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.024433433241807884,
+        "dense_bm25_l2logreg": 0.02675141636356831,
+        "dense_bm25_rocchio": 0.027110106913912607,
+        "sys1_naive_rocchio_marg_mi": 0.34114292191140283,
+        "sys1_weight_only_nobirth": 0.024433433241807884,
+        "ranksteer_llm": 0.017935411464428827,
+        "lloom_rewrite": 0.015688572645431196
+      },
+      "active_preds_r3": 4.0
+    },
+    "bills_env_waste": {
+      "pool": "bills_20",
+      "macro_group": "Environment",
+      "title": "Hazardous Waste & Toxics",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.6467236644513967,
+        "dense_bm25_l2logreg": 0.5256041897773376,
+        "dense_bm25_rocchio": 0.5074156120408205,
+        "sys1_naive_rocchio_marg_mi": 0.6809307921096633,
+        "sys1_weight_only_nobirth": 0.6450624935999175,
+        "ranksteer_llm": 0.5676214492145294,
+        "lloom_rewrite": 0.5452997004178002
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.020072742189376398,
+        "dense_bm25_l2logreg": 0.020202683470396998,
+        "dense_bm25_rocchio": 0.028060741715149235,
+        "sys1_naive_rocchio_marg_mi": 0.28796574850315004,
+        "sys1_weight_only_nobirth": 0.02124602630418126,
+        "ranksteer_llm": 0.03559411035463703,
+        "lloom_rewrite": 0.03414326429241318
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "ng_ibm_hw": {
+      "pool": "ng20_10",
+      "macro_group": "Computing",
+      "title": "IBM PC Hardware",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7785241812264108,
+        "dense_bm25_l2logreg": 0.343502479752134,
+        "dense_bm25_rocchio": 0.3167197160149892,
+        "sys1_naive_rocchio_marg_mi": 0.7434590510980063,
+        "sys1_weight_only_nobirth": 0.778798410572456,
+        "ranksteer_llm": 0.6252495281677085,
+        "lloom_rewrite": 0.6572132485743003
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.02455198066717119,
+        "dense_bm25_l2logreg": 0.04242441373986794,
+        "dense_bm25_rocchio": 0.05726934087099781,
+        "sys1_naive_rocchio_marg_mi": 0.33002193460279994,
+        "sys1_weight_only_nobirth": 0.024450816922320633,
+        "ranksteer_llm": 0.06530874704344262,
+        "lloom_rewrite": 0.06424500185063613
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "ng_mac_hw": {
+      "pool": "ng20_10",
+      "macro_group": "Computing",
+      "title": "Apple Macintosh Hardware",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.756165855818597,
+        "dense_bm25_l2logreg": 0.3011329004704258,
+        "dense_bm25_rocchio": 0.26409078408226055,
+        "sys1_naive_rocchio_marg_mi": 0.7119319347584575,
+        "sys1_weight_only_nobirth": 0.7548723887213417,
+        "ranksteer_llm": 0.8000728929111715,
+        "lloom_rewrite": 0.7076887523731816
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.033228145683075555,
+        "dense_bm25_l2logreg": 0.030853762297991517,
+        "dense_bm25_rocchio": 0.02799043359221233,
+        "sys1_naive_rocchio_marg_mi": 0.29652977548871023,
+        "sys1_weight_only_nobirth": 0.033942113185541675,
+        "ranksteer_llm": 0.04448839445256075,
+        "lloom_rewrite": 0.04966896523073705
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "ng_mswin": {
+      "pool": "ng20_10",
+      "macro_group": "Computing",
+      "title": "Microsoft Windows OS",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.745893948233055,
+        "dense_bm25_l2logreg": 0.46922620574976587,
+        "dense_bm25_rocchio": 0.46324558235981966,
+        "sys1_naive_rocchio_marg_mi": 0.5408141893502812,
+        "sys1_weight_only_nobirth": 0.7403054014600192,
+        "ranksteer_llm": 0.5893839860848289,
+        "lloom_rewrite": 0.6821491469360984
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.03291538567929962,
+        "dense_bm25_l2logreg": 0.04438328206272083,
+        "dense_bm25_rocchio": 0.04630845807419689,
+        "sys1_naive_rocchio_marg_mi": 0.3394160223691925,
+        "sys1_weight_only_nobirth": 0.033805014042260224,
+        "ranksteer_llm": 0.055930481777917485,
+        "lloom_rewrite": 0.05592808117781417
+      },
+      "active_preds_r3": 4.666666666666667
+    },
+    "ng_winx": {
+      "pool": "ng20_10",
+      "macro_group": "Computing",
+      "title": "X Window System",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.951563247757753,
+        "dense_bm25_l2logreg": 0.671777489907174,
+        "dense_bm25_rocchio": 0.6548246734324583,
+        "sys1_naive_rocchio_marg_mi": 0.9323617232962951,
+        "sys1_weight_only_nobirth": 0.951563247757753,
+        "ranksteer_llm": 0.8977642533854054,
+        "lloom_rewrite": 0.8906587288015307
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.06139802661069266,
+        "dense_bm25_l2logreg": 0.0716036188995977,
+        "dense_bm25_rocchio": 0.07490250590216259,
+        "sys1_naive_rocchio_marg_mi": 0.2990558018327211,
+        "sys1_weight_only_nobirth": 0.06139802661069266,
+        "ranksteer_llm": 0.023732652634827833,
+        "lloom_rewrite": 0.05504576298260527
+      },
+      "active_preds_r3": 4.0
+    },
+    "ng_elec": {
+      "pool": "ng20_10",
+      "macro_group": "Science",
+      "title": "Electronics & Circuits",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.40035596764429,
+        "dense_bm25_l2logreg": 0.34569918831065793,
+        "dense_bm25_rocchio": 0.32651833096151434,
+        "sys1_naive_rocchio_marg_mi": 0.3840208078496517,
+        "sys1_weight_only_nobirth": 0.40035596764429,
+        "ranksteer_llm": 0.4541178400687866,
+        "lloom_rewrite": 0.3834064945197868
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.057729021696029705,
+        "dense_bm25_l2logreg": 0.027374843456417178,
+        "dense_bm25_rocchio": 0.034945942232026905,
+        "sys1_naive_rocchio_marg_mi": 0.32632653030498643,
+        "sys1_weight_only_nobirth": 0.057729021696029705,
+        "ranksteer_llm": 0.07854679671230431,
+        "lloom_rewrite": 0.08080149979462126
+      },
+      "active_preds_r3": 4.0
+    },
+    "ng_med": {
+      "pool": "ng20_10",
+      "macro_group": "Science",
+      "title": "Medicine & Health Science",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9220820576033862,
+        "dense_bm25_l2logreg": 0.6887170366635159,
+        "dense_bm25_rocchio": 0.5421323381333445,
+        "sys1_naive_rocchio_marg_mi": 0.9076550923395897,
+        "sys1_weight_only_nobirth": 0.9220820576033862,
+        "ranksteer_llm": 0.8919960795261361,
+        "lloom_rewrite": 0.7396974726975573
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.02612007418573223,
+        "dense_bm25_l2logreg": 0.056067822370267306,
+        "dense_bm25_rocchio": 0.04531395621757552,
+        "sys1_naive_rocchio_marg_mi": 0.18540863211329225,
+        "sys1_weight_only_nobirth": 0.02612007418573223,
+        "ranksteer_llm": 0.028911432707325446,
+        "lloom_rewrite": 0.04246402395736588
+      },
+      "active_preds_r3": 4.0
+    },
+    "ng_space": {
+      "pool": "ng20_10",
+      "macro_group": "Science",
+      "title": "Space & Astronautics",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9630468237911955,
+        "dense_bm25_l2logreg": 0.8377554537534948,
+        "dense_bm25_rocchio": 0.7761326575299021,
+        "sys1_naive_rocchio_marg_mi": 0.9666302821851797,
+        "sys1_weight_only_nobirth": 0.9630468237911955,
+        "ranksteer_llm": 0.9696969949840369,
+        "lloom_rewrite": 0.9575476730938574
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.02607266977440803,
+        "dense_bm25_l2logreg": 0.0554722452018063,
+        "dense_bm25_rocchio": 0.06925498432817632,
+        "sys1_naive_rocchio_marg_mi": 0.2215233914080714,
+        "sys1_weight_only_nobirth": 0.02607266977440803,
+        "ranksteer_llm": 0.00764653200227046,
+        "lloom_rewrite": 0.03307180789484137
+      },
+      "active_preds_r3": 4.0
+    },
+    "ng_christ": {
+      "pool": "ng20_10",
+      "macro_group": "Politics & Religion",
+      "title": "Christianity",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7365527028629102,
+        "dense_bm25_l2logreg": 0.6725947336934576,
+        "dense_bm25_rocchio": 0.6647112903366873,
+        "sys1_naive_rocchio_marg_mi": 0.6992025583926883,
+        "sys1_weight_only_nobirth": 0.7332260021328253,
+        "ranksteer_llm": 0.7364739970629236,
+        "lloom_rewrite": 0.6302220957071137
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.0380162926234548,
+        "dense_bm25_l2logreg": 0.05808911881838724,
+        "dense_bm25_rocchio": 0.060514136265926784,
+        "sys1_naive_rocchio_marg_mi": 0.2256070726138916,
+        "sys1_weight_only_nobirth": 0.036197755821080604,
+        "ranksteer_llm": 0.041661064384860926,
+        "lloom_rewrite": 0.05160600941256358
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "ng_atheism": {
+      "pool": "ng20_10",
+      "macro_group": "Politics & Religion",
+      "title": "Atheism & Secularism",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.48614185419540196,
+        "dense_bm25_l2logreg": 0.46612408380876574,
+        "dense_bm25_rocchio": 0.4575599883414445,
+        "sys1_naive_rocchio_marg_mi": 0.4650080189314217,
+        "sys1_weight_only_nobirth": 0.48614185419540196,
+        "ranksteer_llm": 0.33327730906286485,
+        "lloom_rewrite": 0.36092468886432316
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.046683646642258304,
+        "dense_bm25_l2logreg": 0.026871667343406375,
+        "dense_bm25_rocchio": 0.027056614474813435,
+        "sys1_naive_rocchio_marg_mi": 0.29720904556236044,
+        "sys1_weight_only_nobirth": 0.046683646642258304,
+        "ranksteer_llm": 0.0849182798369875,
+        "lloom_rewrite": 0.07800080174515013
+      },
+      "active_preds_r3": 4.0
+    },
+    "ng_guns": {
+      "pool": "ng20_10",
+      "macro_group": "Politics & Religion",
+      "title": "Firearms Policy & Politics",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7256443152771191,
+        "dense_bm25_l2logreg": 0.5553949836642403,
+        "dense_bm25_rocchio": 0.5437232586212098,
+        "sys1_naive_rocchio_marg_mi": 0.6213094318071897,
+        "sys1_weight_only_nobirth": 0.7244227508322804,
+        "ranksteer_llm": 0.7169649653013931,
+        "lloom_rewrite": 0.5583021627468514
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.03794744396422461,
+        "dense_bm25_l2logreg": 0.05631891939944277,
+        "dense_bm25_rocchio": 0.04969114246367313,
+        "sys1_naive_rocchio_marg_mi": 0.28416133084120593,
+        "sys1_weight_only_nobirth": 0.0363237758516334,
+        "ranksteer_llm": 0.0518283862519573,
+        "lloom_rewrite": 0.06491523254535647
+      },
+      "active_preds_r3": 4.666666666666667
+    },
+    "ohs_mi": {
+      "pool": "ohsumed_6",
+      "macro_group": "Cardiovascular",
+      "title": "Myocardial Infarction",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.7977106542315126,
+        "dense_bm25_l2logreg": 0.8830208849452884,
+        "dense_bm25_rocchio": 0.8661297688897011,
+        "sys1_naive_rocchio_marg_mi": 0.773565378112588,
+        "sys1_weight_only_nobirth": 0.7977106542315126,
+        "ranksteer_llm": 0.8827156343768445,
+        "lloom_rewrite": 0.7586189373601835
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.059116842459328224,
+        "dense_bm25_l2logreg": 0.05158092865992026,
+        "dense_bm25_rocchio": 0.048481403335527924,
+        "sys1_naive_rocchio_marg_mi": 0.2297360658904587,
+        "sys1_weight_only_nobirth": 0.059116842459328224,
+        "ranksteer_llm": 0.05757124767604544,
+        "lloom_rewrite": 0.0796365819338409
+      },
+      "active_preds_r3": 4.0
+    },
+    "ohs_angina": {
+      "pool": "ohsumed_6",
+      "macro_group": "Cardiovascular",
+      "title": "Angina Pectoris",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.8388683139787948,
+        "dense_bm25_l2logreg": 0.7988319620300836,
+        "dense_bm25_rocchio": 0.7876416441540167,
+        "sys1_naive_rocchio_marg_mi": 0.8414987866065214,
+        "sys1_weight_only_nobirth": 0.8388683139787948,
+        "ranksteer_llm": 0.8869109773468612,
+        "lloom_rewrite": 0.7955612438256452
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.044847634294395304,
+        "dense_bm25_l2logreg": 0.028932234579891275,
+        "dense_bm25_rocchio": 0.038908261563564236,
+        "sys1_naive_rocchio_marg_mi": 0.234562214165725,
+        "sys1_weight_only_nobirth": 0.044847634294395304,
+        "ranksteer_llm": 0.04159243473801045,
+        "lloom_rewrite": 0.06180533887927945
+      },
+      "active_preds_r3": 4.0
+    },
+    "ohs_breast_ca": {
+      "pool": "ohsumed_6",
+      "macro_group": "Oncology",
+      "title": "Breast Neoplasms",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9599538955379651,
+        "dense_bm25_l2logreg": 0.9379238557193195,
+        "dense_bm25_rocchio": 0.9323608630302048,
+        "sys1_naive_rocchio_marg_mi": 0.9090819675316126,
+        "sys1_weight_only_nobirth": 0.9599538955379651,
+        "ranksteer_llm": 0.9599367269402501,
+        "lloom_rewrite": 0.8442348518974901
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.026168134713306142,
+        "dense_bm25_l2logreg": 0.05447701270281363,
+        "dense_bm25_rocchio": 0.060715456051144014,
+        "sys1_naive_rocchio_marg_mi": 0.18638915287129879,
+        "sys1_weight_only_nobirth": 0.026168134713306142,
+        "ranksteer_llm": 0.03761664619237021,
+        "lloom_rewrite": 0.045830585379497385
+      },
+      "active_preds_r3": 4.0
+    },
+    "ohs_lung_ca": {
+      "pool": "ohsumed_6",
+      "macro_group": "Oncology",
+      "title": "Lung Neoplasms",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9554488497733141,
+        "dense_bm25_l2logreg": 0.8758464261651321,
+        "dense_bm25_rocchio": 0.872004426854556,
+        "sys1_naive_rocchio_marg_mi": 0.9448635184071591,
+        "sys1_weight_only_nobirth": 0.9565731476063307,
+        "ranksteer_llm": 0.9416434141750635,
+        "lloom_rewrite": 0.8865288339596079
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.03485007855181013,
+        "dense_bm25_l2logreg": 0.06296214382552232,
+        "dense_bm25_rocchio": 0.06875359149481584,
+        "sys1_naive_rocchio_marg_mi": 0.17883286392107745,
+        "sys1_weight_only_nobirth": 0.034972768417275,
+        "ranksteer_llm": 0.03613301521701114,
+        "lloom_rewrite": 0.0559186387124595
+      },
+      "active_preds_r3": 4.333333333333333
+    },
+    "ohs_t1d": {
+      "pool": "ohsumed_6",
+      "macro_group": "Endocrine",
+      "title": "Insulin-Dependent Diabetes",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.8622742332874479,
+        "dense_bm25_l2logreg": 0.689507124923665,
+        "dense_bm25_rocchio": 0.659354249866574,
+        "sys1_naive_rocchio_marg_mi": 0.8457275412778184,
+        "sys1_weight_only_nobirth": 0.8622742332874479,
+        "ranksteer_llm": 0.8472755410638588,
+        "lloom_rewrite": 0.818717806145519
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.03750047299529089,
+        "dense_bm25_l2logreg": 0.07294827403707636,
+        "dense_bm25_rocchio": 0.06784770672222495,
+        "sys1_naive_rocchio_marg_mi": 0.15312541438633778,
+        "sys1_weight_only_nobirth": 0.03750047299529089,
+        "ranksteer_llm": 0.047466911337739004,
+        "lloom_rewrite": 0.06463375190168036
+      },
+      "active_preds_r3": 4.0
+    },
+    "ohs_t2d": {
+      "pool": "ohsumed_6",
+      "macro_group": "Endocrine",
+      "title": "Non-Insulin-Dependent Diabetes",
+      "ap_r3": {
+        "proposed_sys1_cov_cmi": 0.9692543988267556,
+        "dense_bm25_l2logreg": 0.8550595343331828,
+        "dense_bm25_rocchio": 0.8531010234590425,
+        "sys1_naive_rocchio_marg_mi": 0.9440118631281388,
+        "sys1_weight_only_nobirth": 0.9692543988267556,
+        "ranksteer_llm": 0.9533592708442912,
+        "lloom_rewrite": 0.9654109179169043
+      },
+      "ece_r3": {
+        "proposed_sys1_cov_cmi": 0.026352428712339632,
+        "dense_bm25_l2logreg": 0.06188136191857565,
+        "dense_bm25_rocchio": 0.0648484211783701,
+        "sys1_naive_rocchio_marg_mi": 0.14539638453534748,
+        "sys1_weight_only_nobirth": 0.026352428712339632,
+        "ranksteer_llm": 0.012428185026004393,
+        "lloom_rewrite": 0.0320503547665198
+      },
+      "active_preds_r3": 4.0
+    }
+  },
+  "partition_f1_raw": {
+    "proposed_sys1_cov_cmi": {
+      "bills_20": [
+        [
+          0.7322739722002191,
+          0.7397682346840095,
+          0.7370461418216627,
+          0.7248822619291378,
+          0.7082544048122383,
+          0.6949889437289603
+        ],
+        [
+          0.7322739722002191,
+          0.7074134338009965,
+          0.6658487665332392,
+          0.7101989138870548,
+          0.686054946919247,
+          0.5889093109327304
+        ],
+        [
+          0.7322739722002191,
+          0.6961137759944341,
+          0.7048310150053781,
+          0.7006967838257565,
+          0.6574352662808475,
+          0.6592114807791103
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.7355855292168578,
+          0.7426749364115266,
+          0.7264271457206241,
+          0.7128700788280745,
+          0.7249781833225658,
+          0.7317209112493825
+        ],
+        [
+          0.7355855292168578,
+          0.7506151911831079,
+          0.7356610141401914,
+          0.7328427954752831,
+          0.733884208665206,
+          0.7207178564411546
+        ],
+        [
+          0.7355855292168578,
+          0.727083659305207,
+          0.690031554279056,
+          0.6882265065164681,
+          0.7130534927809364,
+          0.7120910390987303
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8494074891360501,
+          0.8377673856441255,
+          0.8135957413268337,
+          0.8475497456578105,
+          0.8444322802090514,
+          0.8380611566410212
+        ],
+        [
+          0.8494074891360501,
+          0.8118881118881119,
+          0.8285640695044733,
+          0.827438613133802,
+          0.8436911487758946,
+          0.8426487707677532
+        ],
+        [
+          0.8494074891360501,
+          0.8335675073294446,
+          0.8349101862837619,
+          0.8472300328915966,
+          0.8304874138207472,
+          0.8264775229278273
+        ]
+      ]
+    },
+    "dense_bm25_l2logreg": {
+      "bills_20": [
+        [
+          0.5609480003422995,
+          0.5221741299426329,
+          0.5421777093287319,
+          0.5493359004154574,
+          0.5685511236985473,
+          0.5588854203513032
+        ],
+        [
+          0.5609480003422995,
+          0.5264166936208361,
+          0.5328706577297143,
+          0.5607919973272961,
+          0.5554351238472471,
+          0.48347981439781496
+        ],
+        [
+          0.5609480003422995,
+          0.4236561949773211,
+          0.44154368989076137,
+          0.4987077891325241,
+          0.5184063575348565,
+          0.536590714373339
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.5705772638182394,
+          0.49349641003605116,
+          0.5135265858142998,
+          0.5066481962006939,
+          0.5545232731558019,
+          0.566671198961429
+        ],
+        [
+          0.5705772638182394,
+          0.505093664945417,
+          0.4930206277614667,
+          0.5487605295846246,
+          0.5460100899236995,
+          0.5438227193137598
+        ],
+        [
+          0.5705772638182394,
+          0.47369643694737346,
+          0.40998545904129824,
+          0.4687771662916741,
+          0.4886540484653601,
+          0.5356723766366609
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.7755447996299413,
+          0.6797754105304126,
+          0.8045130338469763,
+          0.8444917398009082,
+          0.8315906908946596,
+          0.8305023876421361
+        ],
+        [
+          0.7755447996299413,
+          0.6872410516312955,
+          0.7378065475138457,
+          0.7847673356517696,
+          0.8012283307399605,
+          0.7952791806958474
+        ],
+        [
+          0.7755447996299413,
+          0.7742955401999344,
+          0.8013377317436389,
+          0.8169489379542805,
+          0.8413992501441938,
+          0.834575343708951
+        ]
+      ]
+    },
+    "dense_bm25_rocchio": {
+      "bills_20": [
+        [
+          0.5609480003422995,
+          0.5514989392865421,
+          0.5714742278257469,
+          0.5821153110997084,
+          0.588829080732763,
+          0.5604532370352403
+        ],
+        [
+          0.5609480003422995,
+          0.5477378461012766,
+          0.5391053089985155,
+          0.558973796530893,
+          0.5625564053332998,
+          0.5052394732530451
+        ],
+        [
+          0.5609480003422995,
+          0.5105524666853188,
+          0.5106711168508699,
+          0.5091407422581413,
+          0.5366632986977966,
+          0.5333384357319602
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.5705772638182394,
+          0.4756737969512949,
+          0.47855821875544696,
+          0.48226040816902377,
+          0.4964079217655155,
+          0.5171810864214671
+        ],
+        [
+          0.5705772638182394,
+          0.5125964270366601,
+          0.530485457030662,
+          0.5292255413376455,
+          0.5223484168111685,
+          0.5226895250969106
+        ],
+        [
+          0.5705772638182394,
+          0.46933531239124093,
+          0.44082601547082856,
+          0.44152718176122574,
+          0.46101144031123675,
+          0.48170183353875345
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.7755447996299413,
+          0.7301689765541108,
+          0.8104018452345089,
+          0.8235319721868718,
+          0.8315759173622078,
+          0.8240508519637072
+        ],
+        [
+          0.7755447996299413,
+          0.6625650294261963,
+          0.7474821155855639,
+          0.7787164878241198,
+          0.786647760886149,
+          0.7823568136932192
+        ],
+        [
+          0.7755447996299413,
+          0.8060753276854973,
+          0.8186821886563446,
+          0.8076277841117264,
+          0.8165991742451392,
+          0.7895340232256589
+        ]
+      ]
+    },
+    "sys1_naive_rocchio_marg_mi": {
+      "bills_20": [
+        [
+          0.7322739722002191,
+          0.32204569367867425,
+          0.42177562387542505,
+          0.5278694096711107,
+          0.566436491237698,
+          0.6078342799434783
+        ],
+        [
+          0.7322739722002191,
+          0.39021285251772025,
+          0.48558249143242166,
+          0.5769759821970335,
+          0.5873488558159584,
+          0.570757220355351
+        ],
+        [
+          0.7322739722002191,
+          0.21393080359211775,
+          0.3460134753457037,
+          0.45985290808937773,
+          0.49887942670242696,
+          0.5393106384478321
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.7355855292168578,
+          0.45138183440336127,
+          0.5593685747505058,
+          0.6237240361764511,
+          0.635051816841387,
+          0.64173662933864
+        ],
+        [
+          0.7355855292168578,
+          0.5390457591071903,
+          0.6467731955481527,
+          0.6296961387467428,
+          0.6105351279237825,
+          0.6079745850135655
+        ],
+        [
+          0.7355855292168578,
+          0.29149247225786723,
+          0.5632587418878019,
+          0.6265606361594187,
+          0.6208624634518594,
+          0.6197876043899744
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8494074891360501,
+          0.6440164728092325,
+          0.8119620998116761,
+          0.8282404933383253,
+          0.8398873497769984,
+          0.8364560090444311
+        ],
+        [
+          0.8494074891360501,
+          0.39337876050540915,
+          0.665188763241754,
+          0.8257880175068428,
+          0.822091616221793,
+          0.8267754569712076
+        ],
+        [
+          0.8494074891360501,
+          0.616517811817655,
+          0.7926364485188014,
+          0.7958777271970264,
+          0.8228882228882229,
+          0.8345549564564845
+        ]
+      ]
+    },
+    "sys1_weight_only_nobirth": {
+      "bills_20": [
+        [
+          0.7322739722002191,
+          0.7397682346840095,
+          0.7378692892732284,
+          0.7290352362645132,
+          0.7141614970599377,
+          0.6970971168088052
+        ],
+        [
+          0.7322739722002191,
+          0.7074134338009965,
+          0.6631482711758683,
+          0.6990683760858024,
+          0.6859117754828953,
+          0.5997657928730771
+        ],
+        [
+          0.7322739722002191,
+          0.6961137759944341,
+          0.7022251607725745,
+          0.7006967838257565,
+          0.6565595065771422,
+          0.6524977465228752
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.7355855292168578,
+          0.7426749364115266,
+          0.7264271457206241,
+          0.7090769737508869,
+          0.7168104484788458,
+          0.7369357564198326
+        ],
+        [
+          0.7355855292168578,
+          0.7506151911831079,
+          0.7371285193812817,
+          0.7328427954752831,
+          0.7343796929778323,
+          0.7215613480944304
+        ],
+        [
+          0.7355855292168578,
+          0.727083659305207,
+          0.690031554279056,
+          0.6927163778188763,
+          0.7130534927809364,
+          0.7161081613174636
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8494074891360501,
+          0.8377673856441255,
+          0.8135957413268337,
+          0.8475497456578105,
+          0.8487860217056499,
+          0.8449708649981873
+        ],
+        [
+          0.8494074891360501,
+          0.8118881118881119,
+          0.8235832265925959,
+          0.8300601094032113,
+          0.8462237807649848,
+          0.8484044418468731
+        ],
+        [
+          0.8494074891360501,
+          0.8335675073294446,
+          0.8349101862837619,
+          0.8472300328915966,
+          0.8304874138207472,
+          0.8264775229278273
+        ]
+      ]
+    },
+    "ranksteer_llm": {
+      "bills_20": [
+        [
+          0.6438191181409957,
+          0.6151699619369168,
+          0.6305848510563636,
+          0.631453310342001,
+          0.6364650992323739,
+          0.6360112320748442
+        ],
+        [
+          0.6438191181409957,
+          0.6122138958750517,
+          0.6110252180220043,
+          0.6437811611096421,
+          0.6468598011399869,
+          0.631580965597801
+        ],
+        [
+          0.6438191181409957,
+          0.5428710222037696,
+          0.5944345925323551,
+          0.6111120290655734,
+          0.5962272450243711,
+          0.6141560553686102
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.6674723103542367,
+          0.6620304861889136,
+          0.6459367762439518,
+          0.6481073188796106,
+          0.6545824798159452,
+          0.6487997537700613
+        ],
+        [
+          0.6674723103542367,
+          0.6579542642380091,
+          0.6505338316984952,
+          0.6384203126066479,
+          0.6356669174909517,
+          0.639464268650604
+        ],
+        [
+          0.6674723103542367,
+          0.6339683515686375,
+          0.6480494850366554,
+          0.6481721691495794,
+          0.6486599740276282,
+          0.6520532520450076
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8299870630876253,
+          0.8348880635638308,
+          0.8285034933655903,
+          0.819090252037844,
+          0.8151938216708254,
+          0.8191153902982764
+        ],
+        [
+          0.8299870630876253,
+          0.8021500092643059,
+          0.7899530966847884,
+          0.8216524430900171,
+          0.8177308744625661,
+          0.8264833609644132
+        ],
+        [
+          0.8299870630876253,
+          0.837346987114216,
+          0.8287470454797421,
+          0.834568481300173,
+          0.8383178765590023,
+          0.8358342164282834
+        ]
+      ]
+    },
+    "lloom_rewrite": {
+      "bills_20": [
+        [
+          0.6438191181409957,
+          0.581551300284602,
+          0.6297557544409704,
+          0.5853135737647347,
+          0.5965256764816259,
+          0.6017297172804675
+        ],
+        [
+          0.6438191181409957,
+          0.5885844519208674,
+          0.5929468459430514,
+          0.5771272062357369,
+          0.6083703739868099,
+          0.6036487636377622
+        ],
+        [
+          0.6438191181409957,
+          0.5617814694210069,
+          0.5917070162544762,
+          0.5714718336372308,
+          0.5923939641042769,
+          0.5927041806408205
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.6674723103542367,
+          0.5494457679239604,
+          0.5923939180587093,
+          0.5799007386845093,
+          0.5721689470527738,
+          0.5838549145273048
+        ],
+        [
+          0.6674723103542367,
+          0.6245259483726254,
+          0.625995752165995,
+          0.5798091405117182,
+          0.579474163446289,
+          0.5518543988068818
+        ],
+        [
+          0.6674723103542367,
+          0.6066890574904512,
+          0.6067435209201676,
+          0.6077903197456385,
+          0.5632854762318346,
+          0.6283059898295558
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8299870630876253,
+          0.7746467609438263,
+          0.8023376852756906,
+          0.774723062766541,
+          0.7721084569488825,
+          0.7804780013478386
+        ],
+        [
+          0.8299870630876253,
+          0.7431808957559035,
+          0.7018725497765311,
+          0.7750721875740303,
+          0.7842501222313613,
+          0.7252504947193796
+        ],
+        [
+          0.8299870630876253,
+          0.7173021671969714,
+          0.695876581893471,
+          0.7966687273229702,
+          0.7665963974242178,
+          0.7842008598311119
+        ]
+      ]
+    }
+  },
+  "intra_macro_f1_raw": {
+    "proposed_sys1_cov_cmi": {
+      "bills_20": [
+        [
+          0.6850436955769819,
+          0.712459730894331,
+          0.7162643187818041,
+          0.7035442669740692,
+          0.6992026226844215,
+          0.6876277791340533
+        ],
+        [
+          0.6850436955769819,
+          0.6731801453782952,
+          0.646436726641034,
+          0.6893150611963117,
+          0.6680379027698887,
+          0.5750972955698238
+        ],
+        [
+          0.6850436955769819,
+          0.6791896778562074,
+          0.6893087730631613,
+          0.68105441062847,
+          0.639542750027829,
+          0.6392774409919657
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.7042891037362788,
+          0.709231087406045,
+          0.6950049736521252,
+          0.6931287235428586,
+          0.7086844377520222,
+          0.71138782993688
+        ],
+        [
+          0.7042891037362788,
+          0.7154744120098729,
+          0.7032355700501652,
+          0.7066637495674609,
+          0.6975441206029159,
+          0.6916559756840543
+        ],
+        [
+          0.7042891037362788,
+          0.6953758078859397,
+          0.6647547203550831,
+          0.6655692528912986,
+          0.6844113525609998,
+          0.6904405233211927
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8494074891360501,
+          0.8377673856441253,
+          0.8114312391623315,
+          0.8475497456578105,
+          0.841957455153581,
+          0.8380611566410211
+        ],
+        [
+          0.8494074891360501,
+          0.8118881118881119,
+          0.8261182274359896,
+          0.8309891561580293,
+          0.8472625773473231,
+          0.8462201993391818
+        ],
+        [
+          0.8494074891360501,
+          0.8310275944121731,
+          0.8324353612282916,
+          0.8421984825210632,
+          0.828018278018278,
+          0.8276471135711021
+        ]
+      ]
+    },
+    "dense_bm25_l2logreg": {
+      "bills_20": [
+        [
+          0.5524360318197656,
+          0.503777848599347,
+          0.5219072181727448,
+          0.5408459747297794,
+          0.5580621824359042,
+          0.5390714278343685
+        ],
+        [
+          0.5524360318197656,
+          0.517902066709365,
+          0.5225332671465146,
+          0.5391116443955392,
+          0.5372938568013452,
+          0.44952625082304093
+        ],
+        [
+          0.5524360318197656,
+          0.4256263449317865,
+          0.4442215707418802,
+          0.4868016574376667,
+          0.5154232152040824,
+          0.5275473188465888
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.5594901608970669,
+          0.4764789032824654,
+          0.4837020379865567,
+          0.4938027396390982,
+          0.5465754619432828,
+          0.5530974340954518
+        ],
+        [
+          0.5594901608970669,
+          0.5078253897332844,
+          0.49092383583536553,
+          0.5203569731973695,
+          0.5271716445569102,
+          0.5185616673685556
+        ],
+        [
+          0.5594901608970669,
+          0.4600535654264533,
+          0.42113910777048175,
+          0.4512928823795291,
+          0.477227941323686,
+          0.5262076038453053
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.7547722992638247,
+          0.6619933545586855,
+          0.8019706609656203,
+          0.8420327234074656,
+          0.8296725323268846,
+          0.8260301075751061
+        ],
+        [
+          0.7547722992638247,
+          0.685044685905518,
+          0.7298097704394556,
+          0.7806341553991863,
+          0.7972176355527947,
+          0.7910178170594838
+        ],
+        [
+          0.7547722992638247,
+          0.7621673147944334,
+          0.7870810207127343,
+          0.8080254427126539,
+          0.8362268363510905,
+          0.8308452002913679
+        ]
+      ]
+    },
+    "dense_bm25_rocchio": {
+      "bills_20": [
+        [
+          0.5524360318197656,
+          0.5240244554955144,
+          0.5472951271090596,
+          0.5594635220210302,
+          0.5640794957592228,
+          0.5351134862254037
+        ],
+        [
+          0.5524360318197656,
+          0.5360741507717088,
+          0.5192911730697007,
+          0.5387369741044669,
+          0.5383219586022705,
+          0.47557436701241385
+        ],
+        [
+          0.5524360318197656,
+          0.5109210783989131,
+          0.5108245079946035,
+          0.508002291415931,
+          0.5227685246751854,
+          0.523585939860704
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.5594901608970669,
+          0.4602521187882164,
+          0.4691848727374059,
+          0.479064248254371,
+          0.5040703256521054,
+          0.5128053428588705
+        ],
+        [
+          0.5594901608970669,
+          0.500035335013523,
+          0.5257274195064469,
+          0.5064141447859968,
+          0.5136398224674077,
+          0.5127667001079287
+        ],
+        [
+          0.5594901608970669,
+          0.46375726808026513,
+          0.4238715081562157,
+          0.42899860023024566,
+          0.453451934324173,
+          0.47062999160856317
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.7547722992638247,
+          0.7217598016106658,
+          0.8058580920909031,
+          0.8189956818642911,
+          0.8270007262902551,
+          0.8178003740065453
+        ],
+        [
+          0.7547722992638247,
+          0.664103490964658,
+          0.739707979538183,
+          0.7722621417316158,
+          0.780029494892883,
+          0.7756884820248876
+        ],
+        [
+          0.7547722992638247,
+          0.7972338068874546,
+          0.8064751997587818,
+          0.795328637100097,
+          0.8118386122127448,
+          0.7759649553012146
+        ]
+      ]
+    },
+    "sys1_naive_rocchio_marg_mi": {
+      "bills_20": [
+        [
+          0.6850436955769819,
+          0.21909399426404458,
+          0.3075862333108362,
+          0.3650447926852771,
+          0.404430483091094,
+          0.43669108640383436
+        ],
+        [
+          0.6850436955769819,
+          0.2682497746175807,
+          0.3351911560518087,
+          0.42279184318647234,
+          0.422447731290827,
+          0.4057406131749815
+        ],
+        [
+          0.6850436955769819,
+          0.16920506069457023,
+          0.24753728225132274,
+          0.33914099421522825,
+          0.3675645737998158,
+          0.3948863091689544
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.7042891037362788,
+          0.3788755665991939,
+          0.4511759118711706,
+          0.48827153464989026,
+          0.5159660893992652,
+          0.5223561228658965
+        ],
+        [
+          0.7042891037362788,
+          0.437912848513008,
+          0.5394926710548882,
+          0.5190746036940553,
+          0.5145022547206661,
+          0.5068316390897036
+        ],
+        [
+          0.7042891037362788,
+          0.2590183727127529,
+          0.5325459827537766,
+          0.5219689680030709,
+          0.529169966803389,
+          0.5235114772827558
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8494074891360501,
+          0.6322905332765218,
+          0.794644745946032,
+          0.8038666641311876,
+          0.8096787718263635,
+          0.8066668359622519
+        ],
+        [
+          0.8494074891360501,
+          0.40654897173520305,
+          0.6448149724970292,
+          0.8020568551818551,
+          0.7986603185745942,
+          0.8031966088971748
+        ],
+        [
+          0.8494074891360501,
+          0.5708442905381544,
+          0.7623564889515894,
+          0.7713376315817232,
+          0.8035015838421397,
+          0.8147993432240007
+        ]
+      ]
+    },
+    "sys1_weight_only_nobirth": {
+      "bills_20": [
+        [
+          0.6850436955769819,
+          0.712459730894331,
+          0.7149252152089185,
+          0.7014069958638399,
+          0.7060898294277981,
+          0.6875344638157804
+        ],
+        [
+          0.6850436955769819,
+          0.6731801453782952,
+          0.6463716104618781,
+          0.6840168809469118,
+          0.6630121255637367,
+          0.5743742008535382
+        ],
+        [
+          0.6850436955769819,
+          0.6791896778562074,
+          0.6867282481110061,
+          0.68105441062847,
+          0.6389917695930871,
+          0.6340270147860797
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.7042891037362788,
+          0.709231087406045,
+          0.6950049736521252,
+          0.6901198257080611,
+          0.7020701243675184,
+          0.7141972255158834
+        ],
+        [
+          0.7042891037362788,
+          0.7154744120098729,
+          0.7044584910844071,
+          0.7066637495674609,
+          0.6970691868791435,
+          0.6919831598275645
+        ],
+        [
+          0.7042891037362788,
+          0.6953758078859397,
+          0.6655986450910657,
+          0.6691013814369734,
+          0.6844113525609998,
+          0.6935291236548237
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8494074891360501,
+          0.8377673856441253,
+          0.8114312391623315,
+          0.8475497456578105,
+          0.8463111966501797,
+          0.8449708649981874
+        ],
+        [
+          0.8494074891360501,
+          0.8118881118881119,
+          0.8211373845241122,
+          0.8336106524274384,
+          0.8497952093364133,
+          0.8519758704183018
+        ],
+        [
+          0.8494074891360501,
+          0.8310275944121731,
+          0.8324353612282916,
+          0.8421984825210632,
+          0.828018278018278,
+          0.8276471135711021
+        ]
+      ]
+    },
+    "ranksteer_llm": {
+      "bills_20": [
+        [
+          0.6381874976600865,
+          0.6351570755872873,
+          0.6400143157336311,
+          0.6278942228043602,
+          0.6284835701674958,
+          0.6304476921441243
+        ],
+        [
+          0.6381874976600865,
+          0.6156952476655857,
+          0.6228976237462116,
+          0.6472220600326036,
+          0.6439088463270571,
+          0.627516257503357
+        ],
+        [
+          0.6381874976600865,
+          0.560352051957312,
+          0.6073746347866698,
+          0.6227223280636174,
+          0.6072010081742002,
+          0.6190052390646608
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.6541637203605252,
+          0.6507361593189267,
+          0.63525621646062,
+          0.6360498672542708,
+          0.6375935465805685,
+          0.6335772439718547
+        ],
+        [
+          0.6541637203605252,
+          0.6439096053863794,
+          0.6416422152113186,
+          0.6252637827690563,
+          0.6299923306241236,
+          0.627981908255452
+        ],
+        [
+          0.6541637203605252,
+          0.6183952362288652,
+          0.631520539565396,
+          0.6317737496048692,
+          0.6290737596420066,
+          0.6403847531752224
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8299870630876253,
+          0.8348880635638309,
+          0.8285034933655903,
+          0.819090252037844,
+          0.8151938216708254,
+          0.8191153902982764
+        ],
+        [
+          0.8299870630876253,
+          0.8021500092643059,
+          0.7899530966847884,
+          0.8216524430900171,
+          0.8177308744625661,
+          0.8264833609644132
+        ],
+        [
+          0.8299870630876253,
+          0.837346987114216,
+          0.8287470454797422,
+          0.834568481300173,
+          0.8383178765590023,
+          0.8358342164282834
+        ]
+      ]
+    },
+    "lloom_rewrite": {
+      "bills_20": [
+        [
+          0.6381874976600865,
+          0.5785698070004257,
+          0.6153494323546289,
+          0.5877998881543428,
+          0.5910124717532643,
+          0.5986862858275783
+        ],
+        [
+          0.6381874976600865,
+          0.6027112910512904,
+          0.5988952305982198,
+          0.5844682556853005,
+          0.6012986486921166,
+          0.6018677787003395
+        ],
+        [
+          0.6381874976600865,
+          0.561790780629412,
+          0.5886330387432274,
+          0.5724579316722453,
+          0.586967777937466,
+          0.5901398418307144
+        ]
+      ],
+      "ng20_10": [
+        [
+          0.6541637203605252,
+          0.552843099143218,
+          0.6013820516889121,
+          0.5674686586774712,
+          0.5668228258972545,
+          0.5819116958417808
+        ],
+        [
+          0.6541637203605252,
+          0.6019976576217406,
+          0.6024155549232596,
+          0.5590394730962709,
+          0.5622576878818152,
+          0.549924921742969
+        ],
+        [
+          0.6541637203605252,
+          0.5971480885534312,
+          0.5940735495922903,
+          0.5967243397472876,
+          0.5662328196672788,
+          0.6115420210980699
+        ]
+      ],
+      "ohsumed_6": [
+        [
+          0.8299870630876253,
+          0.7746467609438263,
+          0.8023376852756906,
+          0.7747230627665411,
+          0.7721084569488825,
+          0.7804780013478387
+        ],
+        [
+          0.8299870630876253,
+          0.7431808957559035,
+          0.7018725497765311,
+          0.7750721875740304,
+          0.7842501222313613,
+          0.7252504947193796
+        ],
+        [
+          0.8299870630876253,
+          0.7173021671969714,
+          0.695876581893471,
+          0.7966687273229702,
+          0.7665963974242178,
+          0.784200859831112
+        ]
+      ]
+    }
+  },
+  "collateral_surgery": {
+    "total_bound_checks": 1080,
+    "bound_violations": 0,
+    "modes": {
+      "unconstrained_shared": {
+        "sibling_churn_by_round_1_to_5": [
+          0.006919305107648873,
+          0.010993907337413776,
+          0.014133121441862047,
+          0.01608359786515559,
+          0.0197181776082104
+        ],
+        "inter_sibling_churn_by_round_1_to_5": [
+          0.004957659341795712,
+          0.008258052510288523,
+          0.011168332036935236,
+          0.013173359761681946,
+          0.015019580420649846
+        ],
+        "round3_sibling_churn_ci": {
+          "mean": 0.014133121441862047,
+          "ci95": [
+            0.010429962872289303,
+            0.01880516202870972
+          ],
+          "se": 0.002151468305933522
+        },
+        "single_refined_topic_ap_r3": 0.7700384402269498
+      },
+      "fork_only": {
+        "sibling_churn_by_round_1_to_5": [
+          0.0016002211784625973,
+          0.0018863195263485084,
+          0.0018197029605371655,
+          0.0020416535500654464,
+          0.002787593802946089
+        ],
+        "inter_sibling_churn_by_round_1_to_5": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "round3_sibling_churn_ci": {
+          "mean": 0.0018197029605371655,
+          "ci95": [
+            0.0004159326387233194,
+            0.0038944185885693835
+          ],
+          "se": 0.0009035451590155417
+        },
+        "analytical_bound_by_round_1_to_5": [
+          0.024253099797544753,
+          0.038727144789370935,
+          0.04616288321363094,
+          0.051588668019211484,
+          0.06633726300704834
+        ],
+        "round3_analytical_bound_mean": 0.04616288321363094,
+        "single_refined_topic_ap_r3": 0.7700384402269498
+      },
+      "safe_fork_tr": {
+        "sibling_churn_by_round_1_to_5": [
+          0.0016002211784625973,
+          0.0014673485191422071,
+          0.0015264232554927546,
+          0.0012766935820694252,
+          0.0018977936074908869
+        ],
+        "inter_sibling_churn_by_round_1_to_5": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "round3_sibling_churn_ci": {
+          "mean": 0.0015264232554927546,
+          "ci95": [
+            0.0004033429591200265,
+            0.0031520552861695954
+          ],
+          "se": 0.0007124054325082186
+        },
+        "analytical_bound_by_round_1_to_5": [
+          0.024253099797544753,
+          0.037679717271355176,
+          0.0454087354006596,
+          0.049653292269793994,
+          0.06187089946832792
+        ],
+        "round3_analytical_bound_mean": 0.0454087354006596,
+        "single_refined_topic_ap_r3": 0.7700405985624414
+      },
+      "lloom_rewrite_single": {
+        "sibling_churn_by_round_1_to_5": [
+          0.004448272995168662,
+          0.00429738000844541,
+          0.004073397700061938,
+          0.005113444321120566,
+          0.004356207263849559
+        ],
+        "inter_sibling_churn_by_round_1_to_5": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "round3_sibling_churn_ci": {
+          "mean": 0.004073397700061938,
+          "ci95": [
+            0.00210966115495446,
+            0.0065527249376477106
+          ],
+          "se": 0.0011565864018114054
+        }
+      }
+    }
+  },
+  "primary_tests_round3": {
+    "K1_vs_dense_bm25_l2logreg_margin_0.02": {
+      "delta_mean": 0.1494958398898254,
+      "ci95": [
+        0.10733207395113757,
+        0.19444554696715874
+      ],
+      "margin": 0.02,
+      "p_onesided": 9.999000099990002e-05,
+      "p_twosided": 9.999000099990002e-05,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 35,
+      "topics_lost": 1,
+      "topics_tied": 0
+    },
+    "K1_vs_dense_bm25_l2logreg_zero_margin": {
+      "delta_mean": 0.1494958398898254,
+      "ci95": [
+        0.10733207395113757,
+        0.19444554696715874
+      ],
+      "margin": 0.0,
+      "p_onesided": 9.999000099990002e-05,
+      "p_twosided": 9.999000099990002e-05,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 35,
+      "topics_lost": 1,
+      "topics_tied": 0
+    },
+    "K2a_ap_vs_naive_rocchio_marg_mi": {
+      "delta_mean": 0.0765327094942026,
+      "ci95": [
+        0.04170378783409781,
+        0.11920991085137984
+      ],
+      "margin": 0.0,
+      "p_onesided": 0.0008999100089991,
+      "p_twosided": 0.0008999100089991,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 32,
+      "topics_lost": 4,
+      "topics_tied": 0
+    },
+    "K2b_ece_reduction_vs_naive_rocchio_marg_mi": {
+      "delta_mean": 0.21758911648525797,
+      "ci95": [
+        0.1984526843862205,
+        0.2359469740789054
+      ],
+      "margin": 0.0,
+      "p_onesided": 9.999000099990002e-05,
+      "p_twosided": 9.999000099990002e-05,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 36,
+      "topics_lost": 0,
+      "topics_tied": 0
+    },
+    "K3_noninferiority_vs_lloom_margin_neg0.02": {
+      "delta_mean": 0.0916388371911888,
+      "ci95": [
+        0.06380739110389995,
+        0.11974586595875962
+      ],
+      "margin": -0.02,
+      "p_onesided": 9.999000099990002e-05,
+      "p_twosided": 9.999000099990002e-05,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 34,
+      "topics_lost": 2,
+      "topics_tied": 0
+    },
+    "K3_superiority_vs_lloom_zero_margin": {
+      "delta_mean": 0.0916388371911888,
+      "ci95": [
+        0.06380739110389995,
+        0.11974586595875962
+      ],
+      "margin": 0.0,
+      "p_onesided": 9.999000099990002e-05,
+      "p_twosided": 9.999000099990002e-05,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 34,
+      "topics_lost": 2,
+      "topics_tied": 0
+    },
+    "A1_vs_weight_only_nobirth": {
+      "delta_mean": 0.0019995444775704097,
+      "ci95": [
+        -0.0002092185212054645,
+        0.0057026243870092995
+      ],
+      "margin": 0.0,
+      "p_onesided": 0.11288871112888711,
+      "p_twosided": 0.17528247175282471,
+      "p_signflip_onesided": 0.09299535023248838,
+      "topics_won": 8,
+      "topics_lost": 8,
+      "topics_tied": 20
+    },
+    "A2_vs_ranksteer_llm": {
+      "delta_mean": 0.04295210361470819,
+      "ci95": [
+        0.019310037633624773,
+        0.06828746054433522
+      ],
+      "margin": 0.0,
+      "p_onesided": 0.0004999500049995,
+      "p_twosided": 0.0004999500049995,
+      "p_signflip_onesided": 0.0007499625018749063,
+      "topics_won": 28,
+      "topics_lost": 8,
+      "topics_tied": 0
+    },
+    "A3_vs_dense_bm25_rocchio": {
+      "delta_mean": 0.16860301408429668,
+      "ci95": [
+        0.12338616367826363,
+        0.21671277193506655
+      ],
+      "margin": 0.0,
+      "p_onesided": 9.999000099990002e-05,
+      "p_twosided": 9.999000099990002e-05,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 35,
+      "topics_lost": 1,
+      "topics_tied": 0
+    },
+    "A4_churn_reduction_safe_vs_unconstrained": {
+      "delta_mean": 0.012606698186369293,
+      "ci95": [
+        0.009077544487531905,
+        0.017148982039844954
+      ],
+      "margin": 0.0,
+      "p_onesided": 9.999000099990002e-05,
+      "p_twosided": 9.999000099990002e-05,
+      "p_signflip_onesided": 4.999750012499375e-05,
+      "topics_won": 35,
+      "topics_lost": 0,
+      "topics_tied": 1
+    }
+  },
+  "holm_adjusted_p_primary": {
+    "K1_vs_dense_bm25_l2logreg_margin_0.02": 0.00029997000299970003,
+    "K3_noninferiority_vs_lloom_margin_neg0.02": 0.00029997000299970003,
+    "K2_cov_cmi_vs_naive_best_of_ap_or_ece": 0.00029997000299970003
+  },
+  "timing_breakdown": {
+    "bills_20": {
+      "n_eval_docs": 520,
+      "num_bank_items": 81,
+      "jeff_eval_prefill_total_sec": 702.2893676757812,
+      "jeff_eval_sec_per_doc": 1.3388826847076416,
+      "cov_fit_ms": 71.68194651603699,
+      "lloom_single_topic_round_latency_ms": 37365.882105435485,
+      "ranksteer_eval_total_sec": 58.17718505859375
+    },
+    "ng20_10": {
+      "n_eval_docs": 340,
+      "num_bank_items": 54,
+      "jeff_eval_prefill_total_sec": 319.4776916503906,
+      "jeff_eval_sec_per_doc": 0.9340463876724243,
+      "cov_fit_ms": 0.9668432176113129,
+      "lloom_single_topic_round_latency_ms": 30306.930846776122,
+      "ranksteer_eval_total_sec": 27.281024932861328
+    },
+    "ohsumed_6": {
+      "n_eval_docs": 240,
+      "num_bank_items": 36,
+      "jeff_eval_prefill_total_sec": 176.07017517089844,
+      "jeff_eval_sec_per_doc": 0.7286738753318787,
+      "cov_fit_ms": 0.6576329469680786,
+      "lloom_single_topic_round_latency_ms": 17803.67822131073,
+      "ranksteer_eval_total_sec": 18.65583610534668
+    }
+  },
+  "interactive_round3_latency_ms": {
+    "proposed_sys1_cov_cmi": 18.02659531434377,
+    "lloom_rewrite": 32144.694997342653,
+    "speedup_factor_interactive": 1783.1817066290441
+  },
+  "active_predicate_counts_mean_by_round": {
+    "proposed_sys1_cov_cmi": [
+      4.0,
+      4.0,
+      4.101851851851852,
+      4.2592592592592595,
+      4.416666666666667,
+      4.657407407407407
+    ],
+    "sys1_naive_rocchio_marg_mi": [
+      4.0,
+      4.62037037037037,
+      5.5092592592592595,
+      6.472222222222222,
+      7.462962962962963,
+      7.833333333333333
+    ],
+    "sys1_weight_only_nobirth": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ]
+  },
+  "protocol_sha256": "ab8c2003bf61d4a7276df7cf16609eef5349c80e372da459a5830a97b3480587",
+  "verdict_summary": {
+    "verdict": "GO",
+    "criteria": {
+      "K1_beat_dense_bm25_by_0.02_strict_supermargin": {
+        "pass": true,
+        "pass_point_ge_0.02_and_zero_null_holm": true,
+        "delta_ap": 0.1494958398898254,
+        "holm_p_supermargin_0.02": 0.00029997000299970003,
+        "holm_p_zero_null": 0.00029997000299970003
+      },
+      "K2_cov_cmi_beats_naive_rocchio_marg_mi": {
+        "pass": true,
+        "delta_ap": 0.0765327094942026,
+        "ece_reduction": 0.21758911648525797,
+        "holm_p": 0.00029997000299970003
+      },
+      "K3_accuracy_at_latency_vs_lloom": {
+        "pass": true,
+        "delta_ap": 0.0916388371911888,
+        "interactive_speedup_x": 1783.1817066290441,
+        "safe_sibling_churn_r3": 0.0015264232554927546,
+        "lloom_sibling_churn_r3": 0.004073397700061938,
+        "holm_p_noninf_0.02": 0.00029997000299970003
+      },
+      "K4_blast_radius_bound_and_churn": {
+        "pass": true,
+        "bound_violations": 0,
+        "safe_sibling_churn_r3": 0.0015264232554927546,
+        "unconstrained_sibling_churn_r3": 0.014133121441862047
+      }
+    },
+    "holm_zero_null_reference": {
+      "K1_vs_dense_bm25_l2logreg_zero_margin": 0.00029997000299970003,
+      "K3_noninferiority_vs_lloom_margin_neg0.02": 0.00029997000299970003,
+      "K2_cov_cmi_vs_naive_best": 0.00029997000299970003
+    }
+  }
+}

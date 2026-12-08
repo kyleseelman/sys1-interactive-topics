@@ -1,0 +1,3004 @@
+{
+ "pools": {
+  "bills_20": {
+   "candidate_pools": {
+    "bills_comm_bank": [
+     4,
+     6,
+     7,
+     25,
+     27,
+     28,
+     30,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "bills_comm_fin": [
+     5,
+     6,
+     7,
+     25,
+     27,
+     29,
+     30,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "bills_comm_sec": [
+     4,
+     5,
+     6,
+     27,
+     28,
+     29,
+     30,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "bills_comm_smb": [
+     4,
+     5,
+     7,
+     25,
+     27,
+     29,
+     30,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "bills_energy_cons": [
+     8,
+     9,
+     11,
+     25,
+     26,
+     29,
+     30,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "bills_energy_elec": [
+     8,
+     9,
+     10,
+     25,
+     26,
+     29,
+     30,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "bills_energy_oil": [
+     9,
+     10,
+     11,
+     25,
+     26,
+     29,
+     30,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "bills_energy_ren": [
+     8,
+     10,
+     11,
+     25,
+     26,
+     29,
+     30,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "bills_env_air": [
+     16,
+     18,
+     19,
+     25,
+     26,
+     29,
+     30,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80
+    ],
+    "bills_env_spec": [
+     17,
+     18,
+     19,
+     25,
+     27,
+     29,
+     30,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80
+    ],
+    "bills_env_waste": [
+     16,
+     17,
+     18,
+     25,
+     26,
+     29,
+     30,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80
+    ],
+    "bills_env_water": [
+     16,
+     17,
+     19,
+     25,
+     26,
+     27,
+     29,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80
+    ],
+    "bills_health_drug": [
+     0,
+     1,
+     3,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "bills_health_fac": [
+     0,
+     1,
+     2,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "bills_health_ins": [
+     1,
+     2,
+     3,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "bills_health_reform": [
+     0,
+     2,
+     3,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "bills_law_code": [
+     12,
+     13,
+     14,
+     25,
+     27,
+     28,
+     30,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70
+    ],
+    "bills_law_court": [
+     12,
+     13,
+     15,
+     26,
+     27,
+     28,
+     30,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70
+    ],
+    "bills_law_drugs": [
+     12,
+     14,
+     15,
+     26,
+     27,
+     28,
+     30,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70
+    ],
+    "bills_law_fam": [
+     13,
+     14,
+     15,
+     25,
+     27,
+     28,
+     30,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70
+    ]
+   },
+   "initial_active": {
+    "bills_comm_bank": [
+     5,
+     21,
+     29,
+     26
+    ],
+    "bills_comm_fin": [
+     4,
+     21,
+     26,
+     28
+    ],
+    "bills_comm_sec": [
+     7,
+     21,
+     26,
+     25
+    ],
+    "bills_comm_smb": [
+     6,
+     21,
+     26,
+     28
+    ],
+    "bills_energy_cons": [
+     10,
+     22,
+     27,
+     28
+    ],
+    "bills_energy_elec": [
+     11,
+     22,
+     27,
+     28
+    ],
+    "bills_energy_oil": [
+     8,
+     22,
+     27,
+     28
+    ],
+    "bills_energy_ren": [
+     9,
+     22,
+     27,
+     28
+    ],
+    "bills_env_air": [
+     17,
+     24,
+     28,
+     27
+    ],
+    "bills_env_spec": [
+     16,
+     24,
+     28,
+     26
+    ],
+    "bills_env_waste": [
+     19,
+     24,
+     28,
+     27
+    ],
+    "bills_env_water": [
+     18,
+     24,
+     28,
+     30
+    ],
+    "bills_health_drug": [
+     2,
+     20,
+     25,
+     30
+    ],
+    "bills_health_fac": [
+     3,
+     20,
+     30,
+     25
+    ],
+    "bills_health_ins": [
+     0,
+     20,
+     30,
+     25
+    ],
+    "bills_health_reform": [
+     1,
+     20,
+     30,
+     25
+    ],
+    "bills_law_code": [
+     15,
+     23,
+     29,
+     26
+    ],
+    "bills_law_court": [
+     14,
+     23,
+     29,
+     25
+    ],
+    "bills_law_drugs": [
+     13,
+     23,
+     25,
+     29
+    ],
+    "bills_law_fam": [
+     12,
+     23,
+     29,
+     26
+    ]
+   },
+   "items": [
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Health Insurance.",
+      "true": "Yes, the document primarily addresses Health Insurance."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Health Insurance' (Legislation concerning health insurance coverage and benefits.)?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_ins",
+     "qid": "bills_health_ins__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Health Care Reform.",
+      "true": "Yes, the document primarily addresses Health Care Reform."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Health Care Reform' (Legislation concerning systemic health care delivery and payment reform.)?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_reform",
+     "qid": "bills_health_reform__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Pharmaceutical & Drug Industry.",
+      "true": "Yes, the document primarily addresses Pharmaceutical & Drug Industry."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Pharmaceutical & Drug Industry' (Legislation concerning prescription drugs and pharmaceutical regulation.)?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_drug",
+     "qid": "bills_health_drug__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Medical Facilities.",
+      "true": "Yes, the document primarily addresses Medical Facilities."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Medical Facilities' (Legislation concerning hospitals, clinics, and medical facilities.)?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_fac",
+     "qid": "bills_health_fac__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Consumer Finance.",
+      "true": "Yes, the document primarily addresses Consumer Finance."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Consumer Finance' (Legislation concerning consumer credit, mortgages, and financial protection.)?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_fin",
+     "qid": "bills_comm_fin__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Banking Institutions.",
+      "true": "Yes, the document primarily addresses Banking Institutions."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Banking Institutions' (Legislation concerning banks, depository institutions, and banking oversight.)?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_bank",
+     "qid": "bills_comm_bank__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Small Businesses.",
+      "true": "Yes, the document primarily addresses Small Businesses."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Small Businesses' (Legislation concerning small business loans, programs, and assistance.)?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_smb",
+     "qid": "bills_comm_smb__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Securities & Commodities.",
+      "true": "Yes, the document primarily addresses Securities & Commodities."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Securities & Commodities' (Legislation concerning securities markets, exchanges, and commodities.)?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_sec",
+     "qid": "bills_comm_sec__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Natural Gas & Oil.",
+      "true": "Yes, the document primarily addresses Natural Gas & Oil."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Natural Gas & Oil' (Legislation concerning petroleum, oil drilling, and natural gas production.)?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_oil",
+     "qid": "bills_energy_oil__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Alternative & Renewable Energy.",
+      "true": "Yes, the document primarily addresses Alternative & Renewable Energy."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Alternative & Renewable Energy' (Legislation concerning solar, wind, biofuels, and renewable energy.)?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_ren",
+     "qid": "bills_energy_ren__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Energy Conservation.",
+      "true": "Yes, the document primarily addresses Energy Conservation."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Energy Conservation' (Legislation concerning energy efficiency and conservation standards.)?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_cons",
+     "qid": "bills_energy_cons__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Electric Power & Grid.",
+      "true": "Yes, the document primarily addresses Electric Power & Grid."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Electric Power & Grid' (Legislation concerning electric utilities, power generation, and transmission.)?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_elec",
+     "qid": "bills_energy_elec__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Domestic & Family Law.",
+      "true": "Yes, the document primarily addresses Domestic & Family Law."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Domestic & Family Law' (Legislation concerning family law, domestic relations, and juvenile matters.)?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_fam",
+     "qid": "bills_law_fam__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Controlled Substances & Illegal Drugs.",
+      "true": "Yes, the document primarily addresses Controlled Substances & Illegal Drugs."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Controlled Substances & Illegal Drugs' (Legislation concerning illicit drug trafficking and enforcement.)?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_drugs",
+     "qid": "bills_law_drugs__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Courts & Judicial Administration.",
+      "true": "Yes, the document primarily addresses Courts & Judicial Administration."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Courts & Judicial Administration' (Legislation concerning federal courts, judgeships, and judicial procedure.)?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_court",
+     "qid": "bills_law_court__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Criminal & Civil Code.",
+      "true": "Yes, the document primarily addresses Criminal & Civil Code."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Criminal & Civil Code' (Legislation amending criminal offenses, sentencing, and civil liability.)?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_code",
+     "qid": "bills_law_code__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Species & Forest Protection.",
+      "true": "Yes, the document primarily addresses Species & Forest Protection."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Species & Forest Protection' (Legislation concerning wildlife conservation, endangered species, and forests.)?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_spec",
+     "qid": "bills_env_spec__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Air Quality & Emissions.",
+      "true": "Yes, the document primarily addresses Air Quality & Emissions."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Air Quality & Emissions' (Legislation concerning air pollution, emissions, and clean air regulation.)?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_air",
+     "qid": "bills_env_air__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Safe Drinking Water.",
+      "true": "Yes, the document primarily addresses Safe Drinking Water."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Safe Drinking Water' (Legislation concerning drinking water quality and municipal water safety.)?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_water",
+     "qid": "bills_env_water__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Hazardous Waste & Toxics.",
+      "true": "Yes, the document primarily addresses Hazardous Waste & Toxics."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Hazardous Waste & Toxics' (Legislation concerning toxic substances, Superfund, and hazardous waste.)?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_waste",
+     "qid": "bills_env_waste__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Health domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Health (covering areas such as Health Insurance, Health Care Reform, Pharmaceutical & Drug Industry, Medical Facilities)?",
+     "macro_group": "Health",
+     "owner_topic": null,
+     "qid": "bills_20__macro_health",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Domestic Commerce domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Domestic Commerce (covering areas such as Consumer Finance, Banking Institutions, Small Businesses, Securities & Commodities)?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": null,
+     "qid": "bills_20__macro_domestic_commerce",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Energy domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Energy (covering areas such as Natural Gas & Oil, Alternative & Renewable Energy, Energy Conservation, Electric Power & Grid)?",
+     "macro_group": "Energy",
+     "owner_topic": null,
+     "qid": "bills_20__macro_energy",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Law and Crime domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Law and Crime (covering areas such as Domestic & Family Law, Controlled Substances & Illegal Drugs, Courts & Judicial Administration, Criminal & Civil Code)?",
+     "macro_group": "Law and Crime",
+     "owner_topic": null,
+     "qid": "bills_20__macro_law_and_crime",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Environment domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Environment (covering areas such as Species & Forest Protection, Air Quality & Emissions, Safe Drinking Water, Hazardous Waste & Toxics)?",
+     "macro_group": "Environment",
+     "owner_topic": null,
+     "qid": "bills_20__macro_environment",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the regulation of pharmaceuticals and drug pricing to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "bills_20__score_0",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the regulation of financial services and consumer protection to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "bills_20__score_1",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the regulation of energy production and conservation to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "bills_20__score_2",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the regulation of environmental protection and conservation to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "bills_20__score_3",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the regulation of legal and judicial processes to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "bills_20__score_4",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the regulation of healthcare access and quality to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "bills_20__score_5",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill establish or amend a health insurance program or coverage for all Americans or specific groups?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_ins",
+     "qid": "bills_health_ins__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily focused on systemic health care delivery reform, pharmaceutical regulation, or medical facilities?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_ins",
+     "qid": "bills_health_ins__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Health Insurance.",
+      "true": "Yes, it is mainly about Health Insurance."
+     },
+     "instructions": "Is the main focus of the bill about health insurance coverage or benefits?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_ins",
+     "qid": "bills_health_ins__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill propose systemic changes to health care delivery or payment systems?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_reform",
+     "qid": "bills_health_reform__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily focused on health insurance coverage, prescription drugs, or medical facilities?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_reform",
+     "qid": "bills_health_reform__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend the Federal Food, Drug, and Cosmetic Act or address prescription drug advertising and promotion?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_drug",
+     "qid": "bills_health_drug__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily about health insurance coverage, health care delivery reform, or medical facilities?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_drug",
+     "qid": "bills_health_drug__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Pharmaceutical & Drug Industry.",
+      "true": "Yes, it is mainly about Pharmaceutical & Drug Industry."
+     },
+     "instructions": "Is the legislation centered on prescription drugs or pharmaceutical regulation?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_drug",
+     "qid": "bills_health_drug__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend or address specific provisions related to funding, operations, or regulations of hospitals, clinics, or other medical facilities?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_fac",
+     "qid": "bills_health_fac__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily focused on health insurance coverage, benefits, systemic health care reform, or pharmaceutical regulation?",
+     "macro_group": "Health",
+     "owner_topic": "bills_health_fac",
+     "qid": "bills_health_fac__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend the Truth in Lending Act or Fair Credit Reporting Act to protect consumers from unreasonable credit rates or identity theft?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_fin",
+     "qid": "bills_comm_fin__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily about banking oversight, small business loans, or securities markets?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_fin",
+     "qid": "bills_comm_fin__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Consumer Finance.",
+      "true": "Yes, it is mainly about Consumer Finance."
+     },
+     "instructions": "Is the bill focused on consumer finance protections such as credit rates, disclosures, or identity theft?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_fin",
+     "qid": "bills_comm_fin__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend or refer to legislation specifically related to banks or depository institutions?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_bank",
+     "qid": "bills_comm_bank__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily focused on consumer credit, small business loans, or securities markets?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_bank",
+     "qid": "bills_comm_bank__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend or reauthorize a program under the Small Business Act?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_smb",
+     "qid": "bills_comm_smb__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily about consumer credit, mortgages, or financial protection?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_smb",
+     "qid": "bills_comm_smb__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Small Businesses.",
+      "true": "Yes, it is mainly about Small Businesses."
+     },
+     "instructions": "Is the legislation focused on small business loans or assistance programs?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_smb",
+     "qid": "bills_comm_smb__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend or relate to the Securities Exchange Act of 1934, the Securities Act of 1933, or the Commodity Exchange Act?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_sec",
+     "qid": "bills_comm_sec__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill primarily address consumer credit, mortgages, or banking oversight?",
+     "macro_group": "Domestic Commerce",
+     "owner_topic": "bills_comm_sec",
+     "qid": "bills_comm_sec__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend the Internal Revenue Code to address oil or natural gas taxation?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_oil",
+     "qid": "bills_energy_oil__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill primarily focus on renewable energy sources like solar or wind?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_oil",
+     "qid": "bills_energy_oil__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Natural Gas & Oil.",
+      "true": "Yes, it is mainly about Natural Gas & Oil."
+     },
+     "instructions": "Is the bill centered on legislation concerning petroleum or natural gas?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_oil",
+     "qid": "bills_energy_oil__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend tax codes or provide credits specifically for solar, wind, or other renewable energy sources?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_ren",
+     "qid": "bills_energy_ren__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily focused on natural gas, oil drilling, energy conservation standards, or electric power grid regulations?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_ren",
+     "qid": "bills_energy_ren__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill aim to establish or amend energy efficiency standards or tax credits for appliances or buildings?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_cons",
+     "qid": "bills_energy_cons__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily focused on oil drilling, natural gas production, renewable energy sources, or electric power generation?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_cons",
+     "qid": "bills_energy_cons__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Energy Conservation.",
+      "true": "Yes, it is mainly about Energy Conservation."
+     },
+     "instructions": "Is the legislation centered on enhancing energy efficiency and conservation standards?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_cons",
+     "qid": "bills_energy_cons__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend the Public Utility Regulatory Policies Act of 1978 or the Federal Power Act regarding electric utilities or transmission facilities?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_elec",
+     "qid": "bills_energy_elec__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill primarily focus on renewable energy sources, energy efficiency, or petroleum/oil drilling?",
+     "macro_group": "Energy",
+     "owner_topic": "bills_energy_elec",
+     "qid": "bills_energy_elec__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill address family law, domestic relations, or juvenile matters directly?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_fam",
+     "qid": "bills_law_fam__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily about drug trafficking, court procedures, or criminal offenses?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_fam",
+     "qid": "bills_law_fam__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Domestic & Family Law.",
+      "true": "Yes, it is mainly about Domestic & Family Law."
+     },
+     "instructions": "Is the primary focus of the bill on domestic or family legal issues?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_fam",
+     "qid": "bills_law_fam__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend the Controlled Substances Act or address illicit drug trafficking enforcement?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_drugs",
+     "qid": "bills_law_drugs__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily about family law, courts administration, or criminal sentencing unrelated to drugs?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_drugs",
+     "qid": "bills_law_drugs__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill propose changes to federal judgeships, court procedures, or the judicial system structure?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_court",
+     "qid": "bills_law_court__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily focused on criminal offenses, sentencing, drug trafficking, or family law?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_court",
+     "qid": "bills_law_court__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Courts & Judicial Administration.",
+      "true": "Yes, it is mainly about Courts & Judicial Administration."
+     },
+     "instructions": "Is the bill centered on federal court reforms or judicial administration matters?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_court",
+     "qid": "bills_law_court__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend criminal offenses, sentencing, or civil liability?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_code",
+     "qid": "bills_law_code__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the bill primarily about family law, drug trafficking enforcement, or federal court procedures?",
+     "macro_group": "Law and Crime",
+     "owner_topic": "bills_law_code",
+     "qid": "bills_law_code__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend the Endangered Species Act of 1973 or involve wildlife conservation measures for endangered species or forests?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_spec",
+     "qid": "bills_env_spec__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill primarily address air quality, emissions, drinking water safety, or hazardous waste management?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_spec",
+     "qid": "bills_env_spec__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Species & Forest Protection.",
+      "true": "Yes, it is mainly about Species & Forest Protection."
+     },
+     "instructions": "Is the bill centered on legislation for wildlife conservation, endangered species, or forest protection?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_spec",
+     "qid": "bills_env_spec__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend the Clean Air Act or address emissions from electric utility steam generating units?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_air",
+     "qid": "bills_env_air__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill primarily focus on protecting endangered species, ensuring safe drinking water, or managing hazardous waste?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_air",
+     "qid": "bills_env_air__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend or relate to the Safe Drinking Water Act or drinking water quality standards?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_water",
+     "qid": "bills_env_water__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill primarily focus on air quality, emissions, wildlife conservation, or hazardous waste management?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_water",
+     "qid": "bills_env_water__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Safe Drinking Water.",
+      "true": "Yes, it is mainly about Safe Drinking Water."
+     },
+     "instructions": "Is the bill centered on legislation concerning drinking water safety and quality?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_water",
+     "qid": "bills_env_water__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill amend or relate to the Hazardous Substance Superfund or the Toxic Substances Control Act?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_waste",
+     "qid": "bills_env_waste__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the bill primarily address air quality, emissions, endangered species, forests, or drinking water safety?",
+     "macro_group": "Environment",
+     "owner_topic": "bills_env_waste",
+     "qid": "bills_env_waste__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    }
+   ],
+   "num_items": 81
+  },
+  "ng20_10": {
+   "candidate_pools": {
+    "ng_atheism": [
+     7,
+     9,
+     13,
+     14,
+     17,
+     18,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53
+    ],
+    "ng_christ": [
+     8,
+     9,
+     13,
+     14,
+     17,
+     18,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53
+    ],
+    "ng_elec": [
+     5,
+     6,
+     14,
+     15,
+     16,
+     18,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "ng_guns": [
+     7,
+     8,
+     13,
+     14,
+     16,
+     18,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53
+    ],
+    "ng_ibm_hw": [
+     1,
+     2,
+     3,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "ng_mac_hw": [
+     0,
+     2,
+     3,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "ng_med": [
+     4,
+     6,
+     13,
+     14,
+     16,
+     18,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "ng_mswin": [
+     0,
+     1,
+     3,
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "ng_space": [
+     4,
+     5,
+     13,
+     15,
+     16,
+     17,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "ng_winx": [
+     0,
+     1,
+     2,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   "initial_active": {
+    "ng_atheism": [
+     8,
+     12,
+     16,
+     15
+    ],
+    "ng_christ": [
+     7,
+     12,
+     16,
+     15
+    ],
+    "ng_elec": [
+     4,
+     11,
+     13,
+     17
+    ],
+    "ng_guns": [
+     9,
+     12,
+     15,
+     17
+    ],
+    "ng_ibm_hw": [
+     0,
+     10,
+     13,
+     17
+    ],
+    "ng_mac_hw": [
+     1,
+     10,
+     13,
+     17
+    ],
+    "ng_med": [
+     5,
+     11,
+     17,
+     15
+    ],
+    "ng_mswin": [
+     2,
+     10,
+     13,
+     17
+    ],
+    "ng_space": [
+     6,
+     11,
+     18,
+     14
+    ],
+    "ng_winx": [
+     3,
+     10,
+     13,
+     15
+    ]
+   },
+   "items": [
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address IBM PC Hardware.",
+      "true": "Yes, the document primarily addresses IBM PC Hardware."
+     },
+     "instructions": "Does this document primarily belong to the topic 'IBM PC Hardware' (Discussions about IBM PC compatible computer hardware and components.)?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_ibm_hw",
+     "qid": "ng_ibm_hw__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Apple Macintosh Hardware.",
+      "true": "Yes, the document primarily addresses Apple Macintosh Hardware."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Apple Macintosh Hardware' (Discussions about Apple Macintosh computer hardware and peripherals.)?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mac_hw",
+     "qid": "ng_mac_hw__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Microsoft Windows OS.",
+      "true": "Yes, the document primarily addresses Microsoft Windows OS."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Microsoft Windows OS' (Discussions about the Microsoft Windows operating system and software.)?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mswin",
+     "qid": "ng_mswin__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address X Window System.",
+      "true": "Yes, the document primarily addresses X Window System."
+     },
+     "instructions": "Does this document primarily belong to the topic 'X Window System' (Discussions about the X11 Window System on Unix workstations.)?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_winx",
+     "qid": "ng_winx__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Electronics & Circuits.",
+      "true": "Yes, the document primarily addresses Electronics & Circuits."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Electronics & Circuits' (Discussions about electronic circuits, components, and electrical engineering.)?",
+     "macro_group": "Science",
+     "owner_topic": "ng_elec",
+     "qid": "ng_elec__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Medicine & Health Science.",
+      "true": "Yes, the document primarily addresses Medicine & Health Science."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Medicine & Health Science' (Discussions about medical conditions, clinical treatments, and health.)?",
+     "macro_group": "Science",
+     "owner_topic": "ng_med",
+     "qid": "ng_med__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Space & Astronautics.",
+      "true": "Yes, the document primarily addresses Space & Astronautics."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Space & Astronautics' (Discussions about space exploration, spacecraft, and astronomy.)?",
+     "macro_group": "Science",
+     "owner_topic": "ng_space",
+     "qid": "ng_space__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Christianity.",
+      "true": "Yes, the document primarily addresses Christianity."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Christianity' (Discussions about Christian faith, theology, and church doctrine.)?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_christ",
+     "qid": "ng_christ__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Atheism & Secularism.",
+      "true": "Yes, the document primarily addresses Atheism & Secularism."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Atheism & Secularism' (Discussions about atheism, skepticism, and secular philosophy.)?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_atheism",
+     "qid": "ng_atheism__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Firearms Policy & Politics.",
+      "true": "Yes, the document primarily addresses Firearms Policy & Politics."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Firearms Policy & Politics' (Discussions about gun laws, firearms regulation, and Second Amendment politics.)?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_guns",
+     "qid": "ng_guns__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Computing domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Computing (covering areas such as IBM PC Hardware, Apple Macintosh Hardware, Microsoft Windows OS, X Window System)?",
+     "macro_group": "Computing",
+     "owner_topic": null,
+     "qid": "ng20_10__macro_computing",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Science domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Science (covering areas such as Electronics & Circuits, Medicine & Health Science, Space & Astronautics)?",
+     "macro_group": "Science",
+     "owner_topic": null,
+     "qid": "ng20_10__macro_science",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Politics & Religion domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Politics & Religion (covering areas such as Christianity, Atheism & Secularism, Firearms Policy & Politics)?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": null,
+     "qid": "ng20_10__macro_politics_religion",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the discussion of technological specifications and performance to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ng20_10__score_0",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the exploration of theoretical or experimental scientific concepts to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ng20_10__score_1",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the debate or discussion of political and social issues to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ng20_10__score_2",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the examination of religious beliefs or practices to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ng20_10__score_3",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the analysis or discussion of health and medical topics to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ng20_10__score_4",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the exploration of space exploration and astronomy to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ng20_10__score_5",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss specific IBM PC compatible hardware components or peripherals?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_ibm_hw",
+     "qid": "ng_ibm_hw__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about Apple Macintosh hardware, Microsoft Windows OS, or the X Window System?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_ibm_hw",
+     "qid": "ng_ibm_hw__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention IBM PC hardware in the context of troubleshooting or upgrading?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_ibm_hw",
+     "qid": "ng_ibm_hw__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about IBM PC Hardware.",
+      "true": "Yes, it is mainly about IBM PC Hardware."
+     },
+     "instructions": "Is the main focus of the snippet IBM PC hardware and components?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_ibm_hw",
+     "qid": "ng_ibm_hw__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss upgrading or troubleshooting Apple Macintosh hardware components?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mac_hw",
+     "qid": "ng_mac_hw__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about IBM PC hardware, Microsoft Windows OS, or the X Window System?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mac_hw",
+     "qid": "ng_mac_hw__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention Apple-specific hardware or peripherals like Macintosh models or Apple monitors?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mac_hw",
+     "qid": "ng_mac_hw__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss specific features or issues related to the Microsoft Windows operating system?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mswin",
+     "qid": "ng_mswin__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about IBM PC hardware, Apple Macintosh hardware, or the X Window System?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mswin",
+     "qid": "ng_mswin__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention problems or solutions related to software running on Microsoft Windows?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mswin",
+     "qid": "ng_mswin__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Microsoft Windows OS.",
+      "true": "Yes, it is mainly about Microsoft Windows OS."
+     },
+     "instructions": "Is the main topic of the snippet Microsoft Windows OS and related software?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_mswin",
+     "qid": "ng_mswin__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention X Window System or X11 specifically?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_winx",
+     "qid": "ng_winx__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about IBM PC, Macintosh, or Microsoft Windows hardware or software?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_winx",
+     "qid": "ng_winx__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss window management or customization in an X Window System context?",
+     "macro_group": "Computing",
+     "owner_topic": "ng_winx",
+     "qid": "ng_winx__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss the calculation or design of electronic circuits or components?",
+     "macro_group": "Science",
+     "owner_topic": "ng_elec",
+     "qid": "ng_elec__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about medical treatments or space exploration?",
+     "macro_group": "Science",
+     "owner_topic": "ng_elec",
+     "qid": "ng_elec__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention specific electronic engineering terms like 'wattage', 'netlist', or 'hFE'?",
+     "macro_group": "Science",
+     "owner_topic": "ng_elec",
+     "qid": "ng_elec__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Electronics & Circuits.",
+      "true": "Yes, it is mainly about Electronics & Circuits."
+     },
+     "instructions": "Is the main focus of the snippet on electronics and circuitry topics?",
+     "macro_group": "Science",
+     "owner_topic": "ng_elec",
+     "qid": "ng_elec__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss medical conditions, clinical treatments, or health science?",
+     "macro_group": "Science",
+     "owner_topic": "ng_med",
+     "qid": "ng_med__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about electronic circuits, components, or space exploration?",
+     "macro_group": "Science",
+     "owner_topic": "ng_med",
+     "qid": "ng_med__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention natural remedies or alternative medical treatments?",
+     "macro_group": "Science",
+     "owner_topic": "ng_med",
+     "qid": "ng_med__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss spacecraft, space exploration, or astronomy?",
+     "macro_group": "Science",
+     "owner_topic": "ng_space",
+     "qid": "ng_space__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about electronic circuits, components, or medical treatments?",
+     "macro_group": "Science",
+     "owner_topic": "ng_space",
+     "qid": "ng_space__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention international space agencies or satellite applications?",
+     "macro_group": "Science",
+     "owner_topic": "ng_space",
+     "qid": "ng_space__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Space & Astronautics.",
+      "true": "Yes, it is mainly about Space & Astronautics."
+     },
+     "instructions": "Is the main topic of the snippet related to space and astronautics?",
+     "macro_group": "Science",
+     "owner_topic": "ng_space",
+     "qid": "ng_space__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss Christian faith, theology, or church doctrine?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_christ",
+     "qid": "ng_christ__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about atheism, skepticism, or gun laws and regulations?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_christ",
+     "qid": "ng_christ__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention Jesus, the Bible, or specific Christian practices?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_christ",
+     "qid": "ng_christ__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss atheism, skepticism, or secular philosophy without mentioning gun laws or Christian doctrine?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_atheism",
+     "qid": "ng_atheism__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about Christian faith, theology, or church doctrine, or does it focus on gun laws and firearms regulation?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_atheism",
+     "qid": "ng_atheism__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet critique religious beliefs or advocate for secular viewpoints without delving into health science or technology?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_atheism",
+     "qid": "ng_atheism__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Atheism & Secularism.",
+      "true": "Yes, it is mainly about Atheism & Secularism."
+     },
+     "instructions": "Is the snippet centered on debates or discussions about atheism and secularism?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_atheism",
+     "qid": "ng_atheism__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet discuss gun laws or regulations related to firearms?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_guns",
+     "qid": "ng_guns__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the snippet primarily about Christian faith, theology, or church doctrine?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_guns",
+     "qid": "ng_guns__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the snippet mention the impact of gun control on crime rates?",
+     "macro_group": "Politics & Religion",
+     "owner_topic": "ng_guns",
+     "qid": "ng_guns__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    }
+   ],
+   "num_items": 54
+  },
+  "ohsumed_6": {
+   "candidate_pools": {
+    "ohs_angina": [
+     0,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "ohs_breast_ca": [
+     3,
+     9,
+     11,
+     12,
+     13,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "ohs_lung_ca": [
+     2,
+     10,
+     11,
+     12,
+     13,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "ohs_mi": [
+     1,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "ohs_t1d": [
+     5,
+     9,
+     10,
+     13,
+     14,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "ohs_t2d": [
+     4,
+     9,
+     10,
+     11,
+     13,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ]
+   },
+   "initial_active": {
+    "ohs_angina": [
+     1,
+     6,
+     11,
+     14
+    ],
+    "ohs_breast_ca": [
+     2,
+     7,
+     10,
+     14
+    ],
+    "ohs_lung_ca": [
+     3,
+     7,
+     9,
+     14
+    ],
+    "ohs_mi": [
+     0,
+     6,
+     11,
+     14
+    ],
+    "ohs_t1d": [
+     4,
+     8,
+     12,
+     11
+    ],
+    "ohs_t2d": [
+     5,
+     8,
+     12,
+     14
+    ]
+   },
+   "items": [
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Myocardial Infarction.",
+      "true": "Yes, the document primarily addresses Myocardial Infarction."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Myocardial Infarction' (Clinical studies primarily focused on acute myocardial infarction.)?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_mi",
+     "qid": "ohs_mi__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Angina Pectoris.",
+      "true": "Yes, the document primarily addresses Angina Pectoris."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Angina Pectoris' (Clinical studies primarily focused on angina pectoris chest pain syndromes.)?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_angina",
+     "qid": "ohs_angina__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Breast Neoplasms.",
+      "true": "Yes, the document primarily addresses Breast Neoplasms."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Breast Neoplasms' (Clinical studies primarily focused on breast cancer diagnosis and therapy.)?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_breast_ca",
+     "qid": "ohs_breast_ca__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Lung Neoplasms.",
+      "true": "Yes, the document primarily addresses Lung Neoplasms."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Lung Neoplasms' (Clinical studies primarily focused on lung and bronchial carcinoma.)?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_lung_ca",
+     "qid": "ohs_lung_ca__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Insulin-Dependent Diabetes.",
+      "true": "Yes, the document primarily addresses Insulin-Dependent Diabetes."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Insulin-Dependent Diabetes' (Clinical studies primarily focused on insulin-dependent diabetes mellitus.)?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t1d",
+     "qid": "ohs_t1d__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, the document does not primarily address Non-Insulin-Dependent Diabetes.",
+      "true": "Yes, the document primarily addresses Non-Insulin-Dependent Diabetes."
+     },
+     "instructions": "Does this document primarily belong to the topic 'Non-Insulin-Dependent Diabetes' (Clinical studies primarily focused on non-insulin-dependent diabetes mellitus.)?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t2d",
+     "qid": "ohs_t2d__seed",
+     "qtype": "noul",
+     "role": "seed_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Cardiovascular domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Cardiovascular (covering areas such as Myocardial Infarction, Angina Pectoris)?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": null,
+     "qid": "ohsumed_6__macro_cardiovascular",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Oncology domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Oncology (covering areas such as Breast Neoplasms, Lung Neoplasms)?",
+     "macro_group": "Oncology",
+     "owner_topic": null,
+     "qid": "ohsumed_6__macro_oncology",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": {
+      "false": "No, it belongs to a different domain.",
+      "true": "Yes, the document belongs to the broad Endocrine domain."
+     },
+     "instructions": "Does this document fall within the broad domain of Endocrine (covering areas such as Insulin-Dependent Diabetes, Non-Insulin-Dependent Diabetes)?",
+     "macro_group": "Endocrine",
+     "owner_topic": null,
+     "qid": "ohsumed_6__macro_endocrine",
+     "qtype": "noul",
+     "role": "macro_noul"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the assessment of tumor cell kinetics or proliferation to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ohsumed_6__score_0",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the surgical intervention or resection of tumors to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ohsumed_6__score_1",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the treatment or management of myocardial infarction to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ohsumed_6__score_2",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the dietary or lifestyle intervention for diabetes management to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ohsumed_6__score_3",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the genetic or molecular mechanism (e.g., oncogene amplification) in tumor development to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ohsumed_6__score_4",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": [
+      "Unrelated or absent from the text",
+      "Brief or tangential mention only",
+      "Substantial secondary component of the text",
+      "Central primary focus of the text"
+     ],
+     "instructions": "How central is the evaluation of biochemical markers or therapeutic efficacy in cancer treatment to this document?",
+     "macro_group": null,
+     "owner_topic": null,
+     "qid": "ohsumed_6__score_5",
+     "qtype": "score",
+     "role": "shared_score"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the document discuss thrombolytic therapy administered within the first few hours of acute myocardial infarction onset?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_mi",
+     "qid": "ohs_mi__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the document primarily focused on the chest pain syndromes associated with angina pectoris rather than acute myocardial infarction?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_mi",
+     "qid": "ohs_mi__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the document specifically address the prognostic significance of ventricular ectopic activity in survivors of acute myocardial infarction?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_mi",
+     "qid": "ohs_mi__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Myocardial Infarction.",
+      "true": "Yes, it is mainly about Myocardial Infarction."
+     },
+     "instructions": "Is the document centered on clinical studies of acute myocardial infarction treatment and outcomes?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_mi",
+     "qid": "ohs_mi__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the document discuss clinical studies focusing on chronic stable effort angina or angina at rest due to coronary spasm?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_angina",
+     "qid": "ohs_angina__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the document primarily about surgical coronary reperfusion or early treatment of acute myocardial infarction?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_angina",
+     "qid": "ohs_angina__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the document mention the use of calcium channel-blocking drugs specifically for the treatment of angina pectoris?",
+     "macro_group": "Cardiovascular",
+     "owner_topic": "ohs_angina",
+     "qid": "ohs_angina__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the document focus on clinical studies involving the diagnosis or therapy of breast cancer?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_breast_ca",
+     "qid": "ohs_breast_ca__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the document primarily about clinical studies focused on lung or bronchial carcinoma rather than breast cancer?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_breast_ca",
+     "qid": "ohs_breast_ca__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the document discuss breast cancer in the context of histologic grade or tumor DNA content analysis?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_breast_ca",
+     "qid": "ohs_breast_ca__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Breast Neoplasms.",
+      "true": "Yes, it is mainly about Breast Neoplasms."
+     },
+     "instructions": "Is the primary subject of the document clinical studies related to breast cancer diagnosis or treatment?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_breast_ca",
+     "qid": "ohs_breast_ca__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the text focus on clinical studies of lung or bronchial carcinoma treatment or prognosis?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_lung_ca",
+     "qid": "ohs_lung_ca__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the document primarily about clinical studies of breast cancer diagnosis or therapy?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_lung_ca",
+     "qid": "ohs_lung_ca__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the text discuss lung cancer histopathology or survival rates in the context of clinical studies?",
+     "macro_group": "Oncology",
+     "owner_topic": "ohs_lung_ca",
+     "qid": "ohs_lung_ca__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the text focus on clinical studies of insulin-dependent diabetes mellitus in adolescents or children?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t1d",
+     "qid": "ohs_t1d__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the text primarily about non-insulin-dependent diabetes mellitus and its clinical studies?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t1d",
+     "qid": "ohs_t1d__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the text discuss intellectual deficits associated with early-onset insulin-dependent diabetes mellitus in children?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t1d",
+     "qid": "ohs_t1d__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    },
+    {
+     "criteria": {
+      "false": "No, it is not mainly about Insulin-Dependent Diabetes.",
+      "true": "Yes, it is mainly about Insulin-Dependent Diabetes."
+     },
+     "instructions": "Is the document centered on clinical studies related to insulin-dependent diabetes mellitus?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t1d",
+     "qid": "ohs_t1d__paraphrase",
+     "qtype": "noul",
+     "role": "cand_paraphrase"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the text focus on clinical studies of non-insulin-dependent diabetes mellitus mechanisms or treatments?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t2d",
+     "qid": "ohs_t2d__cand_inclusion",
+     "qtype": "noul",
+     "role": "cand_inclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Is the document primarily about clinical studies of insulin-dependent diabetes mellitus?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t2d",
+     "qid": "ohs_t2d__cand_exclusion",
+     "qtype": "noul",
+     "role": "cand_exclusion"
+    },
+    {
+     "criteria": {
+      "false": "No, this criterion does not hold for the document.",
+      "true": "Yes, this criterion holds for the document."
+     },
+     "instructions": "Does the text discuss non-insulin-dependent diabetes in the context of dietary interventions or lifestyle changes?",
+     "macro_group": "Endocrine",
+     "owner_topic": "ohs_t2d",
+     "qid": "ohs_t2d__cand_constraint",
+     "qtype": "noul",
+     "role": "cand_constraint"
+    }
+   ],
+   "num_items": 36
+  }
+ },
+ "proposer_gpu_seconds": 163.99082236737013,
+ "proposer_model": "Qwen/Qwen2.5-14B-Instruct"
+}

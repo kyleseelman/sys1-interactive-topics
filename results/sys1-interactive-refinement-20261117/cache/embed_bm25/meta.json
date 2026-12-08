@@ -1,0 +1,19 @@
+{
+  "bge_model": "BAAI/bge-large-en-v1.5",
+  "bge_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+  "gpu_embed_seconds": 21.52171367779374,
+  "pools": {
+    "bills_20": {
+      "vocab_size": 3436,
+      "bm25_cpu_seconds": 2.014973260462284
+    },
+    "ng20_10": {
+      "vocab_size": 2713,
+      "bm25_cpu_seconds": 0.7220591679215431
+    },
+    "ohsumed_6": {
+      "vocab_size": 2387,
+      "bm25_cpu_seconds": 0.520393330603838
+    }
+  }
+}

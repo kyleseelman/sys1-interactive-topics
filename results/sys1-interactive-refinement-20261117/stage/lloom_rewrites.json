@@ -1,0 +1,836 @@
+{
+ "mean_rewrite_seconds": 0.058020658101196644,
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "num_rewrites": 540,
+ "rewrites": {
+  "bills_comm_bank": {
+   "0": {
+    "1": "MUST include legislation directly regulating banks, depository institutions, and banking oversight. MUST NOT include acts related to hate crimes, electric vehicle infrastructure, swaps regulation, SEC record disclosure, or small business credit card protections.",
+    "2": "MUST include legislation directly regulating banks, depository institutions, or banking oversight. MUST NOT include acts related to hate crimes, electric vehicle infrastructure, swaps, small business credit cards, energy efficiency loans, or emergency medical services training.",
+    "3": "MUST include legislation directly regulating banks, depository institutions, or banking oversight. MUST NOT include acts related to hate crimes, electric vehicle infrastructure, swaps, small business credit cards, energy efficiency loans, or emergency medical services training.",
+    "4": "MUST include legislation directly regulating financial institutions, depository institutions, or banking oversight. MUST NOT include acts related to hate crimes, electric vehicle infrastructure, swap market manipulation, or other topics not pertaining to banking institutions or their regulation.",
+    "5": "MUST include legislation directly regulating financial institutions, depository institutions, or banking oversight. MUST NOT include acts related to hate crimes, electric vehicle infrastructure, swap market manipulation, energy efficiency loans, or veteran training programs."
+   },
+   "1": {
+    "1": "MUST include legislation directly amending or related to the Bank Holding Company Act of 1956, Federal Reserve System, or depository institution oversight. MUST EXCLUDE topics related to financial regulatory support, executive compensation limits, dietary supplements, or vaccine regulations.",
+    "2": "MUST include legislation directly amending or related to the Bank Holding Company Act of 1956, Federal Reserve System, or depository institution oversight. MUST NOT include acts related to dietary supplements, vaccines, investor protection, oil commodities markets, habitat conservation, or energy efficiency.",
+    "3": "MUST include legislation directly amending or related to the Bank Holding Company Act of 1956, Equal Credit Opportunity Act, or other banking-specific statutes. MUST EXCLUDE topics related to financial data collection, executive compensation, dietary supplements, vaccine regulations, investor protection, commodity markets, habitat conservation, or energy efficiency.",
+    "4": "MUST include legislation directly amending or related to the Bank Holding Company Act of 1956, Equal Credit Opportunity Act, or other banking-specific statutes. MUST EXCLUDE topics related to financial data collection, executive compensation, dietary supplements, vaccine regulations, investor protection, commodity markets, habitat conservation, or energy efficiency.",
+    "5": "MUST include legislation directly amending or related to the Bank Holding Company Act of 1956, Equal Credit Opportunity Act, or other banking-specific statutes. MUST EXCLUDE topics related to financial regulatory support, executive compensation, dietary supplements, vaccines, investor protection, commodity markets, habitat conservation, or energy efficiency."
+   },
+   "2": {
+    "1": "MUST include legislation directly affecting banks, depository institutions, or banking oversight. MUST NOT include topics related to immigration, healthcare, or criminal codes unrelated to banking.",
+    "2": "MUST include legislation directly regulating banks, depository institutions, or banking oversight. MUST NOT include topics related to immigration, healthcare, criminal codes, renewable energy, unemployment insurance, or oil and gas exploration.",
+    "3": "MUST include legislation directly regulating banks, depository institutions, or banking oversight. MUST NOT include topics related to healthcare, immigration, hate crimes, energy, or criminal justice.",
+    "4": "MUST include legislation directly regulating banks, depository institutions, or banking oversight. MUST NOT include topics related to healthcare, immigration, hate crimes, energy, or criminal justice.",
+    "5": "MUST include legislation directly regulating banks, depository institutions, or banking oversight. MUST NOT include topics related to healthcare, immigration, hate crimes, energy, or criminal justice."
+   }
+  },
+  "bills_comm_fin": {
+   "0": {
+    "1": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include legislation related to dietary supplements, tax credits for caregivers, energy taxes, or juvenile justice.",
+    "2": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include topics related to dietary supplements, tax credits for caregivers, energy policies, juvenile justice, clean energy investments, shareholder protections, disaster mitigation, or financial market manipulation.",
+    "3": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include topics related to dietary supplements, tax credits for caregivers, energy taxes, juvenile justice, clean energy financing, shareholder protections, disaster mitigation, or financial market manipulation.",
+    "4": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include topics focused on dietary supplements, energy security, juvenile justice, or environmental regulations.",
+    "5": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include topics focused on dietary supplements, energy security, juvenile justice, or disaster relief."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include acts related to vaccination, investor protection, energy pricing, or environmental regulations.",
+    "2": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include legislation on healthcare, environmental protection, investor protection, sports, employee leave, discrimination, or public employee pensions.",
+    "3": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include legislation focused on healthcare, environmental regulations, investor protection, sports, employee leave, discrimination in non-financial contexts, or public pension transparency.",
+    "4": "MUST include legislation directly regulating consumer credit, mortgages, or financial protection. MUST NOT include legislation on vaccination, environmental protection, investor protection, energy prices, sports ticket fees, domestic violence, employment leave, or pension transparency.",
+    "5": "MUST include legislation directly regulating consumer credit, mortgages, or financial protection. MUST NOT include legislation on vaccination, environmental protection, investor protection, energy pricing, sports ticket fees, employee leave, discrimination in credit unrelated to finance, or public employee pension transparency."
+   },
+   "2": {
+    "1": "MUST include legislation directly regulating consumer credit, mortgages, or financial protection. MUST NOT include acts related to energy efficiency tax credits, child tax credits, workforce studies, or consumer protection unrelated to credit, mortgages, or financial products.",
+    "2": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include acts focused on food safety, child tax credits, child welfare, energy efficiency, tax credits for home improvements, or environmental regulations.",
+    "3": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include acts focused on food safety, energy efficiency, child welfare, tax credits for appliances, or environmental regulations.",
+    "4": "MUST include legislation directly regulating consumer credit, mortgages, or financial protection. MUST NOT include acts focused on environmental, health, or social welfare unrelated to consumer finance.",
+    "5": "MUST include legislation directly addressing consumer credit, mortgages, or financial protection. MUST NOT include acts focused on environmental, health, or unrelated social issues."
+   }
+  },
+  "bills_comm_sec": {
+   "0": {
+    "1": "MUST include legislation directly regulating securities markets, exchanges, or commodities trading. MUST NOT include environmental, energy, healthcare, or infrastructure legislation unrelated to securities or commodities.",
+    "2": "MUST include legislation directly regulating securities markets, exchanges, or commodities trading. MUST NOT include legislation focused on environmental, energy, healthcare, or other sectors unrelated to securities or commodities markets.",
+    "3": "MUST include legislation directly regulating securities markets, exchanges, or commodities trading. MUST NOT include acts focused on environmental protection, energy technology, forest health, grid access, healthcare, or renewable energy infrastructure.",
+    "4": "MUST include legislation directly regulating securities markets, exchanges, or commodities trading. MUST NOT include acts focused on environmental protection, energy technology, forest health, grid access, healthcare, or renewable energy infrastructure.",
+    "5": "MUST include legislation directly regulating securities markets, exchanges, or commodities trading. MUST NOT include acts focused on environmental, energy policy, healthcare, or utility regulation."
+   },
+   "1": {
+    "1": "MUST include legislation directly amending or affecting securities exchange acts, investment adviser regulations, or commodity trading rules. MUST EXCLUDE topics focused on economic development, healthcare reimbursement, or social security act provisions unrelated to securities or commodities.",
+    "2": "MUST include amendments or legislation directly affecting securities exchanges, the Securities and Exchange Commission (SEC), or commodities markets; MUST NOT include topics related to healthcare, energy policy, social welfare, or criminal legislation unrelated to securities or commodities.",
+    "3": "MUST include legislation directly amending or affecting securities exchange acts, the Securities and Exchange Commission, or commodities markets. MUST NOT include legislation focused on healthcare, energy, environmental policies, or unrelated financial institutions.",
+    "4": "MUST include legislation directly amending or affecting securities exchange acts, the Securities and Exchange Commission, or commodities markets; MUST NOT include legislation focused on healthcare, energy, environmental policies, or unrelated financial institutions.",
+    "5": "MUST include legislation directly regulating securities markets, exchanges, or commodities. MUST NOT include legislation focused on healthcare, energy, social security, or unrelated financial institutions."
+   },
+   "2": {
+    "1": "MUST include legislation directly regulating securities markets, exchanges, or commodities. MUST NOT include acts focused on currency exchange rates, food safety, energy pricing, or small business credit card protections.",
+    "2": "MUST include legislation directly regulating securities markets, exchanges, or commodities. MUST NOT include measures focused on currency exchange rates, food safety, energy pricing, or environmental regulations.",
+    "3": "MUST include legislation directly regulating securities markets, exchanges, or commodities. MUST NOT include measures focused on currency exchange rates, food safety, energy pricing, or environmental regulations.",
+    "4": "MUST include legislation directly regulating securities markets, exchanges, or commodities trading. MUST NOT include measures focused on currency exchange rates, food safety, energy pricing, or environmental regulations.",
+    "5": "MUST include legislation directly regulating securities markets, exchanges, or commodities. MUST NOT include measures focused on currency exchange rates, food safety, energy pricing, or environmental regulations."
+   }
+  },
+  "bills_comm_smb": {
+   "0": {
+    "1": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include topics focused on clean energy, hedge funds, utility costs, or health care reform.",
+    "2": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include topics focused on clean energy, health care reform, hate crime prevention, or financial education unrelated to small businesses.",
+    "3": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include topics related to clean energy, health care reform, hate crime prevention, or financial education unrelated to small businesses.",
+    "4": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include topics related to clean energy, health care reform, hate crime prevention, or financial education unrelated to small businesses.",
+    "5": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include topics related to clean energy, health care reform, hate crime prevention, or financial education unrelated to small businesses."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include legislation focused on disaster relief, energy efficiency, transportation, or environmental protection.",
+    "2": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include legislation focused on disaster relief, energy efficiency for schools, transportation emissions, home energy efficiency loans, or healthcare improvements.",
+    "3": "MUST include legislation directly benefiting small businesses through loans, programs, or assistance. MUST NOT include legislation focused on disaster relief, energy efficiency for schools, transportation, home energy improvements, healthcare, or social services.",
+    "4": "MUST include legislation directly benefiting small businesses through loans, programs, or assistance. MUST NOT include legislation focused on disaster relief, energy efficiency for schools, transportation, healthcare, or social services.",
+    "5": "MUST include legislation directly addressing small business loans, programs, or assistance. MUST NOT include legislation focused on disaster relief, energy efficiency, healthcare, or social welfare programs."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing loans, programs, or assistance for small businesses. MUST NOT include environmental stewardship, gun buyback, health center modernization, veteran housing, or oil spill response initiatives.",
+    "2": "MUST include legislation directly addressing loans, programs, or assistance for small businesses. MUST NOT include environmental stewardship, gun buybacks, health center improvements, veteran housing, oil spill response, worker benefits, energy efficiency programs, or adoption tax credits.",
+    "3": "MUST include legislation directly supporting small business loans, programs, or assistance. MUST NOT include legislation related to environmental stewardship, gun buybacks, healthcare center funding, veteran housing, oil spill response, worker benefits, energy efficiency programs, or adoption tax credits.",
+    "4": "MUST include legislation directly supporting small business loans, programs, or assistance. MUST NOT include legislation related to environmental programs, gun buybacks, healthcare centers, housing assistance, pandemic protections, energy efficiency, or adoption tax credits.",
+    "5": "MUST include legislation directly supporting small business loans, programs, or assistance. MUST NOT include legislation related to environmental programs, gun buybacks, healthcare centers, housing assistance, pandemic protections, energy efficiency, or adoption tax credits."
+   }
+  },
+  "bills_energy_cons": {
+   "0": {
+    "1": "MUST include provisions directly addressing fuel or energy efficiency in vehicles, buildings, or appliances. MUST NOT include topics focused on water conservation, marine conservation, electric transmission, or wildlife management.",
+    "2": "MUST include provisions for improving energy efficiency or setting energy conservation standards in the manufacturing, use, or distribution of energy. MUST NOT include topics focused on water conservation, wildlife management, marine conservation, electric transmission, national security, or carbon taxation.",
+    "3": "MUST include provisions for improving energy efficiency or setting energy conservation standards in vehicles, buildings, or federal operations. MUST NOT include topics focused on water conservation, wildlife management, or energy security issues unrelated to direct energy efficiency and conservation standards.",
+    "4": "MUST include legislation directly addressing energy efficiency and conservation standards for vehicles, buildings, or federal agencies. MUST NOT include topics focused on water conservation, wildlife management, electric transmission, or national security issues.",
+    "5": "MUST include legislation directly addressing energy efficiency and conservation standards for vehicles, buildings, or federal agencies. MUST NOT include topics focused on water conservation, wildlife management, electric transmission, or broader energy security issues unrelated to direct energy efficiency and conservation."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing energy efficiency or conservation standards for appliances or buildings. MUST NOT include legislation focused on forestry, wildlife, transportation, or healthcare.",
+    "2": "MUST include legislation directly addressing energy efficiency or conservation standards for appliances, vehicles, or lighting. MUST EXCLUDE topics focused on environmental conservation, public health, marine initiatives, energy emissions, or defense measures unrelated to energy efficiency.",
+    "3": "MUST include legislation directly addressing energy efficiency or conservation standards for appliances, vehicles, or lighting. MUST EXCLUDE topics focused on environmental conservation, public health, marine initiatives, or unrelated energy regulations not pertaining to efficiency or standards.",
+    "4": "MUST include legislation directly addressing energy efficiency or conservation standards for appliances, buildings, or federal agencies. MUST NOT include topics focused on environmental conservation, wildlife protection, public health, marine conservation, air quality, renewable energy production, or mental health initiatives.",
+    "5": "MUST include legislation directly addressing energy efficiency or conservation standards for appliances, buildings, vehicles, or federal agencies. MUST NOT include topics focused on environmental conservation, wildlife protection, public health, marine conservation, air quality, renewable energy production, or mental health."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing energy efficiency and conservation standards. MUST NOT include legislation focused on sustainable energy rates, offshore renewable energy sites, mercury emissions, or financial regulations.",
+    "2": "MUST include legislation directly addressing energy efficiency or conservation standards for buildings, appliances, or industrial processes. MUST NOT include legislation focused on renewable energy production, environmental protection, financial regulations, fuel price controls, or disaster assistance.",
+    "3": "MUST include legislation directly addressing energy efficiency or conservation standards. MUST NOT include topics focused on renewable energy sites, emissions regulations, financial regulations, or emergency assistance unrelated to energy efficiency.",
+    "4": "MUST include legislation directly addressing energy efficiency and conservation standards. MUST NOT include topics focused on renewable energy development, emissions regulation, financial market regulation, or emergency fuel assistance unrelated to energy efficiency.",
+    "5": "MUST include legislation directly addressing energy efficiency or conservation standards for appliances, buildings, vehicles, or public programs. MUST NOT include topics focused on renewable energy development, emissions regulations, financial regulations, price controls, or disaster assistance."
+   }
+  },
+  "bills_energy_elec": {
+   "0": {
+    "1": "MUST include legislation directly regulating electric utilities, power generation, or transmission. MUST NOT include topics focused on energy security intelligence, small business fuel assistance, transportation energy efficiency, or gun buyback programs.",
+    "2": "MUST include legislation directly regulating electric utilities, power generation, transmission, or grid management. MUST NOT include topics focused on energy security intelligence, small business fuel assistance, transportation energy efficiency, gun buybacks, renewable energy financing, tax credits, or crime zone designations.",
+    "3": "MUST include legislation directly regulating electric utilities, power generation, or transmission. MUST NOT include topics focused on energy security, transportation efficiency, gun buybacks, or carbon taxes unrelated to electric power and grid.",
+    "4": "MUST include legislation directly regulating electric utilities, power generation, transmission, or related infrastructure. MUST EXCLUDE topics focusing on energy security intelligence, transportation efficiency, gun buybacks, or carbon taxes unrelated to electric power and grid.",
+    "5": "MUST include legislation directly regulating electric utilities, power generation, transmission, or renewable energy standards. MUST NOT include topics focused on energy security intelligence, transportation efficiency, gun buybacks, or carbon taxes unrelated to electric power and grid."
+   },
+   "1": {
+    "1": "MUST include legislation directly affecting electric utilities, power generation, or transmission. MUST NOT include acts related to energy commodities trading, vehicle research, or healthcare services.",
+    "2": "MUST include legislation directly regulating electric utilities, power generation, or transmission. MUST NOT include legislation primarily focused on energy commodities, healthcare, or unrelated tax incentives.",
+    "3": "MUST include legislation directly affecting electric utilities, power generation, transmission, and grid access. MUST EXCLUDE topics focusing on energy speculation, healthcare, social security, or unrelated tax incentives not pertaining to electric power and grid infrastructure.",
+    "4": "MUST include legislation directly regulating electric utilities, power generation, transmission, and grid access. MUST NOT include topics focused on commodity markets, healthcare, or unrelated tax incentives.",
+    "5": "MUST include legislation directly affecting electric utilities, power generation, transmission, and grid access. MUST NOT include topics focused on energy commodities speculation, healthcare, or unrelated tax incentives."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing electric utilities, power generation, transmission, or smart grid technologies. MUST NOT include acts focused on fuel efficiency, national energy security intelligence, or tax relief unrelated to electric power and grid systems.",
+    "2": "MUST include legislation directly regulating electric utilities, power generation, or transmission. MUST NOT include topics focused on fuel efficiency, energy security intelligence, tax relief, clean fuels, greenhouse gas registries, interstate commerce taxes, transportation efficiency, or fish habitat conservation.",
+    "3": "MUST include legislation directly regulating electric utilities, power generation, or transmission. MUST NOT include topics focused on fuel efficiency, national security, tax relief, clean fuels, greenhouse gas registries, interstate commerce, transportation efficiency, or fish habitat conservation.",
+    "4": "MUST include legislation directly regulating electric utilities, power generation, transmission, or grid access. MUST NOT include topics focused on fuel efficiency, national security, tax relief, clean fuels, greenhouse gas registries, interstate commerce, transportation efficiency, or fish habitat conservation.",
+    "5": "MUST include legislation directly regulating electric utilities, power generation, transmission, or smart grid technologies. MUST NOT include topics focused on fuel efficiency, energy security intelligence, tax relief, clean fuels, greenhouse gas registries, interstate commerce burdens, transportation efficiency, or fish habitat conservation."
+   }
+  },
+  "bills_energy_oil": {
+   "0": {
+    "1": "MUST include legislation directly addressing oil and gas production, taxation, or incentives. MUST NOT include legislation focused on carbon substances, marine vessel emissions, biorefineries, or energy efficiency standards unrelated to oil and gas.",
+    "2": "MUST include legislation directly regulating oil and gas production, taxation, or subsidies. MUST NOT include legislation focused on renewable energy, marine emissions, vehicle conversions, or financial assistance for biorefineries.",
+    "3": "MUST include legislation directly affecting oil and gas production, taxation, or incentives. MUST NOT include legislation focused on carbon substances, marine vessel emissions, biorefineries, energy efficiency standards, renewable fuel mandates, or foreclosure prevention programs.",
+    "4": "MUST include legislation directly regulating oil, gas drilling, or natural gas production; EXCLUDE topics focusing on carbon substances, marine vessel emissions, biorefineries, energy efficiency standards, renewable fuel mandates, or foreclosure prevention programs.",
+    "5": "MUST include legislation directly regulating oil and natural gas production, drilling, or taxation. MUST NOT include legislation focused on carbon substances, marine vessel emissions, biorefineries, energy efficiency standards, renewable fuel mandates, or foreclosure prevention."
+   },
+   "1": {
+    "1": "MUST include legislation directly regulating petroleum, oil drilling, or natural gas production. MUST NOT include acts focused on conservation, renewable energy, marine vessel emissions, fuel efficiency, or homeowners' relief.",
+    "2": "MUST include legislation directly regulating petroleum, oil drilling, or natural gas production. MUST NOT include acts focused on renewable energy, conservation, transportation, housing, or general environmental protection unrelated to oil and gas.",
+    "3": "MUST include legislation directly regulating oil and gas drilling, production, or royalties. MUST NOT include acts focused on renewable energy, conservation, transportation, housing, or general environmental protection unrelated to oil and gas.",
+    "4": "MUST include legislation directly regulating oil and gas drilling, production, or royalties. MUST NOT include acts focused on renewable energy, conservation, transportation, housing, or general environmental protection unrelated to oil and gas.",
+    "5": "MUST include legislation directly regulating petroleum, oil drilling, or natural gas production. MUST NOT include legislation focused on renewable energy, conservation, transportation, housing, or hydropower."
+   },
+   "2": {
+    "1": "MUST include legislation directly regulating petroleum, oil drilling, or natural gas production. MUST NOT include acts related to grid access, emergency fuel assistance, defense fuel procurement, renewable energy tax credits, or nuclear waste disposal.",
+    "2": "MUST include legislation directly amending or affecting petroleum, oil drilling, or natural gas production. MUST NOT include legislation focused on renewable energy, nuclear waste, grid access, small business assistance, or carbon capture technologies.",
+    "3": "MUST include legislation directly addressing petroleum, oil drilling, or natural gas production. MUST NOT include topics focused on renewable energy, nuclear waste, grid access, emergency fuel assistance, or carbon capture and storage.",
+    "4": "MUST include legislation directly regulating petroleum, oil drilling, or natural gas production. MUST NOT include topics focused on renewable energy, nuclear waste, grid access, emergency fuel assistance, or carbon capture and storage.",
+    "5": "MUST include legislation directly regulating petroleum, oil drilling, or natural gas production. MUST NOT include topics focused on renewable energy, nuclear waste, grid access, emergency fuel assistance, or carbon capture and storage unrelated to natural gas or oil."
+   }
+  },
+  "bills_energy_ren": {
+   "0": {
+    "1": "MUST include legislation directly amending tax credits, incentives, or regulations for solar, wind, biofuels, or hydropower. MUST NOT include legislation focused on hydroelectric power distribution, fuel efficiency, chemical safety, or transportation infrastructure.",
+    "2": "MUST include provisions related to tax credits, incentives, or legislation specifically addressing solar, wind, biofuels, or other renewable energy sources. MUST NOT include topics focused on hydroelectric power allocation, fuel efficiency, chemical safety, crude oil pricing, or tariff schedules.",
+    "3": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources. MUST NOT include topics focused on non-renewable energy sources, chemical safety, transportation fuel efficiency, or crude oil pricing.",
+    "4": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources. MUST NOT include topics focused on non-renewable energy sources, chemical safety, transportation fuel efficiency, or crude oil pricing.",
+    "5": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources through tax credits, incentives, or regulatory changes. MUST NOT include topics focused on non-renewable energy sources, chemical safety, transportation fuel efficiency, or crude oil pricing."
+   },
+   "1": {
+    "1": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources. MUST NOT include acts focused on non-renewable energy sources, transportation incentives not related to renewable energy, or topics unrelated to energy legislation.",
+    "2": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources. MUST NOT include legislation focused on non-renewable energy sources, transportation incentives not related to renewable energy, or economic studies unrelated to renewable energy.",
+    "3": "MUST include tax credits or incentives for the production of electricity from solar, wind, biofuels, or other renewable energy sources. MUST NOT include topics focused on transportation fuels, oil pipeline regulations, climate change research, judicial appointments, or energy efficiency in residential housing.",
+    "4": "MUST include tax credits, incentives, or regulations specifically for solar, wind, biofuels, or other renewable energy sources. MUST NOT include topics focused on fuel economy calculations, interstate commerce, judicial appointments, or energy efficiency improvements for residential housing.",
+    "5": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources. MUST NOT include topics focused on transportation fuels, oil pipeline regulations, crude oil pricing, judicial appointments, or general energy efficiency measures unrelated to renewable energy."
+   },
+   "2": {
+    "1": "MUST include legislation directly supporting or incentivizing solar, wind, biofuels, or other renewable energy sources. MUST NOT include legislation focused on non-renewable energy sources, habitat conservation, or general economic development unrelated to renewable energy.",
+    "2": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources. MUST NOT include legislation focused on non-renewable energy sources, environmental protection unrelated to renewable energy, or economic policies not specifically targeting renewable energy development.",
+    "3": "MUST include legislation directly supporting the development, production, or financing of solar, wind, biofuels, or other renewable energy sources. MUST NOT include legislation focused on non-renewable energy sources, environmental protection unrelated to renewable energy, or economic policies not directly supporting renewable energy development.",
+    "4": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources. MUST NOT include legislation focused on non-renewable energy sources, environmental conservation unrelated to renewable energy, or economic policies not directly supporting renewable energy development.",
+    "5": "MUST include legislation directly supporting solar, wind, biofuels, or other renewable energy sources, with specific tax credits, funding, or regulatory changes. MUST NOT include legislation focused on non-renewable energy, environmental conservation unrelated to energy, or economic policies not directly supporting renewable energy development."
+   }
+  },
+  "bills_env_air": {
+   "0": {
+    "1": "MUST include legislation directly addressing air pollution, emissions, or clean air regulation. MUST NOT include legislation focused on energy technology deployment, lighting efficiency, weatherization, grid access, or rural electrification without a direct connection to air quality or emissions.",
+    "2": "MUST include legislation directly addressing marine vessel or agricultural emissions, air pollution regulation, or clean air standards. MUST NOT include topics focused on energy technology deployment, lighting efficiency, weatherization, grid access, rural electrification, electric vehicle infrastructure, vehicle conversion requirements, or judicial district establishment.",
+    "3": "MUST include legislation directly addressing marine vessel, agricultural, or EPA regulations on emissions and air pollution. MUST NOT include topics focused on energy technology, lighting efficiency, weatherization, grid access, rural electrification, electric vehicle infrastructure, or judicial district establishment.",
+    "4": "MUST include legislation directly addressing marine vessel, agricultural, or EPA regulations on emissions and air pollution. MUST NOT include topics focused on energy technology, lighting efficiency, weatherization, grid access, rural electrification, electric vehicle infrastructure, or judicial district establishment.",
+    "5": "MUST include legislation directly addressing marine vessel, agricultural, or EPA regulations on emissions and air pollution. MUST NOT include topics focused on energy technology, lighting efficiency, weatherization, grid access, rural electrification, electric vehicle infrastructure, or judicial district establishment."
+   },
+   "1": {
+    "1": "MUST include legislation directly regulating emissions, air pollution, or clean air standards. MUST NOT include topics related to healthcare, renewable energy, labor laws, or tax credits.",
+    "2": "MUST include legislation directly regulating emissions, air pollution, or clean air. MUST NOT include topics focused on healthcare, renewable energy, employment, tax credits, fuel efficiency, or housing modernization.",
+    "3": "MUST include legislation directly regulating emissions, air pollution, or clean air. MUST NOT include topics focused on healthcare, renewable energy sources, transportation efficiency, or unrelated environmental initiatives.",
+    "4": "MUST include provisions related to the regulation, reduction, or control of air pollution and emissions by governmental bodies. MUST NOT include topics focused on healthcare, renewable energy sources other than air pollution, transportation fuel efficiency, tax credits unrelated to air quality, or environmental protection measures not directly related to air quality.",
+    "5": "MUST include provisions related to the regulation, reduction, or control of air pollution and emissions by governmental bodies. MUST NOT include topics focused on healthcare, renewable energy sources other than air pollution, transportation fuel efficiency, or unrelated tax credits and benefits."
+   },
+   "2": {
+    "1": "MUST include provisions related to the regulation, reduction, or control of air pollution and emissions. MUST NOT include topics focused on water pollution control, renewable energy development, or transportation fuel economy.",
+    "2": "MUST include legislation directly addressing pollution reduction, emissions control, or clean air regulation. MUST NOT include topics focused on water pollution, renewable energy, transportation infrastructure, or healthcare coding and payment systems.",
+    "3": "MUST include legislation directly addressing pollution reduction, emissions control, or clean air regulation. MUST EXCLUDE topics focused on water pollution, renewable energy, transportation infrastructure, or healthcare coding unrelated to air quality and emissions.",
+    "4": "MUST include legislation directly amending or establishing regulations related to air pollution, emissions, or clean air. MUST NOT include topics focused on water pollution, renewable energy, transportation, healthcare, or economic incentives unrelated to air quality.",
+    "5": "MUST include legislation directly addressing pollution reduction, emissions regulation, or clean air standards. MUST EXCLUDE topics focused on water pollution, renewable energy, transportation incentives, or healthcare coding and payment systems."
+   }
+  },
+  "bills_env_spec": {
+   "0": {
+    "1": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on climate change, health insurance, or general environmental policies unrelated to species or forest protection.",
+    "2": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on climate change, health insurance, power plant emissions, child support, organ trafficking, or veterans' benefits.",
+    "3": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on climate change, health insurance, child support, organ trafficking, veterans' benefits, water pollution, or building pollution reduction.",
+    "4": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on climate change, health insurance, child support, organ trafficking, veterans' benefits, water pollution, or building pollution reduction.",
+    "5": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on climate change, health insurance, child support, organ trafficking, veterans' benefits, water pollution, or building pollution reduction."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on historical preservation, energy efficiency, school environmental policies, or alternative fuels.",
+    "2": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection through specific conservation measures, partnerships, or habitat management. MUST NOT include topics focused on energy efficiency, school environmental protection, consumer energy prices, small business loans, or historical preservation unrelated to wildlife or forest conservation.",
+    "3": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on energy efficiency, school environmental protection, consumer energy prices, small business loans, or public health substance regulation.",
+    "4": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on energy efficiency, school environment protection, consumer energy prices, small business loans, or public health substance exposure.",
+    "5": "MUST include legislation directly protecting wildlife, endangered species, or forests. MUST NOT include topics focused on energy efficiency, school pest management, job creation, or unrelated environmental policies."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing wildlife conservation, endangered species protection, or forest preservation. MUST NOT include topics focused on video game violence, child support, tax credits, or regional economic development.",
+    "2": "MUST include legislation directly addressing wildlife conservation, endangered species protection, or forest preservation. MUST NOT include topics focused on video game violence, child support, economic development, market regulations, small business assistance, environmental equity, climate change, or public health emergencies.",
+    "3": "MUST include legislation directly addressing wildlife conservation, endangered species protection, or forest preservation. MUST NOT include topics focused on child protection, single parent tax credits, market development, small business assistance, environmental equity, climate change mitigation, or public health emergencies.",
+    "4": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on child protection, single parent tax issues, market development, small business environmental programs, community health equity, climate change mitigation, or public health emergencies.",
+    "5": "MUST include legislation directly addressing wildlife conservation, endangered species, or forest protection. MUST NOT include topics focused on public health emergencies, environmental stewardship unrelated to wildlife or forests, or social welfare issues."
+   }
+  },
+  "bills_env_waste": {
+   "0": {
+    "1": "MUST include legislation addressing toxic substances, Superfund, or hazardous waste. MUST NOT include legislation related to controlled substances, drug sentencing disparities, or healthcare insurance programs.",
+    "2": "MUST include legislation directly addressing the regulation, management, or reduction of toxic substances, hazardous waste, or Superfund sites. MUST NOT include legislation focused on drug control, public health insurance, or alternative fuels.",
+    "3": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST NOT include legislation focused on drug control, public health insurance, methamphetamine remediation, or alternative fuels.",
+    "4": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST NOT include legislation focused on drug control, public health insurance, methamphetamine remediation, defense fuel procurement, biodiesel incentives, or water pollution control.",
+    "5": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST NOT include legislation focused on drug control, public health insurance, or environmental cleanup unrelated to toxic substances or hazardous waste."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST NOT include acts related to energy incentives, nuclear cooperation, public health initiatives unrelated to toxics, or tax credits for biogas production.",
+    "2": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST NOT include acts related to energy incentives, nuclear cooperation, public health initiatives unrelated to toxics, or environmental protection measures not focused on hazardous waste.",
+    "3": "MUST include legislation directly addressing the transportation, management, treatment, or disposal of toxic substances or hazardous waste. MUST NOT include legislation focused on energy incentives, nuclear cooperation, environmental protection unrelated to toxics or waste, or public health issues not related to hazardous substances.",
+    "4": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST NOT include legislation focused on energy, environmental protection unrelated to toxics or waste, tax incentives, or public health issues not related to hazardous substances.",
+    "5": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST EXCLUDE topics focused on energy incentives, nuclear cooperation, drinking water funding, or suicide prevention."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing hazardous waste management, toxic substances, or the Superfund program. MUST NOT include legislation focused on lead in drinking water, drug sentencing disparities, beach water quality, or sex crime re-entry programs.",
+    "2": "MUST include legislation directly addressing hazardous waste, toxic substances, Superfund, or the EPA's role in managing such materials. MUST EXCLUDE topics focusing on drinking water lead reduction, drug sentencing disparities, beach water quality, sex crime re-entry programs, dental filling mercury, or pulmonary hypertension research.",
+    "3": "MUST include legislation directly addressing toxic substances, Superfund, or hazardous waste management. MUST NOT include legislation focused on drug control, public health emergencies, environmental protection unrelated to toxics or waste, or energy efficiency programs.",
+    "4": "MUST include legislation directly addressing hazardous waste, toxic substances, Superfund, or related environmental protection. MUST NOT include legislation focused on non-environmental topics such as drug policy, criminal sentencing, public health initiatives not related to toxics, or energy efficiency programs.",
+    "5": "MUST include legislation directly addressing hazardous waste, toxic substances, Superfund, or related environmental protection. MUST EXCLUDE topics focusing on drug policy, public health initiatives unrelated to toxics, or energy efficiency in non-environmental contexts."
+   }
+  },
+  "bills_env_water": {
+   "0": {
+    "1": "MUST include legislation directly addressing drinking water quality, treatment, or municipal water safety standards. MUST NOT include acts related to vaccines, environmental equity, sexual assault, school safety, or arson.",
+    "2": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include acts focused on vaccines, environmental equity, sexual assault, school safety, arson, manufacturing, digital television transitions, or disability access.",
+    "3": "MUST include legislation directly addressing drinking water quality, municipal water safety, or funding for water infrastructure. MUST EXCLUDE topics focusing on vaccines, environmental equity, sexual assault, school safety, arson, mercury management, digital television transitions, or disability access.",
+    "4": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include topics focused on vaccines, sexual assault, school safety, arson, missing mercury, digital television transitions, or disability access.",
+    "5": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include topics focused on vaccines, sexual assault, school safety, arson, missing mercury, digital television transitions, or disability access."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing the quality and safety of drinking water supplied by municipal systems. MUST NOT include acts focused on healthcare, education, environmental issues unrelated to water, or other public health topics not specifically related to drinking water quality.",
+    "2": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include legislation focused on healthcare, education, air quality, or other environmental issues not related to drinking water safety.",
+    "3": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include legislation focused on healthcare, environmental issues unrelated to drinking water, or public health initiatives not specifically related to water safety.",
+    "4": "MUST include legislation directly amending or addressing the quality, safety, or regulation of drinking water. MUST NOT include legislation focused on healthcare, education, environmental issues unrelated to drinking water, or other public health topics not directly related to water safety.",
+    "5": "MUST include legislation directly addressing drinking water quality, municipal water safety, or related public health issues. MUST NOT include topics focused on healthcare, environmental issues unrelated to drinking water, or legislation aimed at other public health concerns like breast cancer treatment or school safety."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing drinking water quality and municipal water safety standards. MUST NOT include acts focused on methamphetamine remediation, toxic chemical release forms, urban crime zones, sexual assault policies, or mercury exposure in children.",
+    "2": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include legislation focused on topics such as toxic chemical release, public safety, sexual assault, heart disease, drug development, or domestic violence.",
+    "3": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include legislation focused on unrelated environmental issues, public health concerns outside water safety, crime prevention, or drug development.",
+    "4": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include legislation focused on unrelated environmental issues, public health concerns outside water quality, or social justice issues not pertaining to water safety.",
+    "5": "MUST include legislation directly addressing drinking water quality and municipal water safety. MUST NOT include topics focused on unrelated environmental, health, or social issues."
+   }
+  },
+  "bills_health_drug": {
+   "0": {
+    "1": "MUST include legislation directly regulating prescription drugs or pharmaceutical pricing and reimbursement. MUST NOT include acts related to methamphetamine control, franchise regulations, healthcare liability lawsuits, or Social Security benefits.",
+    "2": "MUST include legislation directly regulating prescription drugs or pharmaceutical industry practices. MUST NOT include acts related to other industries, financial regulations, or non-pharmaceutical public health issues.",
+    "3": "MUST include legislation directly regulating prescription drugs or pharmaceutical industry practices. MUST NOT include acts focused on unrelated industries, financial institutions, or non-pharmaceutical criminal activities.",
+    "4": "MUST include legislation directly regulating prescription drugs or pharmaceutical industry practices. MUST NOT include acts related to unrelated industries, financial institutions, or non-pharmaceutical criminal activities.",
+    "5": "MUST include legislation directly regulating prescription drugs or pharmaceutical industry practices. MUST NOT include acts focused on unrelated industries, financial institutions, or non-pharmaceutical criminal activities."
+   },
+   "1": {
+    "1": "MUST include legislation directly affecting prescription drugs, market exclusivity, or pediatric drug studies. MUST EXCLUDE legislation focused on small business loans, Medicaid policy, hospital budget neutrality, or hate crime insurance.",
+    "2": "MUST include provisions related to the regulation, approval, pricing, or market exclusivity of prescription drugs and pharmaceuticals. MUST NOT include topics focused on small business loans, Medicaid policies, hospital budget neutrality, hate crime prevention, financial regulations, energy pricing, or trade adjustment assistance.",
+    "3": "MUST include legislation directly regulating prescription drugs, pharmaceutical market exclusivity, pediatric drug studies, or the 340B drug discount program. MUST EXCLUDE topics unrelated to pharmaceuticals, such as small business loans, Medicaid policies, hate crime prevention, securities regulations, energy pricing, trade adjustment assistance, or drug trafficking.",
+    "4": "MUST include legislation directly regulating prescription drugs, pharmaceutical market exclusivity, or drug pricing and distribution. MUST EXCLUDE topics unrelated to pharmaceuticals, such as small business loans, hate crime prevention, or energy pricing.",
+    "5": "MUST include legislation directly regulating prescription drugs, pharmaceutical market exclusivity, or drug pricing and distribution. MUST EXCLUDE topics unrelated to pharmaceuticals, such as small business loans, hate crime prevention, or energy pricing."
+   },
+   "2": {
+    "1": "MUST include legislation directly regulating prescription drug advertising, promotion, or taxation. MUST exclude topics unrelated to prescription drugs, such as gasoline pricing, hospital demonstrations, drug sentencing, or hazardous material transportation.",
+    "2": "MUST include provisions directly regulating prescription drugs, pharmaceutical advertising, or the 340B drug discount program. MUST NOT include legislation focused on price gouging, transportation of hazardous materials, drug sentencing, or immigration fraud.",
+    "3": "MUST include provisions directly regulating prescription drugs, pharmaceutical advertising, or the Medicare program. MUST NOT include acts focused on price gouging, transportation of hazardous materials, drug sentencing, or immigration fraud.",
+    "4": "MUST include legislation directly regulating prescription drugs, pharmaceutical advertising, or drug pricing and distribution. MUST NOT include legislation focused on general healthcare, immigration, transportation safety, or drug sentencing unrelated to prescription drugs or pharmaceuticals.",
+    "5": "MUST include legislation directly regulating prescription drugs, pharmaceutical advertising, or drug pricing and distribution. MUST NOT include legislation focused on general healthcare, immigration, transportation safety, or drug sentencing unrelated to prescription drugs or pharmaceuticals."
+   }
+  },
+  "bills_health_fac": {
+   "0": {
+    "1": "MUST include legislation directly amending Medicare or similar acts related to hospitals, clinics, and medical facilities. MUST NOT include national health insurance programs, tax deductions for uncompensated care, or funding restrictions for higher education institutions.",
+    "2": "MUST include legislation directly affecting hospitals, clinics, or medical facilities, specifically addressing operations, quality reports, or Medicare payments. MUST NOT include legislation on national health insurance, tax deductions for uncompensated care, higher education funding, energy sustainability, sexual assault policies, or wildlife conservation.",
+    "3": "MUST include legislation directly affecting hospitals, clinics, or medical facilities, specifically addressing operations, quality reports, or patient care. MUST NOT include legislation focused on national health insurance, tax deductions for medical care providers, higher education, energy sustainability, sexual assault policies, environmental regulations, or wildlife conservation.",
+    "4": "MUST include legislation directly affecting hospitals, clinics, or medical facilities, specifically addressing operations, quality reports, or Medicare payments. MUST NOT include topics related to national health insurance, tax deductions for uncompensated care, higher education funding, energy sustainability, sexual assault policies, environmental regulations, or wildlife restoration.",
+    "5": "MUST include legislation directly affecting hospitals, clinics, or medical facilities, specifically addressing operations, funding, quality reports, or specific programs. MUST NOT include topics focused on national health insurance, tax deductions for uncompensated care, higher education funding, energy sustainability, sexual assault policies, wildlife conservation, or individual health savings accounts."
+   },
+   "1": {
+    "1": "MUST include legislation directly regulating hospitals, clinics, or medical facilities. MUST NOT include acts related to education, research, drug control, antibiotic use, or tax credits.",
+    "2": "MUST include legislation directly regulating hospitals, clinics, or medical facilities. MUST NOT include acts related to education, drug control, environmental policies, or international agreements unrelated to healthcare.",
+    "3": "MUST include legislation directly affecting hospitals, clinics, and nursing homes. MUST NOT include acts focused on school health, mitochondrial disease research, drug control, antibiotic preservation, homebuyer tax credits, fuel efficiency, Medicaid integrity, or nuclear cooperation.",
+    "4": "MUST include legislation directly affecting hospitals, clinics, and medical facilities, such as transparency, payment systems, and operational standards. MUST EXCLUDE topics focused on education, research, drug control, environmental policies, or international agreements unrelated to medical facilities.",
+    "5": "MUST include legislation directly affecting hospitals, clinics, and medical facilities, such as transparency, payment systems, and operational standards. MUST EXCLUDE topics focused on education, research, drug control, environmental policies, or international agreements unrelated to medical facilities."
+   },
+   "2": {
+    "1": "MUST include legislation directly regulating hospitals, clinics, or medical facilities. MUST NOT include acts related to nuclear cooperation, renewable energy, veterans' benefits, Medicare adjustments, or biomass conversion programs.",
+    "2": "MUST include legislation directly regulating hospitals, clinics, or medical facilities. MUST NOT include acts or legislation focused on nuclear energy, biomass facilities, veterans' access to care outside VA, or health insurance programs.",
+    "3": "MUST include legislation directly affecting hospitals, clinics, or medical facilities, such as funding, operations, or patient care. MUST NOT include acts related to nuclear cooperation, renewable energy, veterans' benefits, or immigration health policies.",
+    "4": "MUST include legislation directly affecting hospitals, clinics, or medical facilities, such as funding, regulation, or operational improvements. MUST NOT include acts related to nuclear cooperation, renewable energy, veterans' benefits, or immigration health policies.",
+    "5": "MUST include legislation directly affecting hospitals, clinics, or medical facilities, such as funding, regulation, or operational improvements. MUST NOT include acts related to nuclear cooperation, renewable energy, veterans' benefits, or immigration health policies."
+   }
+  },
+  "bills_health_ins": {
+   "0": {
+    "1": "MUST include legislation directly affecting health insurance coverage, benefits, or insurance policies. MUST NOT include acts related to deposit insurance, environmental equity, cancer care services, Medicare prescription drug benefits, or transportation fuel emissions.",
+    "2": "MUST include legislation directly addressing health insurance coverage, benefits, or related insurance policies. MUST NOT include acts related to deposit insurance, environmental equity, cancer care planning, Medicare prescription drug benefits, clean fuels, tax deductions, employment benefits, or dietary supplements.",
+    "3": "MUST include legislation directly amending health insurance coverage or benefits under Medicare or other health insurance programs. MUST NOT include legislation focused on deposit insurance, environmental equity, cancer care services, prescription drug thresholds, clean fuels, tax deductions, employment benefits, or dietary supplements.",
+    "4": "MUST include legislation directly amending health insurance coverage or benefits under Medicare or other health insurance programs. MUST NOT include legislation focused on deposit insurance, environmental equity, cancer care services, prescription drug thresholds, clean fuels, tax deductions, employment benefits, or dietary supplements.",
+    "5": "MUST include legislation directly amending health insurance coverage, benefits, or eligibility under Medicare, Medicaid, or other health insurance programs. MUST NOT include legislation focused on deposit insurance, environmental equity, cancer care, prescription drug benefits, clean fuels, tax deductions, employment benefits, or dietary supplements."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing health insurance coverage, benefits, or regulatory frameworks. MUST NOT include acts focused on pharmacy contracts, mental health centers, pulmonary hypertension research, drug trafficking, or unrelated criminal activities.",
+    "2": "MUST include legislation directly addressing health insurance coverage and benefits for individuals in the United States. MUST NOT include acts focused on pharmacy fairness, mental health centers, pulmonary hypertension research, drug trafficking, Medicare Rx gaps, renewable energy, or disability wellness programs.",
+    "3": "MUST include legislation directly addressing health insurance coverage and benefits for individuals in the United States. MUST NOT include acts focused on pharmacy fairness, mental health centers, pulmonary hypertension research, drug trafficking, Medicare Rx gaps, renewable energy, or disability wellness programs.",
+    "4": "MUST include legislation directly addressing health insurance coverage and benefits for individuals in the United States. MUST NOT include topics focused on pharmacy fairness, mental health centers, pulmonary hypertension research, drug trafficking, Medicare Rx gaps, renewable energy, or disability wellness programs.",
+    "5": "MUST include legislation directly addressing health insurance coverage and benefits for individuals in the United States. MUST NOT include topics focused on pharmacy fairness, mental health centers, pulmonary hypertension research, drug trafficking, Medicare Rx gaps, renewable energy, or disability wellness programs."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing health insurance coverage, benefits, eligibility, or related policies. MUST NOT include acts focused on environmental policies, estate taxes, domestic violence leave, or unrelated healthcare research.",
+    "2": "MUST include legislation directly amending health insurance programs under titles XIX (Medicaid) and XXI (SCHIP) of the Social Security Act. MUST EXCLUDE topics focused on heart disease research, family farms, domestic violence leave, mercury reduction, worker sick time, deposit insurance, or children's hospitals unrelated to health insurance programs.",
+    "3": "MUST include legislation directly amending health insurance coverage or benefits under Medicaid, SCHIP, or other health insurance programs. MUST EXCLUDE topics focused on heart disease, family farms, domestic violence, estate taxes, mercury regulation, worker sick leave, deposit insurance, or children's hospitals unrelated to health insurance.",
+    "4": "MUST include legislation directly amending health insurance coverage, benefits, or eligibility under Medicaid, SCHIP, or the Internal Revenue Code. MUST NOT include legislation focused on heart disease research, family farms, domestic violence, environmental policies, worker benefits, or deposit insurance.",
+    "5": "MUST include legislation directly amending health insurance coverage, benefits, or eligibility under Medicaid, SCHIP, or other health insurance programs. MUST EXCLUDE topics focused on non-health insurance-specific legislation, such as estate taxes, domestic violence, or environmental policies."
+   }
+  },
+  "bills_health_reform": {
+   "0": {
+    "1": "MUST include legislation directly addressing systemic health care delivery and payment reform. MUST NOT include topics focused on social security, public health initiatives unrelated to health care delivery, or environmental conservation.",
+    "2": "MUST include legislation directly addressing systemic health care delivery and payment reform. MUST NOT include topics focused on environmental conservation, financial regulations, workplace benefits, or specific health program funding unrelated to systemic health care reform.",
+    "3": "MUST include legislation directly addressing systemic health care delivery and payment reform. MUST NOT include topics focused on environmental conservation, financial regulations, workplace benefits, or specific health insurance program expansions.",
+    "4": "MUST include legislation directly addressing systemic health care delivery and payment reform. MUST NOT include topics focused on environmental conservation, financial regulations, workplace benefits, or specific health insurance programs unrelated to systemic reform.",
+    "5": "MUST include legislation directly addressing systemic health care delivery and payment reform. MUST NOT include topics focused on environmental conservation, financial regulations, workplace benefits, or specific health insurance program expansions."
+   },
+   "1": {
+    "1": "MUST include systemic changes to health care delivery and payment systems. MUST NOT include legislation focused on housing, small business support, or specific medical service improvements unrelated to broader health care system reform.",
+    "2": "MUST include provisions regulating health care delivery, payment, or access. MUST NOT include legislation focused on housing, small business, or specific disease treatments unrelated to systemic health care reform.",
+    "3": "MUST include provisions regulating health care delivery, payment, or access. MUST NOT include legislation focused on housing, small business, or specific disease treatments unrelated to systemic health care reform.",
+    "4": "MUST include provisions regulating health care delivery, payment, or access. MUST NOT include legislation focused on housing, small business, veterans, or unrelated medical services without broader health care reform implications.",
+    "5": "MUST include provisions regulating health care delivery, payment, access, or insurance. MUST NOT include topics unrelated to health care delivery, payment, access, or insurance, such as housing, small business, or specific disease treatments."
+   },
+   "2": {
+    "1": "MUST include systemic changes to health care delivery and payment systems. MUST NOT include topics focused on specific medical services, tax deductions for providers, Medicare payments for medical education, or national security and energy issues.",
+    "2": "MUST include provisions for systemic health care delivery and payment reform. MUST NOT include topics related to energy security, dietary supplements, emergency medical services, or vehicle research and development.",
+    "3": "MUST include provisions directly addressing systemic health care delivery and payment reform. MUST NOT include topics focused on energy security, dietary supplements, emergency medical services, or unrelated legislative acts.",
+    "4": "MUST include systemic changes to health care delivery or payment systems. MUST NOT include topics focused on energy security, dietary supplements, emergency medical services, or unrelated legislation like hybrid vehicle research.",
+    "5": "MUST include legislation directly addressing systemic health care delivery and payment reform. MUST EXCLUDE topics focusing on cancer screening, energy security, dietary supplements, emergency medical services, or hybrid vehicle research."
+   }
+  },
+  "bills_law_code": {
+   "0": {
+    "1": "MUST include amendments to federal criminal or civil codes directly addressing criminal offenses, sentencing, or civil liability. MUST NOT include tax codes, environmental regulations, or judicial appointments.",
+    "2": "MUST address amendments to federal criminal code or civil liability related to criminal offenses and sentencing. MUST NOT include topics related to tax codes, environmental laws, judicial appointments, housing subsidies, or media literacy programs.",
+    "3": "MUST address amendments to federal criminal code or civil liability related to criminal offenses and sentencing. MUST NOT include tax codes, environmental laws, judicial appointments, or social welfare programs.",
+    "4": "MUST address amendments to federal criminal code or civil liability related to criminal offenses and sentencing. MUST NOT include tax codes, environmental laws, judicial appointments, or social welfare programs.",
+    "5": "MUST include amendments to federal criminal or civil codes directly related to criminal offenses, sentencing, or civil liability. MUST NOT include amendments to tax codes, environmental laws, or social welfare programs."
+   },
+   "1": {
+    "1": "MUST include amendments to criminal offenses, sentencing, or civil liability. MUST NOT include laws related to law enforcement procedures, grant programs, or military personnel benefits.",
+    "2": "MUST include amendments to criminal or civil codes, focusing on offenses, sentencing, or liability. MUST NOT include acts focused on law enforcement procedures, military pay, tax codes, drug regulation, medical liability, or housing assistance.",
+    "3": "MUST include amendments to criminal or civil codes addressing sentencing, criminal offenses, or civil liability. MUST NOT include legislation focused on law enforcement procedures, grant accountability, military justice, tax codes, drug regulation, medical liability reform, or veteran housing programs.",
+    "4": "MUST include amendments to criminal or civil codes with specific penalties or definitions. MUST NOT include acts focused on law enforcement procedures, grant accountability, military pay, tax codes, drug regulation, medical liability reform, or housing assistance.",
+    "5": "MUST include amendments to criminal or civil codes with specific penalties or definitions. MUST NOT include acts focused on law enforcement procedures, grant accountability, military pay, tax codes, drug regulation, medical liability reform, or housing assistance."
+   },
+   "2": {
+    "1": "MUST include amendments to criminal offenses, sentencing, or civil liability in legislation. MUST NOT include topics related to antitrust laws, healthcare contracts, identity theft, vaccination requirements, or parental rights.",
+    "2": "MUST include amendments to criminal offenses, sentencing, or civil liability in federal or state legislation. MUST NOT include healthcare contract negotiations, identity theft responsibilities, vaccination requirements, military justice, child exploitation, or firearm regulations.",
+    "3": "MUST include amendments to criminal offenses, sentencing, or civil liability in federal or state legislation. MUST NOT include acts related to pharmacy contracts, identity theft, vaccination requirements, military justice, child exploitation, or firearm regulations.",
+    "4": "MUST include amendments to federal criminal or civil codes, specifically addressing criminal offenses, sentencing, or civil liability. MUST NOT include legislation focused on healthcare, financial regulations, military justice, or unrelated criminal acts not directly impacting criminal or civil codes.",
+    "5": "MUST include amendments to federal criminal or civil codes, specifically addressing criminal offenses, sentencing, or civil liability. MUST NOT include legislation focused on healthcare, financial regulations, military justice, or unrelated criminal acts not directly impacting criminal or civil codes."
+   }
+  },
+  "bills_law_court": {
+   "0": {
+    "1": "MUST include legislation directly affecting federal courts, judgeships, or judicial procedures. MUST NOT include topics related to juvenile justice, child support, sanctity of life, or health insurance.",
+    "2": "MUST include legislation directly affecting federal courts, judgeships, or judicial procedures. MUST NOT include topics related to juvenile justice, child support, life sanctity, health insurance, securities enforcement, private prisons, environmental stewardship, or financial research.",
+    "3": "MUST include legislation directly affecting federal courts, judgeships, or judicial procedures. MUST EXCLUDE topics related to juvenile justice, child support, life sanctity, health insurance, securities enforcement, private prisons, environmental stewardship, or financial data collection.",
+    "4": "MUST include legislation directly concerning federal courts, judgeships, and judicial procedure. MUST EXCLUDE topics related to juvenile justice, child support, life sanctity, health insurance, securities enforcement, private prisons, environmental stewardship, and financial institutes.",
+    "5": "MUST include legislation directly affecting federal courts, judgeships, or judicial procedures. MUST NOT include legislation focused on juvenile justice, child support, life sanctity, health insurance, securities enforcement, private prisons, environmental stewardship, or financial regulation."
+   },
+   "1": {
+    "1": "MUST include legislation directly concerning federal courts, judgeships, and judicial procedure. MUST EXCLUDE topics like environmental protection, coastal management, oil exploration, small business development, and administrative changes to unrelated federal programs.",
+    "2": "MUST include legislation directly concerning federal courts, judgeships, or judicial procedure. MUST NOT include topics related to environmental management, small business development, public health, or energy exploration.",
+    "3": "MUST include legislation directly concerning federal courts, judgeships, or judicial procedure. MUST EXCLUDE topics related to environmental protection, coastal management, energy exploration, small business development, public health, or economic incentives.",
+    "4": "MUST include legislation directly affecting federal courts, judges, or judicial procedures. MUST NOT include topics related to environmental management, coastal zone management, energy exploration, small business development, public health, or product safety.",
+    "5": "MUST include legislation directly affecting federal courts, judges, or judicial procedures. MUST EXCLUDE topics focusing on environmental, economic, public health, or safety issues not related to judicial administration."
+   },
+   "2": {
+    "1": "MUST include legislation directly concerning federal courts, judgeships, and judicial procedure. MUST NOT include topics related to natural resource management or local economic development.",
+    "2": "MUST include legislation directly affecting federal courts, judges, or judicial procedures. MUST NOT include topics related to energy, economic development, small businesses, or environmental regulations.",
+    "3": "MUST include legislation directly concerning federal courts, judgeships, and judicial procedure. MUST EXCLUDE topics related to energy, environmental, economic development, small business, and federal agency operations.",
+    "4": "MUST include legislation directly affecting federal courts, judges, or judicial procedures. MUST EXCLUDE topics related to federal agencies, energy policy, small business, or land management.",
+    "5": "MUST include legislation directly affecting federal courts, judges, or judicial procedures. MUST EXCLUDE topics related to federal agencies, energy policy, small business, or land management."
+   }
+  },
+  "bills_law_drugs": {
+   "0": {
+    "1": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST NOT include legislation related to shipping, food safety, environmental regulations, or unrelated corporate tax deductions.",
+    "2": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST EXCLUDE topics unrelated to drug control, such as shipping, healthcare, or environmental regulations.",
+    "3": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST EXCLUDE topics focused on shipping, pediatric drug studies, consumer protection, environmental regulations, arson, gang activity, or healthcare workforce expansion.",
+    "4": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST EXCLUDE topics focused on shipping, pediatric drug studies, consumer protection, environmental regulations, arson, gang activity, or healthcare workforce expansion.",
+    "5": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST EXCLUDE topics unrelated to drug control, such as shipping, healthcare, or general criminal activities not involving drug trafficking."
+   },
+   "1": {
+    "1": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST NOT include acts related to oil prices, stalking, wildlife protection, or healthcare and trauma center funding.",
+    "2": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST NOT include topics related to oil prices, wildlife protection, trauma center funding, child predators, drug testing integrity, border control, or higher education funding.",
+    "3": "MUST include legislation directly addressing the enforcement, trafficking, or sentencing of controlled substances or illegal drugs. MUST NOT include legislation focused on oil prices, wildlife protection, trauma center funding, immigration, or other topics unrelated to drug control and enforcement.",
+    "4": "MUST include legislation directly addressing the enforcement, trafficking, or regulation of controlled substances or illegal drugs. MUST NOT include legislation focused on unrelated topics such as oil prices, wildlife protection, healthcare, or immigration.",
+    "5": "MUST include legislation directly addressing the control, trafficking, or enforcement of illicit drugs or controlled substances. MUST NOT include legislation focused on unrelated topics such as oil prices, wildlife protection, or immigration policies."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST NOT include acts focused on environmental pollution, shipping regulations, oil price transparency, or fuel consumption education.",
+    "2": "MUST include legislation directly addressing the enforcement, trafficking, or regulation of controlled substances and illegal drugs. MUST NOT include legislation focused on environmental protection, shipping regulations, fuel conservation, food safety, deficit reduction, or school security.",
+    "3": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST NOT include legislation focused on environmental, transportation, energy, or general public safety issues unrelated to drug control.",
+    "4": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drugs. MUST NOT include legislation focused on environmental, transportation, energy, or general public safety issues unrelated to drug control.",
+    "5": "MUST include legislation directly addressing the control, regulation, or enforcement of illicit drug trafficking. MUST NOT include legislation focused on environmental, transportation, energy, or educational topics unrelated to drug control."
+   }
+  },
+  "bills_law_fam": {
+   "0": {
+    "1": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include legislation focused on sex crimes, judicial district establishment, juvenile justice system improvements, or home heating assistance.",
+    "2": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include legislation focused on sex crimes, judicial districts, home heating fuels, manufactured housing, stalking, higher education, or affordable housing.",
+    "3": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include legislation focused on sex crimes, judicial districts, home heating fuels, manufactured housing, stalking, higher education funding, or affordable housing.",
+    "4": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include topics focused on sex crimes, judicial districts, home heating, manufactured housing, stalking, higher education funding, or affordable housing.",
+    "5": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include legislation focused on sex crimes, housing fuels, manufactured housing licensing, higher education funding, or affordable housing."
+   },
+   "1": {
+    "1": "MUST include provisions related to family law, domestic relations, or juvenile matters. MUST NOT include provisions related to hate crimes, drug policy, or Medicare improvements.",
+    "2": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include legislation focused on hate crimes, drug policy, healthcare, higher education, emergency response to meth labs, re-entry programs, or anti-trafficking measures.",
+    "3": "MUST include provisions related to family law, domestic relations, or juvenile matters; MUST NOT include topics focused on hate crimes, drug policy, Medicare, higher education, meth lab cleanup, sex crime re-entry, human trafficking, or manufactured housing licensing.",
+    "4": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters; MUST NOT include topics focused on hate crimes, drug policy, Medicare, higher education, meth lab cleanup, sex crime re-entry, human trafficking, or manufactured housing licensing.",
+    "5": "MUST include provisions related to family law, domestic relations, or juvenile matters; MUST NOT include topics focused on hate crimes, drug policy, Medicare, higher education, meth lab cleanup, sex crime re-entry, human trafficking, or manufactured housing licensing."
+   },
+   "2": {
+    "1": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include acts focused on veterans, gangs, foreign evidence requests, immigration, or copyright.",
+    "2": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include acts focused on veterans, criminal street gangs, foreign evidence requests, immigration, satellite broadcasting, military leave, tax relief for caregivers, or gang elimination unrelated to family law.",
+    "3": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include acts focused on veterans, criminal street gangs, foreign evidence requests, immigration, satellite broadcasting, military leave, tax relief for caregivers, or gang elimination unrelated to family law.",
+    "4": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include acts focused on veterans, criminal street gangs, foreign evidence requests, immigration, satellite broadcasting, military leave, tax relief for caregivers, or gang elimination unrelated to family law.",
+    "5": "MUST include legislation directly addressing family law, domestic relations, or juvenile matters. MUST NOT include acts focused on veterans, criminal street gangs, foreign evidence requests, immigration, satellite broadcasting, military leave, tax relief, or gang elimination unrelated to family law."
+   }
+  },
+  "ng_atheism": {
+   "0": {
+    "1": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include religious debates, historical events, personal beliefs, or unrelated product sales.",
+    "2": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include topics related to specific religious beliefs, historical events, personal beliefs, technology sales, or personal relationships.",
+    "3": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include topics related to religious doctrine, theological debates, or personal religious experiences.",
+    "4": "MUST include discussions on atheism, skepticism, or secular philosophy; MUST NOT include topics related to religious beliefs, theological arguments, or specific religious events and figures.",
+    "5": "MUST include discussions on atheism, skepticism, or secular philosophy; MUST NOT include topics related to religious beliefs, practices, or specific religious events."
+   },
+   "1": {
+    "1": "MUST include discussions on atheism, skepticism, and secular philosophy. MUST exclude topics focused on economic policies, medical ethics, or unrelated historical or cultural events.",
+    "2": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include topics on religious doctrines, moral judgments based on religious beliefs, or political discussions unrelated to atheism and secularism.",
+    "3": "MUST include discussions on atheism, skepticism, secular philosophy, and their impact on moral and legal arguments. MUST EXCLUDE topics on religious definitions, historical or cultural religious practices, economic policies, and sports.",
+    "4": "MUST include discussions on atheism, skepticism, and secular philosophy. MUST NOT include topics on religious beliefs, theological debates, or political discussions unrelated to atheism and secularism.",
+    "5": "MUST include discussions on atheism, skepticism, secular philosophy, and the separation of religion from public life; MUST exclude topics focused on religious debates, theological arguments, or political discussions unrelated to atheism and secularism."
+   },
+   "2": {
+    "1": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include religious debates, health inquiries, news bias discussions, or sports statistics.",
+    "2": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include topics related to religious beliefs, supernatural events, or specific religious texts and their interpretations.",
+    "3": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include religious debates, supernatural beliefs, or political discussions unrelated to atheism and secularism.",
+    "4": "MUST include discussions on atheism, skepticism, or secular philosophy. MUST NOT include topics on religion, supernatural beliefs, or theological debates.",
+    "5": "MUST include discussions on atheism, skepticism, secular philosophy, and critiques of religion or religious arguments. MUST EXCLUDE topics on supernatural events, personal health issues, geopolitical news, sports statistics, font technology, and newsgroup proposals."
+   }
+  },
+  "ng_christ": {
+   "0": {
+    "1": "MUST include discussions on Christian faith, theology, or church doctrine. MUST exclude topics unrelated to Christianity, such as personal anecdotes, religious practices of other faiths, political or economic discussions, or technical terms unrelated to Christian theology.",
+    "2": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics related to non-Christian religions, historical artifacts, political or economic issues, technology, or biological sciences.",
+    "3": "MUST include discussions on Christian faith, theology, or church doctrine; MUST NOT include topics related to non-Christian religions, historical or cultural artifacts, political or health issues, or technical inquiries.",
+    "4": "MUST include discussions on Christian faith, theology, or church doctrine; MUST NOT include topics related to non-Christian religions, historical or cultural contexts outside of Christian theology, or unrelated personal anecdotes.",
+    "5": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics related to non-Christian religions, historical or cultural contexts outside of Christian theology, or unrelated personal anecdotes."
+   },
+   "1": {
+    "1": "MUST include discussions on Christian faith, theology, or church doctrine. MUST exclude political figures, religious practices of other faiths, personal health issues, or anonymous name games.",
+    "2": "MUST include discussions on Christian faith, theology, and church doctrine. MUST exclude topics related to political figures, historical events, personal health issues, fictional characters, or unrelated religious debates.",
+    "3": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics on unrelated religious debates, political figures, personal health issues, or non-religious conspiracy theories.",
+    "4": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics on unrelated religious debates, political figures, personal health issues, or non-religious subjects.",
+    "5": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics on non-Christian perspectives, political or social issues, personal anecdotes, or unrelated religious or historical debates."
+   },
+   "2": {
+    "1": "MUST include discussions on Christian faith, theology, or church doctrine. MUST exclude topics on gun control, cytoskeleton dynamics, metaphysical determinism, cultural interpretations of mottos, or non-religious technology products.",
+    "2": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics on gun control, cytoskeleton dynamics, free will, motto interpretations, solar chargers, punishment justification, or sports achievements.",
+    "3": "MUST include discussions on Christian faith, theology, or church doctrine; MUST NOT include topics on gun control, cytoskeleton dynamics, free will, motto interpretations, solar chargers, sports, or Boy Scouts.",
+    "4": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics on gun control, cytoskeleton dynamics, free will, political movements, or sports.",
+    "5": "MUST include discussions on Christian faith, theology, or church doctrine. MUST NOT include topics on gun control, cytoskeleton dynamics, free will, political movements, or sports."
+   }
+  },
+  "ng_elec": {
+   "0": {
+    "1": "MUST include discussions on electronic circuits, components, and electrical engineering. MUST NOT include topics on modems, scanners, printers, or historical political systems.",
+    "2": "MUST include discussions on electronic circuits, components, or electrical engineering problems and solutions. MUST NOT include topics on modems, scanners, printers, or historical German political systems.",
+    "3": "MUST include discussions on electronic circuits, components, and electrical engineering. MUST exclude topics related to modems, scanners, printers, or any devices not directly related to electronic circuits and components.",
+    "4": "MUST include discussions on electronic circuits, components, and electrical engineering. MUST NOT include topics related to modems, scanners, printers, or computer hardware issues unrelated to electronic circuits.",
+    "5": "MUST include discussions on electronic circuits, components, and electrical engineering. MUST exclude topics related to modems, scanners, printers, or computer hardware issues not directly related to electronic circuits."
+   },
+   "1": {
+    "1": "MUST include discussions on electronic circuits, components, and electrical engineering. MUST exclude topics on non-profit organizations, space equipment, vintage printers, and anatomical discussions.",
+    "2": "MUST include discussions on electronic circuits, components, and electrical engineering principles. MUST NOT include topics on non-electronic control systems, historical equipment sales, anatomical discussions, space-related concepts, or general scientific explanations unrelated to electronics and circuits.",
+    "3": "MUST include discussions on electronic circuits, components, and electrical engineering principles. MUST NOT include topics on non-electronic devices, space-related concepts, or unrelated organizational or medical subjects.",
+    "4": "MUST include discussions on electronic circuits, components, and electrical engineering principles. MUST NOT include topics on non-electronic devices, space concepts, or unrelated scientific or technological discussions.",
+    "5": "MUST include discussions on electronic circuits, components, and electrical engineering. MUST NOT include topics on non-electronic devices, non-engineering organizations, or unrelated technological concepts."
+   },
+   "2": {
+    "1": "MUST include detailed descriptions of electronic circuit operation or component functionality. MUST NOT include discussions on nuclear power, language constructs, non-profit organizations, or gun laws.",
+    "2": "MUST include detailed discussions on electronic circuits, components, and electrical engineering processes. MUST NOT include topics on nuclear power, language constructs, non-profit organizations, gun laws, historical theoretical concepts, personal hardware troubleshooting, or unrelated product advertisements.",
+    "3": "MUST include discussions on electronic circuits, components, and electrical engineering processes. MUST NOT include topics on nuclear power, language constructs, non-profit organizations, gun laws, theoretical concepts, DIY PC repair, or unrelated product advertisements.",
+    "4": "MUST include discussions on electronic circuits, components, and electrical engineering processes. MUST NOT include topics on nuclear power, language constructs, non-profit organizations, gun laws, theoretical physics concepts, personal computer troubleshooting, or unrelated product advertisements.",
+    "5": "MUST include discussions on electronic circuits, components, and electrical engineering processes. MUST NOT include topics on nuclear power, language constructs, non-profit organizations, gun laws, theoretical physics concepts, personal computer troubleshooting, or unrelated product advertisements."
+   }
+  },
+  "ng_guns": {
+   "0": {
+    "1": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST exclude topics related to controlled technology, military equipment, space exploration, or technical units of measurement.",
+    "2": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST exclude topics related to technology, military equipment, space, decibel ratios, technical systems, radio equipment, and philosophical discussions on free will and determinism.",
+    "3": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST exclude topics related to controlled technology, military equipment, space exploration, decibel ratios, technical systems, radio equipment, and philosophical discussions on free will.",
+    "4": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST NOT include topics related to technology, military equipment, space, telecommunications, or personal item sales.",
+    "5": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST NOT include topics related to technology, military, space, or personal item sales."
+   },
+   "1": {
+    "1": "MUST include discussions on gun laws, firearms regulation, and Second Amendment politics. MUST exclude topics on coding contests, nuclear power, and religious practices.",
+    "2": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST exclude topics on international contests, nuclear power, religious practices, sexual content, alternative fuels, or unrelated historical events.",
+    "3": "MUST include discussions on gun laws, firearms regulation, and Second Amendment politics; MUST exclude topics on nuclear power, alternative fuels, religious texts, and personal product sales.",
+    "4": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST exclude topics on nuclear power, alternative fuels, religious texts, or technical coding contests.",
+    "5": "MUST include discussions on gun laws, firearms regulation, and Second Amendment politics. MUST exclude topics on nuclear power, alternative fuels, religious texts, and personal product sales."
+   },
+   "2": {
+    "1": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST exclude topics on CS/CN/tear gas, scouting, or space shuttle software.",
+    "2": "MUST include discussions on gun laws, firearms regulation, or Second Amendment politics. MUST exclude topics related to scouting, shuttle software, personal position statements, hypothetical concepts, or software icon arrangements.",
+    "3": "MUST include discussions on gun laws, firearms regulation, Second Amendment politics, and related policy debates. MUST exclude topics on scouting, shuttle software, personal health, theoretical physics concepts, software icon arrangements, and general sports commentary.",
+    "4": "MUST include discussions on gun laws, firearms regulation, and Second Amendment politics. MUST exclude topics related to tear gas, scouting, shuttle software, personal health, theoretical concepts, program icons, and political issues not related to firearms.",
+    "5": "MUST include discussions on gun laws, firearms regulation, Second Amendment politics, and related policy debates. MUST exclude topics unrelated to firearms policy, politics, and Second Amendment issues, such as unrelated software discussions, personal health, or non-political technical concepts."
+   }
+  },
+  "ng_ibm_hw": {
+   "0": {
+    "1": "MUST include discussions on hardware components and bus mastering of the ISA bus. MUST exclude questions about memory upgrades, terminal emulation sequences, meeting attendance, and historical events unrelated to IBM PC hardware.",
+    "2": "MUST include discussions on hardware components and bus-mastering techniques specific to IBM PC and compatible systems. MUST NOT include topics on software features, memory upgrades unrelated to hardware, or unrelated historical or political events.",
+    "3": "MUST include discussions on hardware components, peripherals, and technical details specific to IBM PC and compatible systems; MUST NOT include software discussions, user support inquiries, or topics unrelated to hardware components and technical specifications.",
+    "4": "MUST include discussions on hardware components, peripherals, and configurations specific to IBM PC and compatible systems from the 1980s and early 1990s. MUST NOT include topics on software, modern hardware, or unrelated historical or political events.",
+    "5": "MUST include discussions on hardware components, peripherals, and software specifically for IBM PC and compatible systems from the 1980s and early 1990s. MUST NOT include topics on modern hardware, software, or unrelated historical or political discussions."
+   },
+   "1": {
+    "1": "MUST include discussions on IBM PC compatible computer hardware and components, specifically focusing on reliability, software compatibility, and technical specifications of hardware like video cards and bus cards. MUST EXCLUDE topics related to non-IBM PC hardware, software development for other architectures, and sports or unrelated news items.",
+    "2": "MUST include discussions on IBM PC compatible computer hardware and components, including specific models, drivers, and reliability. MUST NOT include topics on Apple hardware, microcontrollers, sports, cellular biology, hard drive companies, hamfests, audio amplifiers, or sports standings.",
+    "3": "MUST include discussions on IBM PC compatible computer hardware and components, including specific models, drivers, and reliability. MUST NOT include topics on Apple hardware, microcontrollers, sports, cellular biology, hard drive companies, hamfests, or electronic circuit building.",
+    "4": "MUST include discussions on IBM PC compatible hardware and components, including specific models, drivers, and reliability. MUST NOT include topics on Apple hardware, microcontrollers, sports, cellular biology, hard drive companies, hamfests, audio amplifiers, or unrelated sports statistics.",
+    "5": "MUST include discussions on IBM PC compatible hardware and components, specifically focusing on reliability, port addresses, and BIOS error codes. MUST NOT include topics related to Apple Macintosh, Intel 8051 microcontrollers, sports injuries, cellular biology, hard drive companies, hamfests, audio amplifier builds, or sports league standings."
+   },
+   "2": {
+    "1": "MUST include discussions on hardware components, peripherals, and upgrades specific to IBM PC and compatible computers. MUST exclude topics on multi-screen setups, transputers, electrical device specifications, biological electric fields, and general computing concepts not related to IBM PC hardware.",
+    "2": "MUST include discussions on IBM PC compatible computer hardware and components. MUST exclude topics related to software upgrades, multi-display configurations, transputer systems, electrical device specifications, biological electric fields, historical comparisons of computer technologies, and specific driver requests.",
+    "3": "MUST include discussions on IBM PC compatible computer hardware and components such as motherboards, processors, IDE cards, and SIMMs. MUST exclude topics related to CPU upgrades, multi-display configurations, transputers, semiconductor device specifications, biological electric fields, and general computer technology trends.",
+    "4": "MUST include discussions on IBM PC compatible computer hardware and components such as motherboards, modems, and IDE I/O cards. MUST NOT include topics on CPU upgrades, display technologies, transistor specifications, biological electric fields, or general computer technology comparisons.",
+    "5": "MUST include discussions on IBM PC compatible computer hardware and components such as motherboards, modems, IDE controllers, and CPUs. MUST EXCLUDE topics on CPU upgrades involving entire system changes, multi-display configurations, transistor types, living electric fields, and general computer technology comparisons."
+   }
+  },
+  "ng_mac_hw": {
+   "0": {
+    "1": "MUST include discussions on hardware components, peripherals, and technical issues specific to Apple Macintosh computers. MUST exclude topics unrelated to Macintosh hardware, such as software, peripherals for other platforms, or non-technical discussions.",
+    "2": "MUST include discussions on Apple Macintosh computer hardware, peripherals, and memory upgrades. MUST NOT include topics on software, cryptography, medical conditions, consumer electronics unrelated to Macintosh, space-related items, event announcements, or firearms and crime discussions.",
+    "3": "MUST include discussions on Apple Macintosh computer hardware, peripherals, and related memory upgrades. MUST exclude topics on software, cryptography, medical conditions, consumer electronics unrelated to Macintosh, and general technology discussions not pertaining to Macintosh hardware.",
+    "4": "MUST include discussions on Apple Macintosh computer hardware, peripherals, and related memory upgrades. MUST exclude topics on software, cryptography, medical conditions, consumer electronics unrelated to Macintosh, and general technology discussions not pertaining to Macintosh hardware.",
+    "5": "MUST include discussions on Apple Macintosh computer hardware, peripherals, and related memory, scanners, and upgrades. MUST exclude topics unrelated to Apple Macintosh hardware, such as Unix platforms, cryptography, medical conditions, laserdisc players, hamfests, firearms, and electronic device specifications."
+   },
+   "1": {
+    "1": "MUST include discussions about Apple Macintosh computer hardware and peripherals. MUST exclude topics related to software drivers, non-Apple hardware, source code requests, and personal development or psychological discussions.",
+    "2": "MUST include discussions about Apple Macintosh computer hardware and peripherals. MUST exclude topics related to software, Microsoft products, Unix or Windows platforms, external devices not for Macintosh, and personal development or sports.",
+    "3": "MUST include discussions about Apple Macintosh computer hardware, peripherals, and repairs. MUST NOT include topics about software, mice, speakers, personal development, or unrelated hardware like external floppies or PCs.",
+    "4": "MUST include discussions about Apple Macintosh computer hardware, peripherals, and specific hardware upgrades or issues. MUST NOT include topics about software, mice, speakers, or unrelated hardware not pertaining to Apple Macintosh systems.",
+    "5": "MUST include discussions about Apple Macintosh computer hardware, peripherals, and specific hardware upgrades. MUST EXCLUDE topics related to software, mice, speakers, or any non-Macintosh hardware and peripherals."
+   },
+   "2": {
+    "1": "MUST include discussions about Apple Macintosh computer hardware and peripherals, including troubleshooting and repair questions. MUST EXCLUDE topics related to modems, terminal emulation, FTP, and automotive performance and comparisons.",
+    "2": "MUST include discussions on Apple Macintosh computer hardware and peripherals. MUST exclude topics on modems, software features, circuit simulators, car performance, software toolkits, printer sales, serial port drivers, and phone number lookup services.",
+    "3": "MUST include discussions on Apple Macintosh computer hardware and peripherals, including troubleshooting, repair, and compatibility issues. MUST NOT include topics on modems, software features, circuit simulators, automotive performance, software toolkits, printer sales, serial port drivers, or phone number lookup services.",
+    "4": "MUST include discussions on Apple Macintosh computer hardware, peripherals, and troubleshooting related to IIcx, Power Center, and Mac SE grayscale printing. MUST EXCLUDE topics on modems, window manager features, circuit simulators, car performance, software toolkits, printer sales, serial port drivers, and phone number lookup services.",
+    "5": "MUST include discussions on Apple Macintosh computer hardware, peripherals, and troubleshooting. MUST exclude topics on modems, software features unrelated to hardware, circuit simulators, automotive performance, software toolkits, and peripheral devices for other computer systems."
+   }
+  },
+  "ng_med": {
+   "0": {
+    "1": "MUST include discussions on medical conditions, clinical treatments, or health issues. MUST exclude topics related to cryptography, legal qualifications of physicians, or sports conditioning and performance.",
+    "2": "MUST include discussions on medical conditions, clinical treatments, and health. MUST exclude topics on cryptography, law, computer science, and non-medical personal experiences.",
+    "3": "MUST include discussions on medical conditions, clinical treatments, and health. MUST EXCLUDE topics on cryptography, computer science, sports, and general non-medical advice.",
+    "4": "MUST include discussions on medical conditions, clinical treatments, and health. MUST EXCLUDE topics on cryptography, computer science, law, sports, technology, and general cultural references.",
+    "5": "MUST include discussions on medical conditions, clinical treatments, and health. MUST EXCLUDE topics on cryptography, legal viability, sports conditioning, wallpaper utilities, and non-medical technology discussions."
+   },
+   "1": {
+    "1": "MUST include discussions on medical conditions, clinical treatments, or health metrics. MUST exclude topics on non-medical subjects, personal anecdotes, philosophical discussions, or product sales.",
+    "2": "MUST include discussions on medical conditions, clinical treatments, and health metrics. MUST exclude personal anecdotes, hypothetical scenarios, and topics unrelated to medicine and health science.",
+    "3": "MUST include discussions on medical conditions, clinical treatments, and health. MUST exclude topics on personal anecdotes, alternative fuels, conscious beings, personal item sales, and cultural or linguistic discussions.",
+    "4": "MUST include discussions on medical conditions, clinical treatments, and health. MUST exclude personal anecdotes, product sales, and topics unrelated to medicine and health science.",
+    "5": "MUST include discussions on medical conditions, clinical treatments, and health. MUST exclude topics on personal anecdotes unrelated to medicine, technology sales, and philosophical or cultural discussions."
+   },
+   "2": {
+    "1": "MUST include discussions on medical conditions, clinical treatments, or health-related topics. MUST NOT include subjective discussions on religion, personal opinions on political or social issues unrelated to health, or debates on gun control and its effects on homicide rates.",
+    "2": "MUST include discussions about medical conditions, clinical treatments, and health. MUST exclude discussions on subjective merits of religion, personal opinions on political or social issues, technology products, and non-health-related random queries.",
+    "3": "MUST include discussions on medical conditions, clinical treatments, and health. MUST exclude topics on subjective religious discussions, political debates, technology products, and non-health-related personal preferences.",
+    "4": "MUST include discussions about medical conditions, clinical treatments, and health. MUST exclude topics unrelated to medicine, health science, or specific health conditions, such as subjective religious discussions, political debates, or non-health-related inquiries.",
+    "5": "MUST include discussions about medical conditions, clinical treatments, and health. MUST EXCLUDE topics unrelated to medicine, health science, or specific health conditions, such as subjective religious discussions, political debates, or non-health-related queries."
+   }
+  },
+  "ng_mswin": {
+   "0": {
+    "1": "MUST include discussions directly related to the Microsoft Windows operating system, its versions, features, or software. MUST exclude topics on hardware drivers, philosophical goals, cellular biology, and anatomical discussions.",
+    "2": "MUST include discussions related to features, utilities, or management tools specific to Microsoft Windows OS. MUST NOT include topics about hardware, computer architecture, or unrelated software and technology discussions.",
+    "3": "MUST include discussions related to Microsoft Windows operating system features, utilities, drivers, and versions. MUST EXCLUDE topics on non-Windows operating systems, hardware discussions, or unrelated software and technology.",
+    "4": "MUST include discussions related to Microsoft Windows operating system features, utilities, drivers, and versions. MUST EXCLUDE topics unrelated to Windows, such as hardware discussions, software for other operating systems, or non-technical queries.",
+    "5": "MUST include discussions specifically about the Microsoft Windows operating system, its versions, utilities, drivers, and performance. MUST EXCLUDE topics unrelated to Microsoft Windows, such as hardware discussions, alternative operating systems, or non-Windows software."
+   },
+   "1": {
+    "1": "MUST include discussions directly related to the Microsoft Windows operating system, its versions, features, usage, and troubleshooting. MUST EXCLUDE topics about other operating systems, cultural or linguistic discussions, medical or health issues, and hardware or software unrelated to Microsoft Windows.",
+    "2": "MUST include discussions directly related to the Microsoft Windows operating system, its features, history, or user experiences. MUST NOT include topics about other operating systems, hardware, medical costs, religious liturgy, or cultural interference.",
+    "3": "MUST include discussions related to the Microsoft Windows operating system, utilities, hardware, and software. MUST NOT include topics about other operating systems, hardware or software unrelated to Windows, or non-technical discussions.",
+    "4": "MUST include discussions related to the Microsoft Windows operating system, utilities, hardware, and software. MUST NOT include topics about other operating systems, hardware or software unrelated to Windows, or non-technical discussions.",
+    "5": "MUST include discussions related to the Microsoft Windows operating system, utilities, hardware, and software. MUST NOT include topics about other operating systems, hardware or software unrelated to Windows, or non-technical discussions."
+   },
+   "2": {
+    "1": "MUST include discussions directly related to the Microsoft Windows operating system, its features, usage, or issues. MUST NOT include topics about modems, old computer hardware upgrades, Apple products, or cultural interpretations of mottos.",
+    "2": "MUST include discussions related to Microsoft Windows OS, its software, and user experiences. MUST NOT include topics about modems, Apple products, legal idioms, or unrelated historical or scientific discussions.",
+    "3": "MUST include discussions related to Microsoft Windows operating system features, usage, and user experiences. MUST NOT include topics about modems, memory upgrades, legal idioms, or unrelated software or hardware discussions.",
+    "4": "MUST include discussions related to the Microsoft Windows operating system and software. MUST NOT include topics about modems, memory upgrades, or operating system comparisons unrelated to Windows.",
+    "5": "MUST include discussions related to the Microsoft Windows operating system, software, or development tools. MUST NOT include topics about modems, memory upgrades, or operating systems other than Windows."
+   }
+  },
+  "ng_space": {
+   "0": {
+    "1": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST exclude topics unrelated to space or astronautics, such as general technology discussions, customer support, or unrelated software platforms.",
+    "2": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on technology unrelated to space, general computer technology, consumer support, religious texts, health or nutrition, or software development.",
+    "3": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on technology unrelated to space, general computer technology, consumer support, religious texts, health or nutrition, or general discussions unrelated to space & astronautics.",
+    "4": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on technology unrelated to space, general political discussions, health or diet, or personal support requests.",
+    "5": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on technology, politics, health, or consumer support unrelated to space & astronautics."
+   },
+   "1": {
+    "1": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on software products, FTP requests, or unrelated communications.",
+    "2": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on software products, hardware discussions, personal item sales, newsgroup creation, or technical inquiries unrelated to space and astronautics.",
+    "3": "MUST include discussions about space exploration, spacecraft, and astronomy. MUST exclude topics unrelated to space and astronautics, such as software products, hardware discussions, or general technology inquiries.",
+    "4": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on computer technology, product recommendations, or unrelated hardware discussions.",
+    "5": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on computer technology, personal anecdotes, or unrelated product inquiries."
+   },
+   "2": {
+    "1": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include questions about multi-screen setups, X-server configurations, or display software for root displays.",
+    "2": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on multi-screen technology, display devices, historical fiction, or computer hardware and software.",
+    "3": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on computer displays, software, or unrelated historical fiction.",
+    "4": "MUST include discussions about space exploration, spacecraft, or astronomy. MUST NOT include topics related to computer hardware, software, or general technology not related to space.",
+    "5": "MUST include discussions on space exploration, spacecraft, or astronomy. MUST NOT include topics on computer displays, operating systems, historical fiction, or non-space-related technology."
+   }
+  },
+  "ng_winx": {
+   "0": {
+    "1": "MUST include discussions on the X11 Window System, multi-screen, multi-headed, multi-display configurations, and X-Server zaphod mode. MUST exclude topics related to transputers, hamfests, cooling towers, and philosophical discussions on free will and consciousness.",
+    "2": "MUST include discussions on the X11 Window System, its components, and usage on Unix workstations; MUST NOT include topics on unrelated hardware, software, or events outside Unix/X Window System discussions.",
+    "3": "MUST include discussions on the X11 Window System, X-Server, multi-screen, multi-headed, multi-display configurations, and related Unix workstation topics. MUST EXCLUDE discussions on unrelated hardware, software, or topics not pertaining to the X Window System, such as transputers, cooling towers, environmental influences, consciousness, memory upgrades, and sports teams.",
+    "4": "MUST include discussions on the X11 Window System, X-Server, multi-screen, multi-headed, multi-display configurations, and Xterm features. MUST EXCLUDE topics unrelated to Unix workstations, cooling towers, fossil plants, consciousness and free will, SIMMS memory, Planned Parenthood methods, sports team trades, and personal hardware issues.",
+    "5": "MUST include discussions on the X11 Window System, X-Server, multi-screen, multi-headed, multi-display configurations, and Xterm functionalities. MUST EXCLUDE topics unrelated to the X Window System, such as hardware specifications, cooling systems, environmental influences, conscious beings, and sports teams."
+   },
+   "1": {
+    "1": "MUST include discussions related to the X11 Window System on Unix workstations and software products compatible with or similar to it. MUST exclude topics about hardware specifications, CPU-specific inquiries, and historical encryption methods.",
+    "2": "MUST include discussions related to the X11 Window System on Unix workstations, including software products, versions, configurations, and usage. MUST NOT include topics about video card port addresses, CPU-specific hardware discussions, historical encryption methods, customer support experiences, random wallpaper utilities, or cancer treatment discussions.",
+    "3": "MUST include discussions related to the X11 Window System on Unix workstations, including its versions, usage, and compatibility. MUST NOT include topics about video card port addresses, CPU-specific hardware discussions, encryption methods, customer support experiences, or unrelated software utilities.",
+    "4": "MUST include discussions related to the X11 Window System on Unix workstations, including its versions, usage, and related terms like multi-screen, multi-headed, and multi-display. MUST EXCLUDE topics unrelated to Unix workstations, such as video card port addresses, encryption, customer support programs, and non-X11 window systems.",
+    "5": "MUST include discussions related to the X11 Window System, its components, usage, and compatibility on Unix workstations; MUST exclude topics unrelated to X11, hardware-specific configurations, or non-X11 software and technologies."
+   },
+   "2": {
+    "1": "MUST include discussions related to the X11 Window System, its implementation, usage, or technical aspects on Unix workstations. MUST NOT include topics about hamfests, computerfests, Amishware, transputers, philosophical or political goals, or sports-related discussions.",
+    "2": "MUST include discussions specifically about the X11 Window System on Unix workstations. MUST exclude topics unrelated to the X Window System, such as hamfests, computer sales, sports, or general software inquiries.",
+    "3": "MUST include discussions specifically about the X11 Window System, its components, and usage on Unix workstations. MUST NOT include topics about unrelated software, hardware sales, sports, or general computing questions unrelated to X Window System.",
+    "4": "MUST include discussions specifically about the X11 Window System on Unix workstations. MUST EXCLUDE topics unrelated to the X Window System, such as general software, hardware, or unrelated news items.",
+    "5": "MUST include discussions specifically about the X11 Window System on Unix workstations; MUST exclude topics unrelated to X Window System, Unix workstations, or X11 programming and usage."
+   }
+  },
+  "ohs_angina": {
+   "0": {
+    "1": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris and the effects of pharmacological interventions. MUST EXCLUDE topics unrelated to angina pectoris chest pain, such as hemodynamic responses to mental challenges, effects of reperfusion on ventricular arrhythmias, or psychological morbidity associated with breast cancer treatment.",
+    "2": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, specifically examining pharmacological interventions or physiological effects. MUST EXCLUDE topics related to hypertension, arrhythmias, reperfusion, lung diseases, angioplasty, thrombolytic drugs, or diabetes mellitus.",
+    "3": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, specifically evaluating pharmacological interventions. MUST EXCLUDE topics unrelated to angina pectoris chest pain syndromes, such as those focusing on hypertension, arrhythmias, lung diseases, or diabetes mellitus.",
+    "4": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris. MUST exclude topics unrelated to angina pectoris chest pain, such as hypertension, arrhythmias, diabetes, or myocardial infarction treatments.",
+    "5": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, specifically evaluating pharmacological interventions or physiological responses. MUST EXCLUDE topics unrelated to angina pectoris chest pain syndromes, such as hypertension, lung disease, diabetes, or myocardial infarction treatments."
+   },
+   "1": {
+    "1": "MUST include clinical studies focusing on chest pain syndromes associated with angina pectoris. MUST exclude topics related to other cardiac conditions, breast cancer diagnosis, or non-cardiac diseases.",
+    "2": "MUST include clinical studies directly focused on chest pain syndromes associated with angina pectoris, excluding topics related to myocardial infarction, breast cancer diagnosis, diabetes complications, lung diseases, or unrelated immunological factors.",
+    "3": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, excluding topics related to myocardial infarction, breast cancer diagnosis, diabetes complications, lung diseases, or sudden cardiac death prediction.",
+    "4": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, specifically examining hemodynamic, pharmacological, or physiological responses. MUST EXCLUDE topics related to myocardial infarction, breast cancer diagnosis, diabetes complications, lung diseases, or general cardiovascular risk factors.",
+    "5": "MUST include clinical studies directly focused on chest pain syndromes associated with angina pectoris, including hemodynamic, pharmacological, and surgical interventions. MUST EXCLUDE topics unrelated to angina pectoris chest pain, such as myocardial infarction, breast cancer diagnosis, and lung diseases."
+   },
+   "2": {
+    "1": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris; MUST exclude topics related to ventricular arrhythmias, reperfusion effects, lung carcinoma survival, or other non-angina pectoris cardiovascular conditions.",
+    "2": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, specifically evaluating pharmacological or therapeutic interventions. MUST EXCLUDE topics focusing on unrelated conditions such as lung carcinoma, breast cancer, or allergic reactions.",
+    "3": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, comparing pharmacological treatments or interventions. MUST EXCLUDE topics focusing on other cardiovascular conditions, cancer survival, or unrelated clinical areas such as diabetes, arrhythmias, or lung diseases.",
+    "4": "MUST include clinical studies focused on chest pain syndromes associated with angina pectoris, specifically comparing pharmacological treatments or interventions. MUST EXCLUDE topics unrelated to angina pectoris chest pain, such as cancer survival, lipid metabolism, or unrelated cardiovascular conditions.",
+    "5": "MUST include clinical studies focusing on chest pain syndromes associated with angina pectoris; MUST EXCLUDE topics unrelated to angina pectoris chest pain, such as other cardiovascular conditions, cancer survival, or diabetes treatment."
+   }
+  },
+  "ohs_breast_ca": {
+   "0": {
+    "1": "MUST include clinical studies focused on breast cancer diagnosis and therapy, including hormone receptor studies and imaging features of breast lesions. MUST EXCLUDE topics related to cardiovascular diseases, hypertension treatments, and angina pectoris management.",
+    "2": "MUST include clinical studies focused on breast cancer diagnosis and therapy. MUST EXCLUDE topics related to heart failure, hypertension, lung cancer, aortocoronary bypass grafting, and non-breast neoplastic conditions.",
+    "3": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or related molecular mechanisms. MUST EXCLUDE topics unrelated to breast neoplasms, such as cardiovascular diseases, pregnancy complications, or other non-breast cancer malignancies.",
+    "4": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or epidemiology. MUST EXCLUDE topics related to heart failure, hypertension, lung cancer, or other non-breast neoplasm conditions.",
+    "5": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or epidemiology. MUST EXCLUDE topics related to heart failure, hypertension, lung cancer, or other non-breast neoplastic conditions."
+   },
+   "1": {
+    "1": "MUST include clinical studies focused on breast cancer diagnosis or therapy, including biopsy techniques and hormone receptor studies in breast lesions. MUST EXCLUDE topics unrelated to breast neoplasms, such as hypertension, coronary artery disease, and non-breast cancer mortality studies.",
+    "2": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or recurrence. MUST EXCLUDE topics unrelated to breast neoplasms, such as hypertension, coronary artery disease, asthma, lung cancer, or angina pectoris.",
+    "3": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or prognosis. MUST EXCLUDE topics unrelated to breast neoplasms, such as hypertension, coronary artery disease, lung cancer, or other non-breast malignancies.",
+    "4": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or prognosis. MUST EXCLUDE topics unrelated to breast neoplasms, such as hypertension, coronary artery disease, or lung cancer.",
+    "5": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or prognosis. MUST EXCLUDE topics unrelated to breast neoplasms, such as hypertension, coronary artery disease, or lung cancer."
+   },
+   "2": {
+    "1": "MUST include studies focused on breast cancer diagnosis, therapy, or related clinical outcomes. MUST EXCLUDE topics unrelated to breast neoplasms, such as myocardial infarction, prostatic carcinoma, pulmonary surgery, or diabetes mellitus.",
+    "2": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or epidemiology. MUST EXCLUDE topics related to other cancers, cardiovascular diseases, endocrine disorders, or pregnancy complications.",
+    "3": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or incidence/survival rates. MUST EXCLUDE topics unrelated to breast neoplasms, such as cardiovascular, endocrine, or other malignancies not involving the breast.",
+    "4": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or epidemiology. MUST EXCLUDE topics unrelated to breast neoplasms, such as cardiovascular, endocrine, or pregnancy-related conditions.",
+    "5": "MUST include clinical studies focused on breast cancer diagnosis, therapy, or epidemiology. MUST EXCLUDE topics unrelated to breast neoplasms, such as cardiovascular, endocrine, or pregnancy-related conditions."
+   }
+  },
+  "ohs_lung_ca": {
+   "0": {
+    "1": "MUST include clinical studies focused on lung and bronchial carcinoma, including histopathology and staging. MUST EXCLUDE topics related to diabetes, breast pathology, and cardiovascular symptoms and risk assessment.",
+    "2": "MUST include clinical studies focused on lung and bronchial carcinoma, including histopathology, staging, and treatment effects. MUST EXCLUDE topics unrelated to lung neoplasms, such as diabetes, breast cancer, cardiovascular issues, and unrelated chemotherapy effects.",
+    "3": "MUST include clinical studies directly focused on lung and bronchial carcinoma, including histopathology, staging, treatment, and outcomes. MUST EXCLUDE topics unrelated to lung neoplasms, such as diabetes, breast cancer, cardiovascular diseases, and asthma.",
+    "4": "MUST include clinical studies directly focused on lung and bronchial carcinoma, including histopathology, staging, treatment, and outcomes. MUST EXCLUDE topics unrelated to lung neoplasms, such as diabetes, breast cancer, cardiovascular diseases, and asthma.",
+    "5": "MUST include clinical studies focused on lung and bronchial carcinoma, including histopathology, staging, treatment, and epidemiological factors. MUST EXCLUDE topics unrelated to lung neoplasms, such as diabetes, breast cancer, cardiovascular diseases, and asthma."
+   },
+   "1": {
+    "1": "MUST include clinical studies focused on lung and bronchial carcinoma. MUST exclude topics related to other cancers, surgeries, or conditions not involving lung neoplasms.",
+    "2": "MUST include clinical studies focused on lung and bronchial carcinoma, including staging, treatment, and survival outcomes. MUST NOT include topics related to other cancers, cardiovascular procedures, or respiratory conditions unrelated to lung neoplasms.",
+    "3": "MUST include clinical studies focused on lung and bronchial carcinoma, including staging, treatment outcomes, and histopathology. MUST EXCLUDE topics unrelated to lung neoplasms, such as breast cancer, asthma, and cardiovascular diseases.",
+    "4": "MUST include clinical studies focused on lung and bronchial carcinoma, including staging, treatment, survival, and histopathology. MUST EXCLUDE topics unrelated to lung neoplasms, such as breast cancer, asthma, and cardiovascular diseases.",
+    "5": "MUST include clinical studies focused on lung and bronchial carcinoma, including staging, treatment, survival, and histopathology. MUST EXCLUDE topics unrelated to lung neoplasms, such as breast cancer, asthma, and cardiovascular diseases."
+   },
+   "2": {
+    "1": "MUST include clinical studies focused on lung and bronchial carcinoma, including surgical and radiation therapies. MUST EXCLUDE topics related to breast cancer, prostate cancer, and influenza vaccination in adults with asthma.",
+    "2": "MUST include clinical studies focused on lung and bronchial carcinoma, including surgical, radiation, and imaging techniques. MUST EXCLUDE topics unrelated to lung neoplasms, such as breast cancer, prostate cancer, influenza vaccination, diabetes mellitus, and antihypertensive therapy.",
+    "3": "MUST include clinical studies focused on lung and bronchial carcinoma, including surgical techniques, radiation therapy, and imaging modalities. MUST EXCLUDE topics unrelated to lung neoplasms, such as breast cancer, prostate cancer, and cardiovascular diseases.",
+    "4": "MUST include clinical studies focused on lung and bronchial carcinoma, including surgical, radiation, and imaging techniques. MUST EXCLUDE topics unrelated to lung neoplasms, such as breast cancer, prostate cancer, and cardiovascular diseases.",
+    "5": "MUST include clinical studies focused on lung and bronchial carcinoma, including surgical, radiation, and imaging techniques. MUST EXCLUDE topics unrelated to lung neoplasms, such as breast cancer, prostate cancer, and cardiovascular diseases."
+   }
+  },
+  "ohs_mi": {
+   "0": {
+    "1": "MUST include clinical studies focused on acute myocardial infarction, with specific attention to mechanisms, prognostic factors, or patient outcomes. MUST EXCLUDE topics related to diabetes mellitus, angina pectoris, surgical procedures, or animal models unrelated to human myocardial infarction.",
+    "2": "MUST include clinical studies focusing on acute myocardial infarction, specifically examining mechanisms, prognostic factors, or outcomes in affected patients. MUST EXCLUDE topics related to diabetes, angina pectoris, bypass grafting, cyclosporine effects, renal function in heart failure, or lung carcinoma.",
+    "3": "MUST include clinical studies focused on acute myocardial infarction, examining mechanisms, prognostic factors, or outcomes in patients with myocardial infarction. MUST EXCLUDE topics related to diabetes, angina pectoris, lung carcinoma, or other conditions not directly involving acute myocardial infarction.",
+    "4": "MUST include clinical studies specifically focused on acute myocardial infarction, with outcomes or mechanisms related to infarct expansion, ST segment changes, glucose metabolism, or therapeutic interventions within the first 4 hours. MUST EXCLUDE topics related to diabetes, angina pectoris, surgical procedures, cancer survival, or unrelated cardiovascular conditions.",
+    "5": "MUST include studies focused on acute myocardial infarction, specifically examining mechanisms, prognostic factors, or treatment interventions within the first 4 hours of onset. MUST EXCLUDE topics related to diabetes, angina pectoris, surgical procedures, or other cardiovascular conditions not directly addressing acute myocardial infarction."
+   },
+   "1": {
+    "1": "MUST include clinical studies focused on acute myocardial infarction symptoms, diagnosis, treatment, and outcomes. MUST EXCLUDE topics on hypertension, surgery for angina, coronary vasoconstriction, diagnostic tests for other conditions, and breast cancer.",
+    "2": "MUST include clinical studies focusing on acute myocardial infarction symptoms, diagnosis, treatment, and outcomes. MUST EXCLUDE topics on hypertension, surgery for angina, coronary vasoconstriction, syndrome X diagnosis, breast cancer, heart failure management, sudden cardiac death prediction, and diabetic muscle infarction.",
+    "3": "MUST include studies focused on acute myocardial infarction, specifically predictive values, exercise responses, or diagnostic tests. MUST EXCLUDE topics on hypertension therapy, surgical indications for preinfarction angina, coronary vasoconstriction studies, syndrome X diagnosis, breast cancer recurrence, heart failure management, sudden cardiac death prediction, or diabetic muscle infarction.",
+    "4": "MUST include clinical studies focused on acute myocardial infarction, specifically predictive values, exercise responses, or imaging washout patterns. MUST EXCLUDE topics related to hypertension therapy, surgical indications for unstable angina, coronary vasoconstriction, syndrome X diagnosis, breast cancer recurrence, calcium-channel blockers for heart failure, or ECG in sudden death prediction.",
+    "5": "MUST include studies focused on acute myocardial infarction, specifically on predictive values, exercise responses, thallium-201 washout, thrombolytic drugs, and left ventricular aneurysm formation. MUST EXCLUDE topics related to hypertension therapy, coronary vasoconstriction, syndrome X diagnosis, breast cancer recurrence, heart failure management, sudden cardiac death prediction, and diabetic muscle infarction."
+   },
+   "2": {
+    "1": "MUST include clinical studies focused on acute myocardial infarction, specifically evaluating reperfusion strategies or thrombolytic therapy eligibility; MUST EXCLUDE topics involving neutrophils in ischemic heart disease, nitrate tolerance, or comparisons of carcinoembryonic antigen levels in colorectal cancer patients.",
+    "2": "MUST include clinical studies focusing on acute myocardial infarction, specifically on reperfusion strategies, thrombolytic therapy, and patient eligibility criteria; MUST EXCLUDE topics related to ischemic heart disease mechanisms, cancer biomarkers, lung diseases, and unrelated surgical procedures.",
+    "3": "MUST include clinical studies focused on acute myocardial infarction, including reperfusion strategies, thrombolytic therapy, and prognostic factors. MUST EXCLUDE topics unrelated to acute myocardial infarction, such as those involving other diseases, pharmacological studies not directly related, or pathophysiological mechanisms not focusing on acute MI.",
+    "4": "MUST include clinical studies focused on acute myocardial infarction, including reperfusion, thrombolytic therapy, and prognostic factors; MUST EXCLUDE topics unrelated to acute myocardial infarction, such as other cardiovascular conditions, oncology, or non-cardiac diseases.",
+    "5": "MUST include studies focused on acute myocardial infarction, particularly those involving clinical outcomes, therapeutic interventions, and prognostic factors. MUST EXCLUDE topics unrelated to acute myocardial infarction, such as those focusing on other diseases, pathophysiology outside the heart, or non-cardiac conditions."
+   }
+  },
+  "ohs_t1d": {
+   "0": {
+    "1": "MUST include clinical studies directly focused on insulin-dependent diabetes mellitus. MUST exclude topics related to other types of diabetes, myocardial infarction treatments, dietitian counseling, beta blocker treatments, alcohol screening, and coronary procedures.",
+    "2": "MUST include clinical studies focused on insulin-dependent diabetes mellitus, specifically type 1 diabetes. MUST EXCLUDE topics related to non-insulin dependent diabetes, myocardial infarction, angina, and dietary effects on carbohydrate and lipid metabolism.",
+    "3": "MUST include clinical studies specifically focused on insulin-dependent diabetes mellitus, with data on insulin therapy, hypoglycemia, or long-term complications. MUST EXCLUDE topics related to non-insulin-dependent diabetes, myocardial infarction, angina, or dietary effects on carbohydrate and lipid metabolism.",
+    "4": "MUST include clinical studies specifically focused on insulin-dependent diabetes mellitus, with data on insulin therapy, hypoglycemia, or long-term complications. MUST EXCLUDE topics related to non-insulin-dependent diabetes, myocardial infarction, angina, or dietary effects on carbohydrate and lipid metabolism.",
+    "5": "MUST include clinical studies specifically focused on insulin-dependent diabetes mellitus, with data on insulin effects, complications, or treatments. MUST EXCLUDE topics related to non-insulin-dependent diabetes, myocardial infarction, or other cardiovascular conditions not directly involving insulin-dependent diabetes."
+   },
+   "1": {
+    "1": "MUST include clinical studies focused on insulin-dependent diabetes mellitus, particularly those involving adolescents managing their treatment regimen or outcomes following hemolytic uremic syndrome. MUST EXCLUDE topics related to non-insulin-dependent diabetes, platelet kinetics, or breast lesions.",
+    "2": "MUST include clinical studies focusing on insulin-dependent diabetes mellitus, specifically addressing self-efficacy, treatment compliance, and insulin resistance. MUST EXCLUDE topics related to non-insulin-dependent diabetes, platelet kinetics, breast lesions, diet and exercise for non-insulin-dependent diabetes, electrocardiogram and sudden death, blood pressure and diabetic retinopathy, and pain management.",
+    "3": "MUST include clinical studies focused on insulin-dependent diabetes mellitus (IDDM) and its management, complications, and therapeutic responses. MUST EXCLUDE topics related to non-insulin-dependent diabetes mellitus, pregnancy complications unrelated to IDDM, and non-diabetes-related conditions such as hypertension, retinopathy, and platelet kinetics.",
+    "4": "MUST include clinical studies focused on insulin-dependent diabetes mellitus, specifically addressing treatment, complications, and glycemic management. MUST EXCLUDE topics related to non-insulin-dependent diabetes, platelet kinetics, breast lesions, cardiovascular risk factors, and perioperative insulin infusion for type 2 diabetes.",
+    "5": "MUST include clinical studies focused on insulin-dependent diabetes mellitus (IDDM) with specific insulin management, glycemic control, or complications. MUST EXCLUDE topics related to non-insulin-dependent diabetes mellitus, type 2 diabetes, or studies not directly focused on IDDM management and outcomes."
+   },
+   "2": {
+    "1": "MUST include clinical studies focused on insulin-dependent diabetes mellitus, specifically ketoacidosis in pregnancy or treatments involving animal models like non-obese diabetic (NOD) mice. MUST EXCLUDE topics unrelated to insulin-dependent diabetes, such as beta blockade for myocardial infarction, tobacco smoke and lung cancer, or hypertension treatments.",
+    "2": "MUST include clinical studies focusing on insulin-dependent diabetes mellitus, including ketoacidosis, treatment models, and muscle infarction. MUST EXCLUDE topics related to other types of diabetes, cardiovascular diseases, hypertension, cancer, and imaging studies.",
+    "3": "MUST include clinical studies focusing on insulin-dependent diabetes mellitus, specifically type 1 diabetes, and exclude topics related to non-insulin-dependent diabetes, cardiovascular conditions, or unrelated diseases like lung cancer or breast cancer.",
+    "4": "MUST include clinical studies directly focused on insulin-dependent diabetes mellitus, excluding topics related to non-insulin-dependent diabetes, hypertension, cancer, or unrelated metabolic conditions.",
+    "5": "MUST include clinical studies directly focused on insulin-dependent diabetes mellitus, including its treatment, complications, and management in patients. MUST EXCLUDE topics related to non-insulin-dependent diabetes, hypertension, lung cancer, and other conditions not directly associated with insulin-dependent diabetes mellitus."
+   }
+  },
+  "ohs_t2d": {
+   "0": {
+    "1": "MUST include clinical studies focused on non-insulin-dependent diabetes mellitus, including risk factors, diagnostic markers, and glycemic responses. MUST EXCLUDE topics related to insulin-dependent diabetes, leukemia, and cardiovascular markers not directly linked to non-insulin-dependent diabetes.",
+    "2": "MUST include studies on non-insulin-dependent diabetes mellitus focusing on metabolic, hormonal, or adiposity factors. MUST EXCLUDE topics related to insulin-dependent diabetes, glycemic responses in IDDM patients, angina episodes, phenytoin binding in IDDM, or primary tumors unrelated to NIDDM.",
+    "3": "MUST include clinical studies focused on non-insulin-dependent diabetes mellitus, excluding topics related to insulin-dependent diabetes, glycemic responses in IDDM patients, or histopathology of lung cancer.",
+    "4": "MUST include clinical studies focused on non-insulin-dependent diabetes mellitus, including metabolic effects, risk factors, and therapeutic interventions. MUST EXCLUDE topics related to insulin-dependent diabetes, glycemic effects in IDDM patients, and non-diabetes-related pathologies.",
+    "5": "MUST include studies on non-insulin-dependent diabetes mellitus focusing on metabolic, dietary, or pharmacological interventions. MUST EXCLUDE topics related to insulin-dependent diabetes, lung cancer, or cardiovascular risk factors not directly linked to non-insulin-dependent diabetes."
+   },
+   "1": {
+    "1": "MUST include clinical studies on non-insulin-dependent diabetes mellitus focusing on insulinemic and glycemic responses. MUST EXCLUDE topics on neonatal morbidity, myocardial infarction treatment, hypertension in diabetes, and cardiac arrhythmia electrophysiologic testing.",
+    "2": "MUST include clinical studies focusing on non-insulin-dependent diabetes mellitus, specifically examining glycemic or insulinemic indexes and adipocyte insulin action. MUST EXCLUDE topics related to insulin-dependent diabetes, pregnancy complications, cardiac arrhythmias, or conditions not directly associated with non-insulin-dependent diabetes mellitus.",
+    "3": "MUST include clinical studies focused on non-insulin-dependent diabetes mellitus, specifically examining metabolic control, insulin action, or hepatic enzyme effects. MUST EXCLUDE topics related to neonatal morbidity, myocardial infarction, hypertension, cardiac arrhythmias, cognitive deficits, or type 1 diabetes mellitus.",
+    "4": "MUST include clinical studies focused on non-insulin-dependent diabetes mellitus, excluding topics related to insulin-dependent diabetes, neonatal or elderly populations, cardiovascular events, or cognitive deficits in children. MUST EXCLUDE.",
+    "5": "MUST include clinical studies focused on non-insulin-dependent diabetes mellitus, excluding topics related to insulin-dependent diabetes, neonatal or elderly populations, cardiovascular events, or cognitive deficits in children. MUST EXCLUDE."
+   },
+   "2": {
+    "1": "MUST include clinical studies focused on non-insulin-dependent diabetes mellitus, including its treatment, management, and psychosocial correlates. MUST EXCLUDE topics related to insulin-dependent diabetes, genetic studies of HLA-dependent effects, and surgical procedures unrelated to diabetes management.",
+    "2": "MUST include studies on non-insulin-dependent diabetes mellitus focusing on clinical outcomes, psychosocial factors, metabolic changes, or immune responses. MUST EXCLUDE topics related to insulin-dependent diabetes, HLA genetics, school nursing, bypass surgery, insulin aggregates, beta blocker treatment, or nipple preservation during mastectomy.",
+    "3": "MUST include studies on non-insulin-dependent diabetes mellitus focusing on clinical outcomes, psychosocial factors, metabolic pathways, or immune responses. MUST EXCLUDE topics related to insulin-dependent diabetes, genetic factors, surgical procedures, or cardiovascular risk factors.",
+    "4": "MUST include studies on non-insulin-dependent diabetes mellitus focusing on clinical treatments, psychosocial factors, metabolic effects, or pharmacological interventions. MUST EXCLUDE topics related to insulin-dependent diabetes, genetic factors, surgical procedures, or cardiovascular risk factors.",
+    "5": "MUST include studies on non-insulin-dependent diabetes mellitus focusing on clinical treatments, psychosocial factors, and dietary/exercise interventions. MUST EXCLUDE topics related to insulin-dependent diabetes, HLA genetics, school nursing, and cardiovascular treatments not directly related to non-insulin-dependent diabetes."
+   }
+  }
+ },
+ "total_generation_seconds": 31.331155374646187
+}
