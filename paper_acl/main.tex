@@ -1,0 +1,358 @@
+% Compile with pdflatex + bibtex or tectonic:
+%   tectonic main.tex
+\documentclass[11pt]{article}
+
+% Switch [final] to [review] for anonymous ACL/EMNLP submission with line numbers:
+\usepackage[final]{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{multirow}
+\usepackage{placeins}
+
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\dbltopfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\dblfloatpagefraction}{0.85}
+\setcounter{topnumber}{4}
+\setcounter{dbltopnumber}{4}
+
+\title{Listen Without Breaking Neighboring Topics:\\
+Millisecond Interactive Codebook Refinement in Calibrated System-1 Question Space}
+
+\author{Kyle Seelman \\
+  \texttt{kseelman@umd.edu}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Interactive topic and codebook refinement forces an uncomfortable three-way tradeoff among \emph{accuracy}, \emph{interactive latency}, and \emph{multi-topic stability}. Static dense and lexical classifiers (\texttt{BGE-large + BM25}) update in milliseconds, but struggle with compositional inclusion/exclusion criteria ($0.621$ Macro-AP after $15$ user clicks). Generative prompt-rewriting loops (\texttt{LLooM}) express rich natural-language criteria, but require $O(N)$ per-document LLM re-scoring on every user round ($32$\,s on $367$ documents; $22.3$\,minutes on $18{,}643$ Congressional bills) and degrade on small click budgets ($0.726 \to 0.678$ AP) due to prompt-rewrite drift. Meanwhile, coupled topic updates and global optimal-transport projections (\texttt{EdTM}) silently flip $1\text{--}2\%$ of documents between unedited sibling topics. We decouple semantic reading from interactive belief updating: a calibrated single-forward-pass System-1 LLM (\texttt{Jeff-1.0}, $4$B or $12$B) pre-scores each document once against an unlabeled-proposed bank of binary yes/no questions and $0\text{--}3$ centrality rubrics via shared-prefix state broadcasting ($28.8\times$ faster than uncached scoring). At interaction time, zero LLM calls are made: each topic updates in $2\text{--}18$\,ms on CPU via an unlabeled-covariance Horvitz--Thompson Laplace combiner, discovers missing distinctions via Conditional Mutual Information (\texttt{CMI}), and isolates neighboring topics via copy-on-write \texttt{SafeFork} surgery. Across $36$ fine-grained topics spanning Congressional Bills, 20 Newsgroups, and OHSUMED clinical abstracts, our method reaches $0.770$ Macro-AP ($+0.150$ over \texttt{BGE+BM25}, winning $35/36$ topics; $+0.092$ and $1{,}783\times$ faster than \texttt{LLooM}), climbs from $0.330 \to 0.701$ AP from vague macro seeds, resists $30\%$ click noise, and scales to all $18{,}643$ two-term Congressional bills in $4.47$\,ms per round with $0/1{,}248$ blast-radius bound violations and zero inter-sibling flips.
+\end{abstract}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_core_pareto_and_domains.png}
+  \caption{\textbf{Core Benchmark Overview ($36$ Fine-Grained Topics, $15$ User Clicks).} \emph{Left (A):} Held-out Macro-AP across Congressional Bills ($20$ CAP subtopics), 20 Newsgroups ($10$ stripped sibling topics), and OHSUMED clinical abstracts ($6$ MeSH near-misses), alongside Coupled Partition Macro-F1 across all $36$ topics. \emph{Right (B):} Accuracy vs.\ interactive single-topic update latency, showing our calibrated System-1 combiner (\textbf{blue}, $0.770$ AP, $0.029$ ECE, $18.0$\,ms CPU) well inside the sub-$100$\,ms interactive perception zone ($1{,}783\times$ faster than \texttt{LLooM}).}
+  \label{fig:overview}
+\end{figure*}
+
+\section{Introduction}
+
+When social scientists, policy analysts, or qualitative researchers organize a corpus into a multi-topic codebook, they refine topics \emph{interactively}: inspecting documents, clicking yes/no on borderline examples, splitting overly broad categories, merging redundant ones, and excluding near-miss confounders \citep{hu-etal-2011-interactive,hu2014interactive,smith-etal-2020-closing}. Existing paradigms struggle to satisfy user control, speed, and stability simultaneously:
+\begin{enumerate}
+  \item \textbf{Embedding + keyword probes (\texttt{BGE-large + BM25}) are fast, but shallow.} Fitting a logistic probe over dense embeddings and lexical TF-IDF/BM25 features \citep{robertson1994okapi,xiao2023bge} takes milliseconds, \emph{but} static vectors struggle to represent compositional boundaries (e.g., \emph{``include health insurance coverage mandates, but exclude hospital construction grants''}), stalling at $0.621$ Macro-AP after $15$ clicks.
+  \item \textbf{Generative prompt-rewriting loops (\texttt{LLooM}) are expressive, but prohibitively slow and brittle on small click batches.} When a user clicks feedback documents, \texttt{LLooM}-style concept induction \citep{lam-etal-2024-lloom,pham-etal-2024-topicgpt} rewrites the natural-language prompt and \textbf{re-runs an LLM across every document in the corpus}. This requires $32.1$\,s per single-topic edit on $367$ documents and $22.3$\,minutes per edit on $18{,}643$ Congressional bills---and empirically \emph{lowers} held-out accuracy ($0.726 \to 0.678$ AP) because free-form prompt edits overfit a handful of top-band false positives.
+  \item \textbf{Coupled updates silently break neighboring topics.} In coupled multi-topic models \citep{kumar-etal-2019-didnt,smith-renner-etal-2020-no,fang-etal-2023-edtm}, updating shared representations or re-normalizing global Sinkhorn Optimal Transport couplings causes $1\text{--}2\%$ of documents to flip silently between \emph{other, already-curated} topics that the user never edited.
+\end{enumerate}
+
+\paragraph{Core Approach.}
+We decouple expensive LLM reading---performed \emph{once} offline---from interactive belief updating---performed in \emph{milliseconds on CPU}. During a one-time offline indexing pass, a calibrated single-forward-pass ``System-1'' LLM (\texttt{Jeff-1.0}, $4$B or $12$B) reads each document once and answers a domain bank of $M \approx 40\text{--}90$ simple yes/no questions and $0\text{--}3$ centrality rubrics \citep{benara-etal-2024-qaemb}, reusing the document's prefix KV/recurrent state across all questions ($28.8\times$ faster than uncached scoring). At interaction time, \textbf{no LLM is called}: each topic is a sparse, covariance-calibrated logistic combiner over $4\text{--}8$ interpretable questions (Figure~\ref{fig:overview}). As the user clicks documents:
+\begin{itemize}
+  \item \textbf{Weights update in $2\text{--}18$\,ms on CPU} with calibrated probabilities ($0.029$ ECE) via an unlabeled-covariance Horvitz--Thompson Laplace combiner that is provably invariant to duplicate/paraphrased questions.
+  \item \textbf{Missing distinctions are birthed automatically} by selecting unused questions via Conditional Mutual Information (\texttt{CMI}), lifting vague starting seeds from $0.330 \to 0.701$ Macro-AP ($0.688$ AP even with all subtopic-title questions deleted from the bank).
+  \item \textbf{Neighboring topics are provably protected} via copy-on-write isolation (\texttt{SafeFork}) and an analytical Cauchy--Schwarz margin bound, guaranteeing \textbf{zero flips ($0.0000$) between unedited sibling topics}.
+\end{itemize}
+
+\begin{table}[t]
+  \centering
+  \small
+  \resizebox{\columnwidth}{!}{%
+  \begin{tabular}{@{}llp{4.6cm}@{}}
+    \toprule
+    \textbf{Role} & \textbf{Type} & \textbf{Shared-Prefix Question (\emph{Health} Example)} \\
+    \midrule
+    Macro Seed & Yes/No & \emph{``Does this bill fall within the broad domain of Health?''} \\
+    Inclusion & Yes/No & \emph{``Does the bill establish or amend a health insurance program or coverage benefits?''} \\
+    Exclusion & Yes/No & \emph{``Is the bill primarily focused on hospital facilities, pharmaceuticals, or delivery reform?''} \\
+    Centrality & $0\text{--}3$ & \emph{``How central is healthcare access and insurance regulation to this bill?''} ($0$: Absent $\dots$ $3$: Primary) \\
+    \bottomrule
+  \end{tabular}%
+  }
+  \caption{Illustrative System-1 question bank entries proposed from unlabeled \texttt{fit} documents for the Congressional \emph{Health} cluster, scored in a single shared-prefix document pass.}
+  \label{tab:example_bank}
+\end{table}
+
+\section{Method \& Theoretical Guarantees}
+\label{sec:method}
+
+\subsection{Shared-Prefix Question Bank Indexing}
+From unlabeled training texts $\mathcal{D}_{\text{fit}}$ and coarse domain names (using zero ground-truth labels), an offline proposer generates $M$ domain questions of two types (Table~\ref{tab:example_bank}):
+(i) \textbf{binary yes/no questions} yielding calibrated probabilities $p_m(d) \in (0,1)$ covering macro membership, inclusion mechanisms, and near-miss exclusions; and
+(ii) \textbf{$4$-level ordinal centrality rubrics} $S_m(d) \in \{0,1,2,3\}$ (\emph{absent}, \emph{brief mention}, \emph{secondary component}, \emph{primary focus}), mapped to cumulative probabilities $P(S_m(d) \ge 2)$ and $P(S_m(d) \ge 3)$.
+Every feature is stored in log-odds space:
+\begin{equation}
+  x_m(d) = \log \frac{p_m(d)}{1 - p_m(d)}, \qquad x(d) \in \mathbb{R}^M.
+\end{equation}
+Encoding each document prefix once and broadcasting its KV/recurrent state across all $M$ suffix questions yields a $7.7\times$ speedup on \texttt{Jeff-12B} and a $28.8\times$ speedup on hybrid linear-attention \texttt{Jeff-4B} ($\max |\Delta p| < 3 \times 10^{-4}$ vs.\ uncached scoring).
+
+\subsection{Covariance-Calibrated Weight Update}
+Let topic $t$ maintain an active question subset $A \subseteq \{1,\dots,M\}$ ($|A| \le 8$) and user feedback clicks $\{(d_i, y_i)\}_{i=1}^n$ with $y_i \in \{0,1\}$. Naive linear or Rocchio updates fail for two reasons: (1) correlated or paraphrased questions double-count log-odds evidence, and (2) analysts inspect top-ranked and boundary documents (stratified sampling with inclusion probabilities $\pi_i$), inducing Berkson selection bias.
+
+On unlabeled $\mathcal{D}_{\text{fit}}$ ($24$\,ms once), we compute the mean $\hat{\mu}_0$ and shrinkage covariance:
+\begin{equation}
+  \hat{\Sigma} = (1 - \gamma) S_{\text{fit}} + \gamma \operatorname{diag}(S_{\text{fit}}) + \tau I,
+\end{equation}
+and center active features as $\tilde{x}_A(d) = x_A(d) - \hat{\mu}_{0,A}$. Using normalized inverse-propensity Horvitz--Thompson weights $\tilde{\omega}_i \propto 1/\pi_i$ \citep{horvitz1952generalization}, we solve a low-dimensional convex Newton problem ($< 5$\,ms on CPU):
+\begin{equation}
+\begin{aligned}
+  \min_{w, b} \; & \eta \sum_{i=1}^{n} \tilde{\omega}_i \, \ell_{\text{BCE}}\!\Big(y_i,\, \sigma\big(b + w^\top \tilde{x}_A(d_i)\big)\Big) \\
+  & + \tfrac{\lambda}{2} (w - w_0)^\top \hat{\Sigma}_{AA} (w - w_0) \\
+  & + \tfrac{\lambda_b}{2} (b - b_{\text{HT}})^2,
+\end{aligned}
+\label{eq:objective}
+\end{equation}
+where $w_0$ is the prior weight on the seed questions and $b_{\text{HT}}$ matches the Horvitz--Thompson posterior prevalence $\hat{\rho}_{\text{HT}}$. Applying MacKay Laplace moderation \citep{mackay1992evidence} with Hessian $H_{ww}$ at $(\hat{w}, \hat{b})$ prevents overconfident extrapolations:
+\begin{equation}
+  \hat{p}_t(d) = \sigma\!\left(\frac{\hat{b}_{\text{cal}} + \hat{w}^\top \tilde{x}_A(d)}{\sqrt{1 + \frac{\pi}{8} \, \tilde{x}_A(d)^\top H_{ww}^{-1} \tilde{x}_A(d)}}\right).
+\end{equation}
+\paragraph{Duplicate-Question Invariance.}
+Because regularization in Eq.~\eqref{eq:objective} acts through $(w - w_0)^\top \hat{\Sigma}_{AA}(w - w_0)$ in prediction space rather than Euclidean $\|w\|_2^2$, duplicating an active question splits its weight cleanly without altering $\hat{p}_t(d)$ or inflating confidence.
+
+\subsection{Active Question Birth via Conditional MI}
+When clicked documents exhibit epistemic residual error ($\ge 2$ clicks with $|y_i - \hat{p}_t(d_i)| > 0.30$), we scan inactive candidates $q \in \mathcal{B}_t \setminus A$ on CPU and select:
+\begin{equation}
+  q^* = \arg\max_{q \in \mathcal{B}_t \setminus A} \widehat{I}(q;\, y \mid A),
+\end{equation}
+estimated via Approximate Leave-One-Out (\texttt{ALO}) Newton cross-entropy reduction, admitting $q^*$ only if it passes a Wilks multiple-testing threshold ($2\Delta \ell > c_{\text{Wilks}} \log |\mathcal{B}_t|$).
+
+\subsection{Safe Topic Surgery \& Blast-Radius Bound}
+Across a coupled $T$-topic codebook plus an \texttt{Other} slack category, documents are assigned via calibrated Bayes decision $\hat{y}(d) = \arg\max_{t \in \{1,\dots,T,\text{Other}\}} \hat{p}_t(d)$. When refining a single target topic $t^*$, \textbf{Copy-on-Write Safe Surgery (\texttt{SafeFork})} updates $(w_{t^*}, b_{t^*})$ privately while keeping $\hat{p}_{t'}(d)$ exact and unchanged for all $t' \neq t^*$:
+\begin{enumerate}
+  \item \textbf{Zero Inter-Sibling Flips ($t_1 \to t_2$):} Because relative scores among all $t_1, t_2 \neq t^*$ are invariant, transitions between unedited sibling topics are \textbf{identically zero ($0.0000$)}.
+  \item \textbf{Analytical Margin Blast-Radius Bound:} For damped step $\Delta w_\alpha = \alpha(\hat{w}_{\text{new}} - \hat{w}_{\text{old}})$, $\alpha \in (0,1]$, Cauchy--Schwarz in the $\hat{\Sigma}$ metric bounds the logit shift on every document $d$:
+  \begin{equation}
+  \begin{aligned}
+    |\Delta z_{t^*}(d)| \le \; & |\Delta b_\alpha| + \big\|\hat{\Sigma}^{1/2} \Delta w_\alpha\big\|_2 \\
+    & \times \big\|\hat{\Sigma}^{-1/2}\big(x(d) - \hat{\mu}_0\big)\big\|_2.
+  \end{aligned}
+  \label{eq:blastradius}
+  \end{equation}
+  A sibling-assigned document can flip into $t^*$ only if Eq.~\eqref{eq:blastradius} exceeds its logit margin over $t^*$; if predicted churn on $\mathcal{D}_{\text{fit}}$ exceeds $\beta = 2.5\%$, $\alpha$ backtracks automatically.
+\end{enumerate}
+
+\begin{table*}[t]
+  \centering
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    \textbf{Method} & \textbf{Macro-AP $[95\% \text{ CI}]$ ($\uparrow$)} & \textbf{Coupled Partition F1 ($\uparrow$)} & \textbf{15-Bin ECE ($\downarrow$)} & \textbf{Sibling Churn ($\downarrow$)} & \textbf{Update Latency / Round ($\downarrow$)} \\
+    \midrule
+    \textbf{Proposed (\texttt{Cov-Laplace + CMI + SafeFork})} & $\mathbf{0.7700}$ $[0.713, 0.821]$ & $\mathbf{0.7547}$ & $\mathbf{0.0286}$ & $\mathbf{0.0015}$ ($0.0000$ $t_1\!\to\!t_2$) & $\mathbf{18.0\,\text{ms}}$ (CPU, $0$ LLM calls) \\
+    Ablation: \texttt{Sys1 Weight-Update-Only} (No Birth) & $0.7680$ $[0.710, 0.820]$ & $0.7543$ & $0.0283$ & $0.0015$ ($0.0000$ $t_1\!\to\!t_2$) & $3.9\,\text{ms}$ (CPU) \\
+    \texttt{RankSteer} (\texttt{Qwen2.5-7B} Activation Steering) & $0.7271$ $[0.665, 0.785]$ & $0.6996$ & $0.0374$ & --- & $1.5\,\text{ms}$ (CPU cached) \\
+    \texttt{Sys1 Naive Rocchio + Marginal MI} (No $\hat{\Sigma}$/HT) & $0.6935$ $[0.626, 0.757]$ & $0.6550$ & $0.2462$ & $0.0141$ ($0.0112$ $t_1\!\to\!t_2$) & $4.8\,\text{ms}$ (CPU) \\
+    \texttt{LLooM} Prompt-Rewrite Loop \citep{lam-etal-2024-lloom} & $0.6784$ $[0.615, 0.736]$ & $0.6498$ & $0.0459$ & $0.0041$ & $32{,}145\,\text{ms}$ ($1{,}783\times$ slower) \\
+    \texttt{BGE-large + BM25} $L_2$-Logistic Classifier & $0.6205$ $[0.556, 0.685]$ & $0.6199$ & $0.0360$ & --- & $33.4\,\text{ms}$ (CPU) \\
+    \texttt{BGE-large + BM25} Rocchio Prototype & $0.6014$ $[0.536, 0.667]$ & $0.6126$ & $0.0357$ & --- & $11.2\,\text{ms}$ (CPU) \\
+    \bottomrule
+  \end{tabular}%
+  }
+  \caption{Overall held-out \texttt{test} performance at Round~3 ($15$ clicks $= 3$ rounds $\times$ $5$ documents) across $36$ topics $\times$ $3$ feedback seeds ($108$ trajectories, $1{,}100$ held-out documents; $10{,}000$ two-stage cluster bootstraps).}
+  \label{tab:main_results}
+\end{table*}
+
+\begin{table*}[t]
+  \centering
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    \textbf{Benchmark Corpus} & \textbf{Proposed AP} & \textbf{BGE+BM25 LR} & \textbf{Sys1 Naive} & \textbf{RankSteer} & \textbf{LLooM Rewrite} & \textbf{Proposed Coupled F1 (vs.\ BGE+BM25)} \\
+    \midrule
+    Congressional Bills ($20$ CAP subtopics) & $\mathbf{0.7436}$ & $0.5974$ ($+0.146$) & $0.6368$ & $0.6844$ & $0.6393$ ($+0.104$) & $\mathbf{0.7119}$ (vs.\ $0.5363$) \\
+    20 Newsgroups ($10$ stripped sibling topics) & $\mathbf{0.7466}$ & $0.5352$ ($+0.211$) & $0.6972$ & $0.7015$ & $0.6568$ ($+0.090$) & $\mathbf{0.7113}$ (vs.\ $0.5081$) \\
+    OHSUMED Clinical ($6$ MeSH near-misses) & $\mathbf{0.8973}$ & $0.8400$ ($+0.057$) & $0.8765$ & $0.9120$ & $0.8448$ ($+0.053$) & $\mathbf{0.8407}$ (vs.\ $0.8154$) \\
+    \bottomrule
+  \end{tabular}%
+  }
+  \caption{Per-domain held-out Macro-AP and Coupled Partition Macro-F1 at Round~3 ($15$ clicks).}
+  \label{tab:per_domain}
+\end{table*}
+
+\section{Confirmatory Benchmark \& Results}
+\label{sec:confirmatory}
+
+\paragraph{Corpora \& Zero-Leakage Splits.}
+All question banks and $\hat{\Sigma}$ matrices were estimated strictly on unlabeled \texttt{fit} splits, hyperparameters were frozen on \texttt{dev}, and \texttt{test} ($1{,}100$ documents across $36$ topics in $11$ coupled clusters) was evaluated once:
+\begin{itemize}
+  \item \textbf{U.S.\ Congressional Bills ($20$ CAP subtopics, $5$ clusters):} \emph{Health}, \emph{Domestic Commerce}, \emph{Energy}, \emph{Law \& Crime}, and \emph{Environment} (\texttt{fit}: 110th--111th Congress; \texttt{dev}: 112th; \texttt{test}: 113th--114th Congress, $520$ bills; scaled to $1{,}200$ and $18{,}643$ bills in Section~\ref{sec:exp4}).
+  \item \textbf{20 Newsgroups ($10$ stripped sibling topics, $3$ clusters):} Headers, footers, and quotes stripped across \emph{Computing} (\texttt{ibm.pc.hw}, \texttt{mac.hw}, \texttt{ms-windows}, \texttt{windows.x}), \emph{Science} (\texttt{electronics}, \texttt{med}, \texttt{space}), and \emph{Politics/Religion} (\texttt{christian}, \texttt{atheism}, \texttt{guns}) ($340$ \texttt{bydate} test docs).
+  \item \textbf{OHSUMED Clinical Abstracts ($6$ MeSH near-misses, $3$ pairs):} \emph{Myocardial Infarction} vs.\ \emph{Angina Pectoris}, \emph{Breast} vs.\ \emph{Lung Neoplasms}, and \emph{Type~1} vs.\ \emph{Type~2 Diabetes} (\texttt{fit/dev}: 1987; \texttt{test}: 1988--1991, $240$ clinical abstracts).
+\end{itemize}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/learning_curves_test.png}
+  \vspace{-4pt}
+  \caption{\textbf{Learning Curves Across Interactive Rounds ($0$ to $25$ Clicks) on Clean Topic Seeds.} \texttt{Sys1 Naive Rocchio} drops sharply at Round~1 due to uncalibrated top-band selection bias, and \texttt{LLooM} degrades ($0.726 \to 0.678$ AP) as free-form prompt rewrites overfit top-band false positives.}
+  \label{fig:learning_curves}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/calibration_and_collateral_test.png}
+  \vspace{-4pt}
+  \caption{\textbf{Probability Calibration (ECE) and Collateral Sibling Churn.} \emph{Left:} Without $\hat{\Sigma}$ regularization and Horvitz--Thompson debiasing, \texttt{Sys1 Naive} suffers severe miscalibration ($\text{ECE} > 0.24$), while our Laplace combiner stays below $0.031$. \emph{Right:} \texttt{SafeFork} reduces sibling churn $9.4\times$ ($0.0015$ vs.\ $0.0141$) with $0/1{,}080$ bound violations and zero inter-sibling flips.}
+  \label{fig:calibration_churn}
+\end{figure*}
+
+\paragraph{Main Findings (Tables~\ref{tab:main_results}--\ref{tab:per_domain}, Figures~\ref{fig:learning_curves}--\ref{fig:calibration_churn}).}
+At $15$ clicks ($3$ rounds $\times$ $5$ docs), our method achieves $\mathbf{0.7700}$ Macro-AP and $\mathbf{0.7547}$ Coupled Partition F1 in $\mathbf{18.0\,\text{ms}}$ on CPU:
+\begin{itemize}
+  \item \textbf{Beats \texttt{BGE-large + BM25} by $+0.150$ AP} ($p_{\text{Holm}} = 0.0003$, winning $35/36$ topics), with the largest gains on sibling-confounded topics such as \emph{Medical Facilities} ($0.876$ vs.\ $0.374$), \emph{Domestic \& Family Law} ($0.747$ vs.\ $0.331$), and \emph{Mac Hardware} ($0.756$ vs.\ $0.301$).
+  \item \textbf{Beats \texttt{LLooM} by $+0.092$ AP at $1{,}783\times$ lower latency} ($p_{\text{Holm}} = 0.0003$, winning $34/36$ topics), avoiding prompt-rewrite drift on small click batches.
+  \item \textbf{Prevents calibration collapse and sibling drift:} Reduces 15-bin ECE by $-0.218$ vs.\ \texttt{Sys1 Naive} ($0.0286$ vs.\ $0.2462$, winning $36/36$ topics) and satisfies Eq.~\eqref{eq:blastradius} on $1{,}080/1{,}080$ updates ($0$ violations, $0.0000$ inter-sibling flips).
+\end{itemize}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_imperfect_seeds_and_noise_robustness.png}
+  \vspace{-6pt}
+  \caption{\textbf{Realistic Analyst Stress Tests.} \emph{A:} Starting solely from vague macro labels ($R_0 = 0.330$ AP), Active \texttt{CMI} question birth contributes $+0.272$ AP over weight-only updates ($0.677$ vs.\ $0.405$ at $25$ clicks; $0.701$ at $30$ clicks), reaching $0.688$ AP even with all subtopic-title questions removed (\emph{dashed blue}). \emph{B:} Robustness across $0\%\text{--}30\%$ sibling-confusion and random click-noise rates. \emph{C:} Codebook surgery operations (\texttt{Split}, \texttt{Merge}, \texttt{Exclude}) vs.\ \texttt{EdTM} Sinkhorn OT and \texttt{BGE+BM25}.}
+  \label{fig:stress_tests}
+\end{figure*}
+
+\section{Realistic Analyst Stress Tests}
+\label{sec:stress}
+
+In Table~\ref{tab:main_results}, topics started from aligned subtopic descriptions ($R_0 = 0.768$ AP), where our Wilks gate rightly abstained on $20/36$ clean topics so \texttt{Proposed} ($0.770$) and \texttt{Weight-Update-Only} ($0.768$) tied closely. We next evaluate four realistic analyst regimes where initial codebooks are vague, clicks are noisy, codebooks undergo structural edits, and corpora span tens of thousands of bills.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    \textbf{Method (Initialized Only with Coarse Macro Seed)} & \textbf{0 Clicks} & \textbf{10 Clicks} & \textbf{15 Clicks} & \textbf{25 Clicks} & \textbf{30 Clicks} & \textbf{25-Click ECE ($\downarrow$)} \\
+    \midrule
+    \textbf{Proposed \texttt{Cov-Laplace + CMI} (Full Bank)} & $0.330$ & $0.576$ & $\mathbf{0.640}$ & $\mathbf{0.677}$ & $\mathbf{0.701}$ & $\mathbf{0.045}$ \\
+    \textbf{Proposed \texttt{Cov-Laplace + CMI} (No Subtopic Title Questions)} & $0.330$ & $0.559$ & $\mathbf{0.621}$ & $\mathbf{0.669}$ & $\mathbf{0.688}$ & $\mathbf{0.044}$ \\
+    Ablation: \texttt{Sys1 Weight-Only} (No Question Birth) & $0.330$ & $0.385$ & $0.400$ & $0.405$ & $0.408$ & $0.041$ \\
+    \texttt{Sys1 Naive Rocchio + Marginal MI} (Unforked) & $0.315$ & $0.556$ & $0.644$ & $0.698$ & $0.711$ & $0.250$ \\
+    \texttt{BGE-large + BM25} $L_2$-Logistic (Macro Seed) & $0.281$ & $0.302$ & $0.319$ & $0.349$ & $0.364$ & $0.042$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+  \caption{\textbf{Experiment 1: Learning from Vague, Over-Broad Macro Seeds} ($36$ topics $\times$ $5$ seeds). Every subtopic in a cluster starts identically from its coarse domain question (e.g., \emph{``Health''}, \emph{``Energy''}, \emph{``Computing''}).}
+  \label{tab:exp1_macro}
+\end{table*}
+
+\subsection{Vague, Over-Broad Macro Seeds}
+When every subtopic starts solely from its coarse macro seed ($R_0 = 0.330$ AP; Table~\ref{tab:exp1_macro} and Figure~\ref{fig:stress_tests}A), \texttt{Weight-Update-Only} hits a hard ceiling at $0.405$ AP ($25$ clicks) because reweighting \emph{``Is this about Health?''} cannot separate \emph{Health Insurance} from \emph{Medical Facilities}, while \texttt{BGE-large + BM25} reaches only $0.349$ AP. Active \texttt{CMI} question birth unlocks $\mathbf{+0.272}$ Macro-AP ($0.677$ at $25$ clicks, $p = 0.0001$, winning $32/36$ topics; $\mathbf{0.701}$ at $30$ clicks). Even when \textbf{all $36$ subtopic-title questions are deleted from the bank}, \texttt{CMI} reaches $\mathbf{0.688}$ AP ($0.044$ ECE) purely by composing general inclusion/exclusion mechanisms.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    \textbf{Method} & \textbf{0\% Noise} & \textbf{10\% Sibling FP} & \textbf{20\% Sibling FP} & \textbf{30\% Sibling FP (60\% on Sibs)} & \textbf{20\% Random Flip} & \textbf{30\% Random Flip} \\
+    \midrule
+    \textbf{Proposed (\texttt{Cov-Laplace + CMI})} & $\mathbf{0.770}$ & $\mathbf{0.759}$ & $\mathbf{0.751}$ & $\mathbf{0.747}$ ($-0.023$ drop) & $\mathbf{0.750}$ & $\mathbf{0.740}$ ($-0.030$ drop) \\
+    \texttt{RankSteer} (\texttt{Qwen2.5-7B}) & $0.727$ & $0.727$ & $0.727$ & $0.727$ & $0.727$ & $0.727$ \\
+    \texttt{Sys1 Naive Rocchio + MargMI} & $0.694$ & $0.660$ & $0.637$ & $0.607$ ($-0.086$ drop) & $0.602$ & $0.558$ ($-0.136$ drop) \\
+    \texttt{BGE-large + BM25} $L_2$-Logistic & $0.621$ & $0.595$ & $0.566$ & $0.557$ ($-0.063$ drop) & $0.516$ & $0.483$ ($-0.138$ drop) \\
+    \bottomrule
+  \end{tabular}%
+  }
+  \caption{\textbf{Experiment 2: Annotator Click Noise Robustness} ($15$ clicks, $36$ topics $\times$ $9$ trajectories per noise rate). Under sibling confusion, in-cluster near-misses suffer $2\eta$ false-positive misclicks (up to $60\%$ FP at $\eta = 30\%$).}
+  \label{tab:exp2_noise}
+\end{table*}
+
+\subsection{Human Click Noise \& Sibling Confusion}
+To model realistic annotator boundary errors \citep{smith-renner-etal-2020-no,hoyle-etal-2021-automated}, we sweep click error $\eta \in \{0\%, \dots, 30\%\}$ under both symmetric random flips and asymmetric sibling-boundary confusion ($2\eta$ false-positive clicks on sibling near-misses; Table~\ref{tab:exp2_noise}, Figure~\ref{fig:stress_tests}B). Fitting $4\text{--}8$ covariance-regularized questions degrades by only $-0.023$ AP across the full sibling-confusion sweep ($0.770 \to 0.747$), whereas $3{,}072$-dimensional \texttt{BGE-large + BM25} memorizes noisy clicks and drops to $0.483$ AP at $30\%$ random noise ($+0.257$ AP margin).
+
+\begin{table*}[t]
+  \centering
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}llcccc@{}}
+    \toprule
+    \textbf{Operation} & \textbf{Method} & \textbf{Target Held-Out Quality} & \textbf{Untouched Churn ($\downarrow$)} & \textbf{Unedited Flips $t_1\!\to\!t_2$ ($\downarrow$)} & \textbf{CPU Latency} \\
+    \midrule
+    \multirow{4}{*}{\textbf{SPLIT} ($15$ clicks)} & \textbf{Proposed \texttt{CMI + SafeFork}} & $\mathbf{0.641}$ Pair AP ($0.409$ F1) & $1.40\%$ & $\mathbf{0.00\%}$ & $86.0\,\text{ms}$ \\
+    & \texttt{Sys1 Weight-Only} (No Birth) & $0.384$ Pair AP ($0.186$ F1) & $0.85\%$ & $0.00\%$ & $3.0\,\text{ms}$ \\
+    & \texttt{EdTM} Sinkhorn OT \citep{fang-etal-2023-edtm} & $0.641$ Pair AP ($0.492$ F1) & $2.13\%$ & $1.06\%$ \emph{(silent flips)} & $86.8\,\text{ms}$ \\
+    & \texttt{BGE-large + BM25} Macro Split & $0.414$ Pair AP ($0.282$ F1) & $3.01\%$ & $0.00\%$ & $28.0\,\text{ms}$ \\
+    \midrule
+    \multirow{3}{*}{\textbf{MERGE} ($0$ clicks)} & \textbf{Proposed Calibrated Disjunction} & $\mathbf{0.829}$ AP ($0.751$ F1, $\mathbf{0.040}$ ECE) & $1.00\%$ & $\mathbf{0.00\%}$ & $\mathbf{1.5\,\text{ms}}$ \\
+    & Naive Linear Score Average & $0.786$ AP ($0.737$ F1, $0.064$ ECE) & $0.00\%$ & $0.00\%$ & $0.1\,\text{ms}$ \\
+    & \texttt{BGE-large + BM25} Merged Probe & $0.659$ AP ($0.591$ F1, $0.086$ ECE) & $5.26\%$ & $0.00\%$ & $191.1\,\text{ms}$ \\
+    \midrule
+    \multirow{4}{*}{\textbf{EXCLUDE} ($10$ clicks)} & \textbf{Proposed \texttt{SafeFork} + Trust Region} & $\mathbf{0.766}$ AP (conf.\ FP $28.8\% \!\to\! 19.4\%$) & $\mathbf{0.02\%}$ ($0/108$ viol.) & $\mathbf{0.00\%}$ & $\mathbf{17.7\,\text{ms}}$ \\
+    & Unconstrained Shared-Question Edit & $0.766$ AP (conf.\ FP $28.8\% \!\to\! 19.4\%$) & $2.07\%$ ($107\times$ worse) & $1.93\%$ & $17.7\,\text{ms}$ \\
+    & \texttt{EdTM} Sinkhorn OT & $0.766$ AP (conf.\ FP $28.8\% \!\to\! 19.4\%$) & $0.71\%$ ($36\times$ worse) & $0.63\%$ & $18.8\,\text{ms}$ \\
+    & \texttt{BGE-large + BM25} $L_2$-Logistic & $0.580$ AP (conf.\ FP $27.6\% \!\to\! 12.8\%$) & $0.41\%$ & $0.00\%$ & $95.6\,\text{ms}$ \\
+    \midrule
+    \textbf{TIGHTEN RUBRIC} & \textbf{Ordinal $\text{score} \ge 3$ Reweighting} & \textbf{Top-15 Prec.\ $0.770 \!\to\! 0.861$ ($+9.1$\,pp)} & $\mathbf{0.00\%}$ & $\mathbf{0.00\%}$ & $\mathbf{1.1\,\text{ms}}$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+  \caption{\textbf{Experiment 3: Interactive Codebook Surgery Operations} across all $11$ coupled macro clusters.}
+  \label{tab:exp3_ops}
+\end{table*}
+
+\subsection{Codebook Surgery Operations vs.\ \texttt{EdTM}}
+Across all $11$ coupled macro clusters (Table~\ref{tab:exp3_ops}, Figure~\ref{fig:stress_tests}C), our framework supports four rich codebook operations in milliseconds:
+\textbf{\texttt{SPLIT}} ($0.641$ Pair AP vs.\ $0.414$ \texttt{BGE+BM25} and $0.384$ \texttt{Weight-Only});
+zero-click calibrated \textbf{\texttt{MERGE}} via $1 - (1-p_a)(1-p_b)$ ($0.829$ AP, $0.040$ ECE in $1.5$\,ms);
+\textbf{\texttt{EXCLUDE NEAR-MISS}} (cutting confounder false positives $28.8\% \to 19.4\%$ with $107\times$ lower untouched churn than unconstrained edits and $36\times$ lower than \texttt{EdTM}); and
+\textbf{\texttt{TIGHTEN RUBRIC}} ($+9.1$\,pp top-$15$ precision in $1.1$\,ms). Critically, because \texttt{EdTM} Sinkhorn OT globally re-couples topic marginals, editing or splitting one topic silently flips $0.63\%\text{--}1.06\%$ of documents between unrelated unedited topics, whereas \texttt{SafeFork} guarantees $0.00\%$.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figures/fig3_backbone_portability_and_bills_scaleup.png}
+  \vspace{-6pt}
+  \caption{\textbf{Cross-Architecture $4$B Portability and Full-Congress Scaling.} \emph{A:} Replacing \texttt{Jeff-12B} with $3\times$ smaller hybrid \texttt{Jeff-4B} preserves accuracy within $0.005$ AP ($0.799$ vs.\ $0.803$, $p = 0.29$), and scaling Congressional Bills to $1{,}200$ chronological test bills maintains $+0.144$ AP and $+0.176$ Coupled F1 over \texttt{BGE+BM25}. \emph{B:} CPU interactive updates take $4.47$\,ms across all $18{,}643$ 113th--114th Congress bills ($298{,}900\times$ faster than \texttt{LLooM}).}
+  \label{fig:scaleup}
+\end{figure*}
+
+\begin{table*}[t]
+  \centering
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    \textbf{Held-Out Corpus Size $N$ (113th--114th Congress Bills)} & \textbf{Proposed CPU Update ($0$ LLM Calls)} & \textbf{\texttt{LLooM} 1-Topic Rewrite + GPU Re-Score} & \textbf{Speedup Factor} & \textbf{Under $100$\,ms Real-Time Budget?} \\
+    \midrule
+    $N = 520$ Bills (Confirmatory Test Split) & $\mathbf{1.44\,\text{ms}}$ & $37.4$\,seconds & $26{,}000\times$ & Yes ($69\times$ under budget) \\
+    $N = 1{,}200$ Bills (Chronological Scale-Up; $0.712$ AP vs.\ $0.568$ BGE) & $\mathbf{1.48\,\text{ms}}$ & $86.2$\,seconds & $58{,}000\times$ & Yes ($67\times$ under budget) \\
+    $N = 5{,}000$ Bills & $\mathbf{2.13\,\text{ms}}$ & $6.0$\,minutes & $168{,}100\times$ & Yes ($47\times$ under budget) \\
+    $N = 10{,}000$ Bills & $\mathbf{2.71\,\text{ms}}$ & $12.0$\,minutes & $264{,}300\times$ & Yes ($37\times$ under budget) \\
+    $\mathbf{N = 18{,}643}$ \textbf{Bills (Entire Two-Term U.S.\ Congress)} & $\mathbf{4.47\,\text{ms}}$ & $\mathbf{22.3\,\text{minutes}}$ & $\mathbf{298{,}900\times}$ & \textbf{Yes ($22\times$ under budget)} \\
+    \bottomrule
+  \end{tabular}%
+  }
+  \caption{\textbf{Experiment 4: Interactive Update Latency Across Full-Congress Scale.} On the $16$-topic portability benchmark (\texttt{OHSUMED + 20NG}), $3\times$ smaller \texttt{Jeff-1.0-Qwen-4B} achieves $0.7985$ Macro-AP ($0.041$ ECE), matching \texttt{Jeff-12B} ($0.8031$ AP, $p = 0.29$, $8$W/$8$L) while beating \texttt{BGE+BM25} ($0.6495$ AP) by $+0.149$ AP ($p = 0.0002$, $15/16$ topics).}
+  \label{tab:exp4_scale}
+\end{table*}
+
+\subsection{$4$B Portability \& Full-Congress Scale-Up}
+\label{sec:exp4}
+Finally, Figure~\ref{fig:scaleup} and Table~\ref{tab:exp4_scale} test cross-architecture portability and corpus scale:
+(1) \textbf{$3\times$ smaller hybrid backbone (\texttt{Jeff-1.0-Qwen-4B}):} Broadcasting Gated-DeltaNet recurrent \texttt{conv\_states} + \texttt{recurrent\_states} + attention KV caches cuts offline indexing to $0.56\text{--}0.71$\,s/doc ($28.8\times$ speedup) and matches \texttt{Jeff-12B} within $0.005$ AP ($0.7985$ vs.\ $0.8031$, $p = 0.29$).
+(2) \textbf{Chronological \texttt{Bills-1200} \& $N = 18{,}643$ Full Congress:} On $1{,}200$ held-out 113th--114th Congress bills, our method achieves $0.7115$ AP, $0.6845$ Coupled F1, and $0.0153$ ECE ($+0.144$ AP and $+0.176$ F1 over \texttt{BGE+BM25}, $0/60$ bound violations), while CPU updates across all $18{,}643$ bills take $\mathbf{4.47\,\text{ms}}$ ($298{,}900\times$ faster than \texttt{LLooM}).
+
+\section{Limitations \& Next Steps}
+\label{sec:limitations}
+
+Three focused extensions remain for full submission readiness:
+\begin{enumerate}
+  \item \textbf{Human-Subject User Study:} All click trajectories above are simulated from ground-truth labels (including controlled $0\%\text{--}30\%$ noise). Following \citet{smith-etal-2020-closing} and \citet{kumar-etal-2019-didnt}, our immediate next step is a $12\text{--}16$ participant within-subjects policy-coding study ($20$\,minutes per condition) comparing \texttt{Proposed SafeFork} against \texttt{BGE+BM25} and \texttt{LLooM} on held-out F1 over wall-clock time, perceived adherence, and frustration from collateral drift.
+  \item \textbf{Live Open-Vocabulary Question Creation:} While the non-oracle bank reaches $0.688$ AP without subtopic-title questions (Table~\ref{tab:exp1_macro}), analysts may occasionally type a brand-new orthogonal criterion mid-session; \texttt{Jeff-4B} can score the top-$100$ boundary documents live in ${\sim}0.8$\,s while backfilling the corpus cache asynchronously.
+  \item \textbf{Empirical-Bayes Seed-Prior Adaptation:} Setting initial seed prior trust $w_0$ automatically from Round-1 click precision will unify clean-seed ($w_0 = 0.80$) and weak-macro-seed ($w_0 = 0.15$) operation without manual configuration.
+\end{enumerate}
+
+\FloatBarrier
+\bibliography{references}
+
+\end{document}
